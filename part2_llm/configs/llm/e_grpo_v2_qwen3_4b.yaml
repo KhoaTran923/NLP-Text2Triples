@@ -1,0 +1,58 @@
+# E: GRPO v2 (Dr. GRPO + DAPO dynamic sampling + EntitySwapper + dup/over-gen penalties)
+# on top of the SFT LoRA adapter of Qwen3-4B (4.02B < 6B).
+#
+# Design invariants:
+#   - reward_w_pred=0.0: avoid rewarding fabricated predicates / duplicate triples.
+#   - adv_norm=none: Dr. GRPO advantage A_i = r_i - mean(r) (Liu et al., 2025).
+#   - kl_beta=0.02: prevent entropy collapse relative to the SFT reference policy.
+#   - dynamic_sampling=true (max_resample_rounds=2): DAPO resampling of dead groups.
+#   - entity_swap_rate=0.5: break the 97.3% train F1 ceiling using train-only EntitySwapper.
+#   - Always compare against e_sft_ctrl_qwen3_4b.yaml (same ~4,800-sample compute budget).
+exp: e_grpo_v2_qwen3_4b
+model: Qwen/Qwen3-4B
+method: lora
+init_adapter: outputs/a2_qwen3_4b_lora/adapter  # fit-trained SFT adapter (override via --set init_adapter=...)
+
+# Prompt matches the SFT run (a2_qwen3_4b_lora.yaml).
+format: gem
+enable_thinking: false
+train_split: fit                 # RL prompts and EntitySwapper vocabulary come from fit only
+
+# Rollouts: 300 steps x 16 prompts = 4,800 prompt updates (x 8 rollouts each).
+steps: 300
+prompts_per_step: 16
+group_size: 8
+screen_samples: 4000
+hard_fraction: 0.5
+entity_swap_rate: 0.5
+
+# Reward (triple F1 + entity-pair F1, no standalone predicate F1, plus dup & over-gen penalties).
+reward_w_triple: 0.85
+reward_w_pair: 0.15
+reward_w_pred: 0.0
+reward_w_dup: 0.15
+reward_w_overgen: 0.10
+unparse_reward: -0.2
+
+# Update: Dr. GRPO + DAPO dynamic sampling + KL anchor.
+adv_norm: none
+dynamic_sampling: true
+max_resample_rounds: 2
+lr: 1.0e-5
+warmup_steps: 10
+max_grad_norm: 1.0
+kl_beta: 0.02
+update_tokens: 4096
+
+# Evaluation: greedy, identical to a2_qwen3_4b_lora.yaml (same sample ids).
+eval_every: 50
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 96
+max_new_tokens: 224
+
+max_minutes: 60
+log_every: 10
+output_dir: outputs/e_grpo_v2_qwen3_4b
+results_file: outputs/notebook_E_results.json
+save_model: true

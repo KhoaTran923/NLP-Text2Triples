@@ -1,0 +1,10 @@
+# Task 2 (pretrained LLM, SFT/LoRA, GRPO). Install on the GPU machine after requirements.txt:
+#   pip install -r requirements.txt -r requirements-llm.txt
+# torch comes with Colab / the GPU image; elsewhere install the build that matches your CUDA (or CPU).
+torch>=2.3
+transformers>=4.51     # Qwen3 support; developed and tested with 5.23.0
+peft>=0.14             # LoRA; tested with 0.21.3
+accelerate             # required by peft
+pyyaml                 # YAML configs
+sentencepiece          # T5 tokenizer
+protobuf

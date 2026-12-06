@@ -1,0 +1,23 @@
+# A4: zero-shot with thinking ON. The model first writes <think>...</think>, then the answer;
+# the parser drops the reasoning. Reasoning is long, so max_new_tokens is much larger.
+# Decoding: sampling with the values of the generation_config.json shipped with Qwen3-1.7B
+# (temperature 0.6, top_p 0.95, top_k 20; read from the HF Hub on 2026-11-16).
+#   python -m kgt.llm.generate --config configs/llm/a4_qwen3_1.7b_think.yaml
+#   controlled variant with greedy decoding: --set do_sample=false exp=a4_think_greedy output_dir=outputs/a4_think_greedy
+#   few-shot variant:                        --set few_shot=5 exp=a4_think_5shot output_dir=outputs/a4_think_5shot
+exp: a4_think
+model: Qwen/Qwen3-1.7B
+method: none
+format: gem
+enable_thinking: true
+few_shot: 0
+eval_sets: [val]
+eval_samples: 300
+gen_batch_size: 48               # 48 rows x up to 1.7k tokens of key/value cache: about 10 GB
+max_new_tokens: 1536
+do_sample: true
+temperature: 0.6
+top_p: 0.95
+top_k: 20
+output_dir: outputs/a4_think
+results_file: outputs/notebook_A_results.json

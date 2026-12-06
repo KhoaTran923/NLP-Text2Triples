@@ -1,0 +1,25 @@
+# A2: Qwen3-4B with LoRA (chosen 2026-11-15, ADR-003). 4.02B parameters, still < 6B.
+# Full fine-tuning of this model needs about 16 bytes per parameter (fp32 weight, gradient, two AdamW
+# moments) = 64 GB before any activation, too much for an 80 GB GPU. LoRA keeps the weights frozen in
+# bf16 (8 GB) and trains only the adapters.
+exp: a2_qwen3_4b_lora
+model: Qwen/Qwen3-4B
+method: lora
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+format: gem
+enable_thinking: false
+train_split: fit
+epochs: 2
+eval_every_epoch: true
+batch_size: 16
+lr: 2.0e-4
+max_minutes: 45                  # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 96
+max_new_tokens: 224
+output_dir: outputs/a2_qwen3_4b_lora
+results_file: outputs/notebook_A_results.json
+save_model: true                 # the adapter is small; keep it

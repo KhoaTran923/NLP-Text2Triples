@@ -1,0 +1,22 @@
+# Notebook B (main run): the settings that turn an A2/A3 config into the main run of the winning model.
+# The notebook applies exactly these settings with --set on top of the winner's A config. This file is the
+# same thing written out for Qwen3-1.7B full fine-tuning, so the main run can also be started by hand:
+#   python -m kgt.llm.sft --config configs/llm/b_main.yaml --set seed=13 exp=b_s13 output_dir=outputs/b_s13
+exp: b_main
+model: Qwen/Qwen3-1.7B
+method: full
+format: gem
+enable_thinking: false
+train_split: full                # all 35,426 train samples; val-hard is then no longer a clean eval set ...
+eval_sets: [val]                 # ... so only the official validation split is scored
+eval_samples: 0                  # 0 = every validation sample (4,464)
+epochs: 3
+eval_every_epoch: true           # the epoch with the best val micro-F1 is reported and saved
+batch_size: 16
+lr: 2.0e-5
+max_minutes: 45                  # cap on training time (evaluation time is not counted)
+gen_batch_size: 128
+max_new_tokens: 224
+output_dir: outputs/b_main
+results_file: outputs/notebook_B_results.json
+save_model: true

@@ -1,0 +1,23 @@
+# A3: LoRA arm. Compare with a2_qwen3_1.7b_full (same model, data, seed, format, epochs; only the method
+# and its usual learning rate differ).
+exp: a3_qwen3_1.7b_lora
+model: Qwen/Qwen3-1.7B
+method: lora
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+format: gem
+enable_thinking: false
+train_split: fit
+epochs: 2
+eval_every_epoch: true
+batch_size: 16
+lr: 2.0e-4
+max_minutes: 22                  # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 224
+output_dir: outputs/a3_qwen3_1.7b_lora
+results_file: outputs/notebook_A_results.json
+save_model: true
