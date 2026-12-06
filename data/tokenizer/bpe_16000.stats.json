@@ -1,0 +1,78 @@
+{
+  "tokenizer": "bpe_16000.json",
+  "tokenizer_sha256": "ac422ff51053fb32493dbbc9e05c73caf461a83bb32b70644f8374b318add160",
+  "trained_on": {
+    "file": "train.jsonl",
+    "sha256": "4d0535dbc0cdb01ab06e30378349d40c5121e316be1fe42a2de1ec3ad9e2e679"
+  },
+  "vocab_size": 12890,
+  "min_frequency": 2,
+  "special_tokens": {
+    "<pad>": 0,
+    "<bos>": 1,
+    "<eos>": 2,
+    "<unk>": 3,
+    "<S>": 4,
+    "<P>": 5,
+    "<O>": 6
+  },
+  "splits": {
+    "train": {
+      "source_tokens": {
+        "mean": 23.8,
+        "p50": 22,
+        "p95": 45,
+        "p99": 56,
+        "max": 83
+      },
+      "target_tokens": {
+        "mean": 28.7,
+        "p50": 27,
+        "p95": 56,
+        "p99": 72,
+        "max": 109
+      },
+      "unk_tokens": 0,
+      "round_trip_failures": 0,
+      "round_trip_failure_ids": []
+    },
+    "val": {
+      "source_tokens": {
+        "mean": 23.8,
+        "p50": 22,
+        "p95": 45,
+        "p99": 57,
+        "max": 69
+      },
+      "target_tokens": {
+        "mean": 28.8,
+        "p50": 28,
+        "p95": 57,
+        "p99": 73,
+        "max": 92
+      },
+      "unk_tokens": 0,
+      "round_trip_failures": 0,
+      "round_trip_failure_ids": []
+    },
+    "test": {
+      "source_tokens": {
+        "mean": 33.3,
+        "p50": 30,
+        "p95": 66,
+        "p99": 81,
+        "max": 112
+      },
+      "target_tokens": {
+        "mean": 45.0,
+        "p50": 39,
+        "p95": 98,
+        "p99": 133,
+        "max": 178
+      },
+      "unk_tokens": 0,
+      "round_trip_failures": 0,
+      "round_trip_failure_ids": []
+    }
+  }
+}

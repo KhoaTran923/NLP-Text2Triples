@@ -1,0 +1,252 @@
+{
+  "source_files": {
+    "train": {
+      "file": "webnlg_en_train.json",
+      "sha256": "959646a986465c436362dfc44bb4966d5a2d39f2725b39fe32701981daf666d0"
+    },
+    "val": {
+      "file": "webnlg_en_val.json",
+      "sha256": "8214bf87ff0369e505ba5c11cdbbaa1127f7908ad77a75a2f1d1a76730c3a954"
+    },
+    "test": {
+      "file": "webnlg_en_test.json",
+      "sha256": "68a4a919a9b805e17959a52f7d5c14a6083bba1459645b4189824fca468e362d"
+    }
+  },
+  "processed_files": {
+    "train.jsonl": {
+      "rows": 35426,
+      "sha256": "4d0535dbc0cdb01ab06e30378349d40c5121e316be1fe42a2de1ec3ad9e2e679"
+    },
+    "val.jsonl": {
+      "rows": 4464,
+      "sha256": "716a9a50950c857265a6399b1b8818d006c7464ccb1e35711a85150dcf29b22f"
+    },
+    "test.jsonl": {
+      "rows": 5150,
+      "sha256": "48deea52f142ddede9a020cfefb5b0d9466a2ee009d4e888d4d85136a7710889"
+    },
+    "val_1k.jsonl": {
+      "rows": 1000,
+      "sha256": "f87e86d30ca3bd5333f74144158d571a7265b5955bd18b7857b84f08a147185e"
+    }
+  },
+  "val_1k": {
+    "size": 1000,
+    "salt": "webnlg-val-1k",
+    "rule": "one text from each of 1000 val triple sets, both chosen by SHA-256 hash; rows in hash order, so any prefix is a random subset"
+  },
+  "splits": {
+    "train": {
+      "triple_sets": 13211,
+      "texts": 35426,
+      "triples_in_sets": 38399,
+      "distinct_triples": 3838,
+      "distinct_predicates": 372,
+      "distinct_entities": 3193,
+      "texts_by_n_triples": {
+        "1": 7686,
+        "2": 6948,
+        "3": 7610,
+        "4": 7061,
+        "5": 5084,
+        "6": 536,
+        "7": 501
+      },
+      "texts_by_bucket": {
+        "1": 7686,
+        "2": 6948,
+        ">=3": 20792
+      },
+      "texts_seen_category": 35426,
+      "texts_unseen_category": 0,
+      "texts_by_category": {
+        "Food": 3620,
+        "Artist": 3398,
+        "Politician": 3216,
+        "MeanOfTransportation": 3102,
+        "City": 3023,
+        "Airport": 2817,
+        "WrittenWork": 2465,
+        "Athlete": 2459,
+        "Building": 2378,
+        "SportsTeam": 1996,
+        "CelestialBody": 1692,
+        "Astronaut": 1527,
+        "University": 1112,
+        "Company": 1086,
+        "Monument": 786,
+        "ComicsCharacter": 749
+      },
+      "text_words": {
+        "mean": 19.8,
+        "p50": 18,
+        "p95": 37,
+        "p99": 46,
+        "max": 72
+      },
+      "target_words": {
+        "mean": 25.3,
+        "p50": 24,
+        "p95": 48,
+        "p99": 62,
+        "max": 109
+      },
+      "texts_occurring_more_than_once": 93,
+      "notes": {}
+    },
+    "val": {
+      "triple_sets": 1667,
+      "texts": 4464,
+      "triples_in_sets": 4841,
+      "distinct_triples": 2211,
+      "distinct_predicates": 290,
+      "distinct_entities": 2055,
+      "texts_by_n_triples": {
+        "1": 961,
+        "2": 875,
+        "3": 952,
+        "4": 901,
+        "5": 647,
+        "6": 70,
+        "7": 58
+      },
+      "texts_by_bucket": {
+        "1": 961,
+        "2": 875,
+        ">=3": 2628
+      },
+      "texts_seen_category": 4464,
+      "texts_unseen_category": 0,
+      "texts_by_category": {
+        "Food": 455,
+        "Artist": 433,
+        "Politician": 412,
+        "MeanOfTransportation": 389,
+        "City": 367,
+        "Airport": 338,
+        "WrittenWork": 316,
+        "Athlete": 313,
+        "Building": 299,
+        "SportsTeam": 249,
+        "CelestialBody": 215,
+        "Astronaut": 187,
+        "Company": 155,
+        "University": 141,
+        "ComicsCharacter": 100,
+        "Monument": 95
+      },
+      "text_words": {
+        "mean": 19.8,
+        "p50": 18,
+        "p95": 38,
+        "p99": 47,
+        "max": 64
+      },
+      "target_words": {
+        "mean": 25.3,
+        "p50": 24,
+        "p95": 47,
+        "p99": 63,
+        "max": 92
+      },
+      "texts_occurring_more_than_once": 2,
+      "notes": {}
+    },
+    "test": {
+      "triple_sets": 1779,
+      "texts": 5150,
+      "triples_in_sets": 5639,
+      "distinct_triples": 770,
+      "distinct_predicates": 220,
+      "distinct_entities": 718,
+      "texts_by_n_triples": {
+        "1": 1013,
+        "2": 1026,
+        "3": 1039,
+        "4": 889,
+        "5": 627,
+        "6": 325,
+        "7": 231
+      },
+      "texts_by_bucket": {
+        "1": 1013,
+        "2": 1026,
+        ">=3": 3111
+      },
+      "texts_seen_category": 2789,
+      "texts_unseen_category": 2361,
+      "texts_by_category": {
+        "MusicalWork": 838,
+        "Film": 779,
+        "Scientist": 744,
+        "Artist": 308,
+        "Airport": 268,
+        "University": 260,
+        "Astronaut": 240,
+        "City": 238,
+        "Company": 203,
+        "MeanOfTransportation": 167,
+        "Athlete": 148,
+        "CelestialBody": 145,
+        "Food": 135,
+        "Building": 133,
+        "Monument": 131,
+        "WrittenWork": 122,
+        "SportsTeam": 117,
+        "ComicsCharacter": 89,
+        "Politician": 85
+      },
+      "text_words": {
+        "mean": 22.0,
+        "p50": 20,
+        "p95": 45,
+        "p99": 57,
+        "max": 80
+      },
+      "target_words": {
+        "mean": 28.9,
+        "p50": 26,
+        "p95": 65,
+        "p99": 82,
+        "max": 96
+      },
+      "texts_occurring_more_than_once": 0,
+      "notes": {}
+    }
+  },
+  "overlap_with_train": {
+    "val": {
+      "texts": 4464,
+      "texts_also_in_train": 20,
+      "triple_sets_also_in_train": 14,
+      "triples_seen_in_train_pct": 99.19,
+      "triples_with_unseen_predicate_pct": 0.0,
+      "predicates_unseen_in_train": 0
+    },
+    "test": {
+      "texts": 5150,
+      "texts_also_in_train": 0,
+      "triple_sets_also_in_train": 0,
+      "triples_seen_in_train_pct": 36.62,
+      "triples_with_unseen_predicate_pct": 16.71,
+      "predicates_unseen_in_train": 39
+    },
+    "test_seen_category": {
+      "texts": 2789,
+      "texts_also_in_train": 0,
+      "triple_sets_also_in_train": 0,
+      "triples_seen_in_train_pct": 61.5,
+      "triples_with_unseen_predicate_pct": 2.58,
+      "predicates_unseen_in_train": 10
+    },
+    "test_unseen_category": {
+      "texts": 2361,
+      "texts_also_in_train": 0,
+      "triple_sets_also_in_train": 0,
+      "triples_seen_in_train_pct": 0.82,
+      "triples_with_unseen_predicate_pct": 37.02,
+      "predicates_unseen_in_train": 31
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "n_examples": 64,
+  "steps": 300,
+  "lr": 0.0003,
+  "eval_nll": 0.00326,
+  "exact_string_matches": 64,
+  "no_eos": 0,
+  "micro_f1": 1.0,
+  "exact_set_accuracy": 1.0,
+  "time_s": 16.0,
+  "parameters": 48242496,
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "compute_capability": "12.0"
+  },
+  "date": "2026-12-06T12:46:23+07:00",
+  "curve": [
+    {
+      "step": 1,
+      "train_nll": 9.5428
+    },
+    {
+      "step": 25,
+      "train_nll": 3.6012
+    },
+    {
+      "step": 50,
+      "train_nll": 1.4833
+    },
+    {
+      "step": 75,
+      "train_nll": 0.5938
+    },
+    {
+      "step": 100,
+      "train_nll": 0.2522
+    },
+    {
+      "step": 125,
+      "train_nll": 0.1271
+    },
+    {
+      "step": 150,
+      "train_nll": 0.0817
+    },
+    {
+      "step": 175,
+      "train_nll": 0.0289
+    },
+    {
+      "step": 200,
+      "train_nll": 0.0291
+    },
+    {
+      "step": 225,
+      "train_nll": 0.0223
+    },
+    {
+      "step": 250,
+      "train_nll": 0.1123
+    },
+    {
+      "step": 275,
+      "train_nll": 0.0157
+    },
+    {
+      "step": 300,
+      "train_nll": 0.0113
+    }
+  ],
+  "failures": []
+}

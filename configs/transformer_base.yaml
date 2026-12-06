@@ -1,0 +1,52 @@
+# Method 1 baseline: Transformer base trained from scratch.
+#   python -m src.train_transformer --config configs/transformer_base.yaml
+# Paths are relative to the repository root.
+
+seed: 13
+
+data:
+  train: data/processed/train.jsonl
+  val: data/processed/val.jsonl          # validation loss on all 4,464 texts
+  val_subset: data/processed/val_1k.jsonl  # greedy decoding + F1 every epoch (model selection)
+  tokenizer: data/tokenizer/bpe_8000.json
+  max_src_len: 256   # longest train source: 91 tokens, so nothing is cut
+  max_tgt_len: 256   # target + <eos>; longest train target: 109 tokens
+
+model:
+  d_model: 512
+  n_heads: 8
+  d_ff: 2048
+  n_encoder_layers: 6
+  n_decoder_layers: 6
+  dropout: 0.1        # embeddings, every sub-layer output, FFN hidden layer
+  attn_dropout: 0.1   # attention weights
+  max_len: 512        # positions covered by the sinusoidal encoding
+  norm_first: false   # Post-LN as in the paper; true = Pre-LN
+  ln_eps: 1.0e-5
+
+training:
+  max_tokens: 4096    # per batch: n_texts * max(source length, target length + 1)
+  max_epochs: 60
+  max_steps: null     # optional cap on optimiser steps (smoke tests)
+  patience: 10        # stop after this many epochs without a better val_1k micro F1
+  warmup_steps: 4000
+  lr_scale: 1.0       # lr = lr_scale * d_model^-0.5 * min(step^-0.5, step * warmup^-1.5); peak 7.0e-4
+  betas: [0.9, 0.98]
+  eps: 1.0e-9
+  weight_decay: 0.0
+  label_smoothing: 0.1
+  clip_norm: 1.0
+  bf16: true          # bf16 autocast for the training steps on CUDA; ignored on CPU
+  log_every: 100      # steps between rows of steps.csv
+  max_nonfinite_steps: 20  # skipped NaN/inf steps tolerated before the run is declared diverged
+
+decoding:             # greedy generation, and the validation loss computed with it
+  bf16: false         # float32: outputs (almost) never depend on which texts share a batch
+  max_len: 256        # generation cap: decoding stops at <eos>; > 2x the longest train target
+  batch_size: 500     # texts per batch; decoding is bound by per-step overhead, so bigger is faster
+
+overfit:              # --overfit-batch: memorise one batch to check masks, shifts and decoding
+  n_examples: 64
+  steps: 300
+  lr: 3.0e-4
+  warmup_steps: 50
