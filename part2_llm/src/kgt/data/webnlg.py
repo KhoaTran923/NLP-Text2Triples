@@ -130,8 +130,10 @@ def val_hard_split(
 ) -> tuple[list[Sample], list[Sample]]:
     """Split train by whole categories into ``(fit, held_out)``.
 
-    Splitting by category (never by row) keeps every triple set on one side, so
-    there is no leakage between the two parts.
+    Splitting by whole categories (never by row) keeps rows of one category together,
+    but the same triple set can appear under two categories: 18 triple sets occur on both
+    sides (53 held-out rows); 7 of those rows are among the 1,000 val_hard rows used in the
+    experiments (measured: they raise val_hard micro-F1 by about 0.001).
     """
     held = set(holdout)
     unknown = held - categories(train)

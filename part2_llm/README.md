@@ -67,7 +67,11 @@ python -m pytest -q             # test thuần CPU
   `validation.parquet` (và `test.parquet` nếu có); thiếu thì các test đó tự skip. `kgt.data.load_samples` cũng tự
   tải split còn thiếu về `KGT_DATA_DIR` (mặc định `./data`, đã git-ignore).
 - Test tải tokenizer thật từ Hugging Face chỉ chạy khi đặt `KGT_NET_TESTS=1`.
-- Kết quả lần kiểm gần nhất (CPU, có train/validation, không có test.parquet): 251 passed, 12 skipped.
+- Kết quả lần kiểm gần nhất (CPU, có train/validation, không có test.parquet): 254 passed, 12 skipped.
+- Phiên bản thư viện của các run cuối (theo `result.json` của Notebook E/F2 và `adapter_config.json`): torch 2.14.1
+  (CUDA 13.0), transformers 5.22.1, peft 0.21.2. Base model `Qwen/Qwen3-4B` được tải theo tên, không ghim revision;
+  nhánh `main` của repo này trên Hugging Face không đổi từ 2025-07-26 (commit `1cfa9a72`), trước mọi run của dự án,
+  nên nhiều khả năng mọi run đã dùng commit đó (suy từ lịch sử repo HF; run không ghi lại revision).
 
 Chạy thử đầu-cuối trên CPU trong vài giây (model tí hon ngẫu nhiên, chỉ để kiểm pipeline):
 
@@ -98,7 +102,7 @@ Gộp dự đoán test thành knowledge graph (không cần GPU):
 python -m kgt.kg_merge --input results/predictions/t1_grpo_v2_full_s13_test.jsonl.gz --field vote_pred --out outputs/kg
 ```
 
-Với file trên: 5,150 văn bản, 14,985 triple, 2,097 triple duy nhất, 1,113 node, 383 predicate, 15 thành phần liên
+Với file trên: 5,150 văn bản, 14,985 triple, 2,169 triple duy nhất, 1,151 node, 383 predicate, 14 thành phần liên
 thông.
 
 ## Notebook
@@ -112,7 +116,7 @@ và block G1 thuộc Bài 1 nên không có ở đây; không có H2. Các confi
 | `exploration/notebook_A` (+ B) | A1 định dạng output, A2 chọn LLM, A3 full FT vs LoRA, A4 zero-shot/thinking (1 seed, `fit`); B: Flan-T5-large full FT, 3 seed (chọn theo quy tắc của A lúc đó; sau bị loại vì đã thấy WebNLG trong FLAN, chỉ còn là baseline) | `approach.md` §2, §2.1 (`a2_*`, `a3_*`, `a4_*`); val Flan-T5-large (`b_flan_t5_large_full_s*`) | H100 (thuê) | không; B cấp model Flan-T5-large cho T3 |
 | `exploration/notebook_C` | GRPO v1 trên Qwen3-1.7B (3 seed), Flan-T5-xl LoRA | `c_grpo_s*` (`approach.md` §4) | H100 (thuê) | không |
 | `notebook_E` | E1 đối chứng `t5-v1_1-large` (kiểm nhiễm FLAN); E2 SFT Qwen3-4B LoRA full, **seed 13** | `e1_*` (`approach.md` §2), `e2_qwen3_4b_lora_full_s13` | A100-40GB | có (SFT s13) |
-| `exploration/notebook_F1` | Thăm dò Consensus (vote, Set-MBR, K = 8/16) và cổng GRPO v2 trên `fit` (kèm đối chứng SFT cùng compute) | `f1c_*` (`approach.md` §4) | A100-40GB | không |
+| `exploration/notebook_F1` | Thăm dò Consensus (vote, Set-MBR, K = 8/16) và cổng GRPO v2 trên `fit` (kèm đối chứng SFT tiếp thêm 4,800 mẫu, không cùng thời gian GPU) | `f1c_*` (`approach.md` §4) | A100-40GB | không |
 | `notebook_F2` | F2a GRPO v2 + Consensus trên `fit`; F2b SFT full **seed 2, 3**; F2c GRPO v2 full 3 seed + chấm lại trên toàn bộ val | `e2_*_s{2,3}`, `f2_*` (`summary.md` §2, §6, `logs/`) | A100-80GB | có (SFT s2/s3, GRPO v2) |
 | `exploration/notebook_G` | G2 đối chứng định dạng (Qwen3-0.6B) và T5 không FLAN; G3 GRPO v2 thêm seed 2, 3, bỏ EntitySwap, reward cũ; G4 LoRA r32, Qwen2.5-3B | `g2_*`, `g3_*`, `g4_*` (`approach.md` §1, §2, §4) | L4, RTX PRO 6000 | không |
 | `notebook_H1` | Consensus 3 seed trên val (`fit` và `full`) để **khoá τ** trước khi mở test | `h1*` (`summary.md` §2, §5) | RTX PRO 6000 | có (khoá τ) |
@@ -128,7 +132,8 @@ Notebook A và C chạy trên một máy H100 thuê; các notebook còn lại ch
    các adapter LoRA do notebook trước sinh ra (ví dụ T cần 6 adapter `e2_*`/`f2_*`, tải được từ HF Hub ở trên, và
    model Flan-T5-large đã fine-tune). Danh sách chính xác nằm ở ô markdown đầu của từng notebook.
 3. Chọn GPU theo cột GPU ở bảng trên, chạy từ trên xuống. Notebook có `MODE = "dry"` để chạy thử trên CPU với model
-   tí hon, có giới hạn thời gian chạy và tự resume từ Drive nếu phiên bị ngắt.
+   tí hon và có giới hạn thời gian chạy. F2, H1, T (và G, I trong `exploration/`) tự khôi phục kết quả từ Drive khi
+   sang runtime mới; E, F1 chỉ bỏ qua run đã xong trong cùng một runtime; A, C không có resume.
 
 Ghi chú:
 - Mã ADR-xxx trong notebook và comment là quyết định thiết kế nội bộ; nội dung cần thiết đã có trong

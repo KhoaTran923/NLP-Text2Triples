@@ -61,7 +61,10 @@ Lấy từ `breakdown` (`by_size`, `by_category`) trong [`metrics/t{1,2}_*/conse
 | SFT + Consensus | 0.5120 ± 0.0110 | 0.6156 ± 0.0022 | 0.6077 ± 0.0011 | 0.1375 ± 0.0087 | 0.4044 ± 0.0177 | 0.4578 ± 0.0068 |
 | SFT greedy | 0.5034 ± 0.0134 | 0.5961 ± 0.0061 | 0.5686 ± 0.0042 | 0.1222 ± 0.0099 | 0.3798 ± 0.0213 | 0.4402 ± 0.0085 |
 
-Cách đọc: văn bản chỉ có 1 triple lại khó nhất (≈ 0.55 so với ≈ 0.64–0.66 ở nhóm còn lại). Consensus tăng nhiều
+Cách đọc: văn bản chỉ có 1 triple có F1 thấp nhất (≈ 0.55 so với ≈ 0.64–0.66), nhưng một phần là do thành phần
+category: 66% văn bản 1 triple thuộc category unseen (671/1,013, so với 46% trên toàn test). Tách theo seen/unseen
+(tính lại từ `results/predictions/`, GRPO v2 + Consensus, 3 seed), xu hướng khác nhau: ở category seen, 1 triple
+vẫn thấp nhất (0.710 / 0.819 / 0.827 cho 1 / 2 / ≥ 3 triple); ở category unseen thì ngược lại (0.467 / 0.430 / 0.329). Consensus tăng nhiều
 nhất ở nhóm ≥ 3 triple (+0.030 với GRPO, +0.039 với SFT) và ít nhất ở nhóm 1 triple (+0.007 / +0.009). Ba category
 unseen chênh nhau rất lớn: MusicalWork chỉ ≈ 0.16 trong khi Scientist ≈ 0.50.
 
@@ -107,15 +110,18 @@ với `scipy.stats.ttest_rel`.)
 
 **Lưu ý:** trường `win_rate_a` trong file JSON, trường `p_better` trong các `consensus_summary.json` (và chữ `p=`
 mà `kgt.llm.eval_consensus`, Notebook F1/H1 in ra), cùng cột `win(A>B)` của Notebook T, đều là **tỉ lệ lần resample
-mà A > B**, **không phải p-value**. Kiểm định thống kê ở cấp seed là paired t ở mục 3.1. Bootstrap theo văn bản cũng chưa tính đến việc 5,150 văn bản chỉ có 1,779 triple set (các
-văn bản cùng triple set không độc lập), nên CI có thể hẹp hơn thực tế (giả thuyết, chưa đo).
+mà A > B**, **không phải p-value**. Kiểm định thống kê ở cấp seed là paired t ở mục 3.1. Bootstrap theo văn bản chưa tính đến việc 5,150 văn bản chỉ có 1,779 triple set (các
+văn bản cùng triple set không độc lập). Lấy mẫu lại theo cụm triple set trên cùng dự đoán (2,000 lần, seed 0) cho
+hai so sánh GRPO+Cons vs SFT+Cons và GRPO+Cons vs GRPO greedy ở 3 seed: CI rộng hơn 10–36% nhưng vẫn không chứa 0
+ở cả 6 phép so (ví dụ s3, GRPO+Cons vs SFT+Cons: [+0.0176, +0.0267] thành [+0.0169, +0.0275]); các so sánh khác
+chưa đo lại theo cụm.
 
 ### 3.3. Cách đọc
 
 - **GRPO v2 > SFT** trên test, 3/3 seed, cả greedy (p = 0.025) lẫn khi có Consensus (p = 0.029). Theo ablation
-  trên val_hard (mục 4 và [`docs/approach.md`](../docs/approach.md)), mức tăng này là **tương tác RL × EntitySwap**:
-  GRPO không EntitySwap (Δ +0.0057) và SFT có EntitySwap (Δ −0.0068) đều không
-  tạo ra nó; cả hai ablation chỉ có 1 seed.
+  trên val_hard (mục 4 và [`docs/approach.md`](../docs/approach.md)), GRPO không EntitySwap (Δ +0.0057) và SFT có
+  EntitySwap (Δ −0.0068) đều không tạo ra mức tăng tương tự. Điều này **gợi ý** vai trò của EntitySwap khi làm prompt
+  RL, chưa xác nhận tính cần thiết hoặc tương tác RL × EntitySwap (cả hai ablation chỉ có 1 seed).
 - **Consensus > greedy** cho cả hai backbone, 3/3 seed (GRPO p = 0.002, SFT p = 0.006). Đổi lại, Consensus tốn
   khoảng **8× suy luận** (K = 8 mẫu), macro-F1 chỉ tăng +0.0030 (GRPO) / +0.0026 (SFT), và **exact-set giảm** ở
   3/3 seed với GRPO (−0.0039 / −0.0033 / −0.0029). Không thể viết "Consensus thắng trên mọi metric".
@@ -177,3 +183,20 @@ model, sinh greedy và K mẫu, chấm điểm. "Train" là thời gian của v�
 
 [`predictions/`](predictions/README.md) chứa dự đoán greedy và vote của 6 run Qwen3-4B ở mục 1, đúng các dự đoán đã
 cho ra số trong bảng.
+
+## 8. Hạn chế đã biết
+
+- **val_hard:** 18 triple set xuất hiện ở cả `fit` và phần held-out (khác category), chiếm 7/1,000 mẫu val_hard; bỏ
+  chúng thì micro-F1 giảm 0.0011–0.0012 ở mọi run đo được, chênh lệch giữa các cấu hình đổi dưới 0.0001.
+- **EntitySwap:** ánh xạ thay theo từng từ, nên một entity không có nguyên văn trong văn bản nhưng chung từ với entity
+  được chọn cũng bị đổi tên (`United_States` thành `Atlted_States` trong khi văn bản ghi "US"). Một kiểm tra heuristic
+  đánh dấu 775/27,561 lượt swap trên train (có dương tính giả); tác động lên mô hình đã huấn luyện chưa đo.
+- **Scorer:** quy tắc bỏ ngoặc cuối object (theo script chính thức) có thể tính đúng triple khác qualifier với gold;
+  mức ảnh hưởng trên test chưa đo chặt.
+- **Đối chứng SFT tiếp** (`approach.md` §4): 4,800 mẫu, bằng ngân sách prompt *dự kiến* của GRPO (300 step × 16);
+  GRPO thực tế dừng ở 158 step (158 × 16 = 2,528 lượt prompt danh nghĩa, chưa tính lọc và lấy mẫu lại), và hai bên
+  không cùng thời gian GPU.
+- **Ablation trên `fit`:** noswap, oldrew, i2 chỉ 1 seed; các run GRPO trên `fit` không hoàn toàn cùng cấu hình.
+- **Consensus trên val:** `best_tau` được chọn trên chính dữ liệu đang chấm, nên số Consensus trên val là giá trị tốt
+  nhất trên lưới τ (lạc quan nhẹ). Test chỉ dùng τ = 0.625 khoá trước.
+- **Tái lập:** base model không ghim revision (xem README, mục Cài đặt).

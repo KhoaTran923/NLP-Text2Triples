@@ -287,6 +287,24 @@ def test_offline_from_samples_cli_writes_summary_and_predictions():
                 assert all(row["method"] == method and row["k"] == k for row in lines)
 
 
+def test_offline_refuses_tau_sweep_on_test():
+    records = _build_synthetic_records()
+    with tempfile.TemporaryDirectory() as td:
+        tmp = Path(td)
+        samples_path = tmp / "samples_k8_test.jsonl"
+        eval_consensus.write_jsonl(samples_path, records)
+        out_dir = tmp / "out"
+        _assert_raises(ValueError, eval_consensus.main, [
+            "--from-samples", str(samples_path), "--taus", "0.5", "0.625", "--bootstrap", "10", "--out", str(out_dir),
+        ])
+        assert not (out_dir / "consensus_summary.json").exists()
+        summary = eval_consensus.main([
+            "--from-samples", str(samples_path), "--taus", "0.625", "--bootstrap", "10", "--out", str(out_dir),
+        ])
+        assert summary["taus"] == [0.625] and "test" in summary["splits"]
+    eval_consensus.check_test_taus(["val"], [0.25, 0.5])          # sweeps stay allowed off test
+
+
 def test_refuses_test_split_when_allow_test_false():
     # Direct guardrail checks (pure Python).
     _assert_raises(ValueError, eval_consensus.validate_splits, ["test"], False)

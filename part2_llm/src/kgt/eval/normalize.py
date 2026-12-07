@@ -44,6 +44,18 @@ def normalize_triple(triple: Sequence[str], quotes: str = "strip") -> Triple:
     return subj, pred, obj
 
 
+def normalize_label(text: str, quotes: str = "strip") -> str:
+    """Normalize one entity or predicate label the same way in every position.
+
+    Same text rules as :func:`normalize_triple` but **without** the object-only parenthetical
+    rule, so ``Castle_(comics)`` and ``Castle_(novel)`` stay distinct and an entity gets the
+    same id as subject and as object. Used for Knowledge Graph node ids, never for scoring.
+    """
+    if quotes not in _VALID_QUOTES:
+        raise ValueError(f"quotes must be one of {_VALID_QUOTES}, got {quotes!r}")
+    return _normalize_text(str(text), quotes)
+
+
 def normalize_set(triples: Iterable[Sequence[str]], quotes: str = "strip") -> frozenset[Triple]:
     """Normalize and de-duplicate a collection of triples (order is irrelevant)."""
     return frozenset(normalize_triple(t, quotes) for t in triples)

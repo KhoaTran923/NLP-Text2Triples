@@ -1,6 +1,8 @@
 # E control: continued SFT from the same Qwen3-4B LoRA adapter for the same number of
 # prompt updates as GRPO v2 (~4,800 samples = 300 steps x batch_size 16), to verify that
 # any gain of e_grpo_v2_qwen3_4b.yaml comes from RL rather than extra gradient steps.
+# Note: this matches the planned number of prompts, not GPU time (GRPO takes ~17x longer
+# and stopped at 158/300 steps), so it cannot rule out a benefit of extra compute in general.
 exp: e_sft_ctrl_qwen3_4b
 model: Qwen/Qwen3-4B
 method: lora

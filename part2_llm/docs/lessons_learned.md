@@ -15,7 +15,7 @@ chạm test.
 | **Set-MBR** (bản xấp xỉ, chỉ tìm trên các tập tiền tố) thay cho vote | thua vote τ = 0.625 trên mọi tập; MBR giữ quá nhiều triple nhiễu khi gặp entity lạ | [đã đo] |
 | τ = 0.750 thay cho 0.625 | val_hard +0.0062 / +0.0068 / −0.0031, không đạt quy tắc 3/3 seed; trên val 4,464 ngang F1 nhưng exact-set −0.0086 | [đã đo] |
 | LoRA r = 32 thay cho r = 16 (Qwen3-4B) | val_hard 0.4723 vs 0.5099 (r32 chỉ chạy 2,853/3,720 step do giới hạn thời gian, 1 seed: chưa phải so sánh công bằng) | [đã đo, 1 seed] |
-| SFT thêm cùng lượng compute với GRPO | −0.0005 val_hard so với SFT: mức tăng của GRPO không phải do "train thêm" | [đã đo, 1 seed] |
+| SFT tiếp thêm 4,800 mẫu (bằng ngân sách prompt dự kiến của GRPO, không cùng thời gian GPU) | −0.0005 val_hard so với SFT: lần SFT tiếp này không giúp; chưa loại trừ lợi ích của việc dùng thêm compute | [đã đo, 1 seed] |
 | GRPO v2 **không** EntitySwap | +0.0057 val_hard, nhỏ so với +0.0334 của GRPO v2 có EntitySwap | [đã đo, 1 seed] |
 | EntitySwap làm **dữ liệu SFT** (không RL) | −0.0068 val_hard so với greedy cùng đường của a2 | [đã đo, 1 seed, †] |
 
@@ -63,7 +63,8 @@ không sửa được loại lỗi này; chỉ đổi model/huấn luyện mới
 - **`win` không phải p-value.** `paired_bootstrap` trả tỉ lệ lần resample mà A > B; kết luận "tốt hơn" dùng paired t
   theo seed. Bootstrap theo văn bản cũng bỏ qua việc nhiều văn bản dùng chung một triple set.
 - **Đặt tên đúng điều đã đo.** GRPO và Consensus **bổ trợ nhưng sub-additive**; Consensus là self-consistency voting
-  mức triple; mức tăng của GRPO v2 là **tương tác RL × EntitySwap**.
+  mức triple; ablation **gợi ý** vai trò của EntitySwap trong mức tăng của GRPO v2, chưa xác nhận tương tác
+  RL × EntitySwap (ablation 1 seed).
 - **Val chính thức không đủ.** Val gần như không có entity lạ nên bão hoà ~0.95; cần một tập giữ lại theo category
   (val_hard) để chọn thiết kế, đồng thời biết rằng nó chỉ là proxy một phần của test-unseen.
 - **So cùng điều kiện.** Khi so hai hệ thống, giữ nguyên mọi yếu tố trừ một (ví dụ Flan-T5 vs Qwen: cùng greedy,

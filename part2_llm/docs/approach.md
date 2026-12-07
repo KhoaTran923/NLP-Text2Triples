@@ -129,16 +129,26 @@ Ablation trên `fit`, so với SFT, val_hard 1,000 mẫu (1 seed trừ khi ghi k
 | Cấu hình | val_hard | Δ so với SFT |
 |---|---:|---|
 | SFT (adapter a2, `a2_qwen3_4b_lora`) | 0.5099 | — |
-| SFT thêm cùng compute (`f1c_sft_ctrl_qwen3_4b_s13`) | 0.5094 | −0.0005, không có ý nghĩa |
+| SFT tiếp thêm 4,800 mẫu (`f1c_sft_ctrl_qwen3_4b_s13`, ‡) | 0.5094 | −0.0005, không có ý nghĩa |
 | GRPO v2 **không** EntitySwap (`g3_grpo_v2_noswap_s13`) | 0.5156 | +0.0057, không có ý nghĩa |
 | GRPO v2 reward cũ, có EntitySwap (`g3_grpo_v2_oldrew_s13`) | 0.5393 | +0.0294 |
 | **GRPO v2** (3 seed: `f1c_grpo_v2_qwen3_4b_s13`, `g3_grpo_v2_fit_s{2,3}`) | **0.5433 ± 0.0050** | thắng SFT ở 3/3 seed |
 | SFT + EntitySwap 0.5 làm dữ liệu SFT (`i2`, †; greedy cùng đường `i2c`) | 0.5037 | −0.0068 so với greedy cùng đường của a2 (`i0`, 0.5106) |
 
-Diễn giải: mức tăng của GRPO v2 là **tương tác RL × EntitySwap** — RL không swap không tăng, swap trong SFT cũng
-không tăng; mức ~+0.03 chỉ xuất hiện khi entity-swapped prompts được dùng **cho RL** **[đã đo, nhưng các ablation
-chỉ 1 seed]**. Cơ chế vì sao tương tác này hiệu quả (RL học hành vi "chép entity" trên phân phối lạ) là
-**[giả thuyết]**. Trên test, GRPO v2 > SFT ở 3/3 seed (greedy +0.0415, p = 0.025) **[đã đo]**.
+‡ Số mẫu bằng ngân sách prompt *dự kiến* của GRPO (300 step × 16; thực tế GRPO dừng ở 158 step, tức 2,528 lượt
+prompt danh nghĩa chưa tính lọc và lấy mẫu lại), **không** cùng thời gian GPU: SFT train 6.4
+phút cho 300 step; GRPO v2 s13 train 110.7 phút và dừng ở 158/300 step do giới hạn thời gian (khoảng 17× thời gian
+train). Đối chứng này chỉ cho biết lần SFT tiếp này không cải thiện, chưa loại trừ lợi ích của việc dùng thêm compute
+nói chung **[đã đo]**.
+
+Diễn giải: ba run GRPO v2 có EntitySwap đều cao hơn run GRPO noswap duy nhất (+0.024 đến +0.033), còn dùng
+EntitySwap trong SFT (1 seed) không tăng. Kết quả **gợi ý** vai trò của EntitySwap khi làm prompt RL, **chưa xác nhận**
+tính cần thiết hoặc tương tác RL × EntitySwap **[đã đo; noswap, oldrew, i2 chỉ 1 seed]**. Các run không hoàn toàn cùng
+cấu hình: `f1c_grpo_v2_qwen3_4b_s13` dừng ở 158 step (`update_tokens` 2048), `g3_grpo_v2_fit_s{2,3}` chạy 160 step
+(`update_tokens` 8192), còn noswap/oldrew s13 chạy theo cấu hình của g3 (160 step, 8192) nhưng được so với f1c
+s13, nên chính phép so này cũng lệch cấu hình; mọi run trên `fit` khởi tạo từ cùng adapter SFT
+seed 13, nên ± 0.0050 có thể đánh giá thấp phương sai. Hạn chế này chỉ áp dụng cho nhánh `fit`; bảng test dùng ba
+adapter SFT riêng. Cơ chế (RL học hành vi "chép entity" trên phân phối lạ) là **[giả thuyết]**. Trên test, GRPO v2 > SFT ở 3/3 seed (greedy +0.0415, p = 0.025) **[đã đo]**.
 
 ## 5. Cải tiến 2: Test-Time Triple Consensus (self-consistency voting mức triple)
 

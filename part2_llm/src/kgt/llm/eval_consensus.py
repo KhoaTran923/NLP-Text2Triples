@@ -82,6 +82,16 @@ def validate_splits(
     return clean
 
 
+def check_test_taus(splits: Sequence[str], taus: Sequence[float]) -> None:
+    """Refuse a tau sweep on ``test``: the threshold must be fixed beforehand on validation.
+
+    With several taus the summary reports the best one (``best_tau``), which would select
+    tau on the test split itself.
+    """
+    if "test" in splits and len({float(t) for t in taus}) != 1:
+        raise ValueError(f"test split needs exactly one pre-registered tau, got {list(taus)}")
+
+
 def infer_split_name(samples_path: str | Path) -> str:
     """Infer split label from ``samples_k16_val_hard.jsonl`` -> ``'val_hard'``."""
     stem = Path(samples_path).stem
@@ -393,6 +403,7 @@ def run_offline(
         ks_use = _normalize_ks(ks)
 
     split = split_name or infer_split_name(src)
+    check_test_taus([split], taus)
     target_dir = Path(out_dir) if out_dir is not None else src.parent
     target_dir.mkdir(parents=True, exist_ok=True)
 
@@ -446,6 +457,7 @@ def run_inference(
         allow_test=cfg.allow_test,
         train_split=cfg.train_split,
     )
+    check_test_taus(chosen_splits, taus)
     if ks is None:
         ks_use = _normalize_ks(DEFAULT_KS if k is None else [k])
     else:

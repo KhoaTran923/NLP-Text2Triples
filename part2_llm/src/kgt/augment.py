@@ -9,6 +9,11 @@ target triples; a new name cannot be recalled, only copied.
 
 1. Only subjects/objects written verbatim in the text are candidates (renaming
    ``United_States`` when the text says ``US`` would make an underivable target).
+   **Known limitation:** the mapping of step 3 is per word, so an entity that is *not*
+   verbatim but shares a word with a selected one is rewritten too (``United_States``
+   can become ``Atlted_States`` while the text still says ``US``). A heuristic check
+   flags 775 of 27,561 swaps on train at ``rate=0.5`` (with some false positives); the
+   effect on training was not measured.
 2. Each candidate is selected with probability ``rate``; each of its capitalized words
    and numbers is replaced by a made-up word (start of one training word + end of
    another) or random digits. Lower-case words and punctuation stay.

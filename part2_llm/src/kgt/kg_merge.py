@@ -9,7 +9,10 @@ labeled Knowledge Graph:
 * Every input record is one text: its id comes from ``id`` (or ``sample_id``) and
   its triples from one chosen field (``--field``: ``vote_pred``, ``greedy_pred``,
   ``pred`` ...); ``None`` in that field marks an unparsable output.
-* Normalization and deduplication delegate exclusively to ``kgt.eval.normalize``.
+* Normalization and deduplication delegate exclusively to ``kgt.eval.normalize``
+  (``normalize_label``): the metric's object-only rule that drops a trailing
+  parenthetical is *not* applied, so ``Castle_(comics)`` and ``Castle_(novel)`` stay
+  separate nodes and an entity has the same node id as subject and as object.
 * Each canonical entity and predicate keeps its most frequent raw surface form
   as the display label (ties broken lexicographically for determinism).
 * Every merged node and edge retains provenance (``doc_ids`` and ``support_count``).
@@ -25,7 +28,7 @@ from collections import Counter, defaultdict, deque
 from pathlib import Path
 from typing import Any, Iterable, Mapping, Sequence
 
-from kgt.eval.normalize import Triple, normalize_triple
+from kgt.eval.normalize import Triple, normalize_label
 
 DEFAULT_FIELD = "vote_pred"
 
@@ -112,7 +115,7 @@ def merge_knowledge_graph(
     field:
         Record key holding the predicted triples (``None`` = unparsable output).
     quotes:
-        Passed directly to ``kgt.eval.normalize.normalize_triple`` (``"strip"`` or ``"keep"``).
+        Passed directly to ``kgt.eval.normalize.normalize_label`` (``"strip"`` or ``"keep"``).
     top_k:
         Number of top entities and predicates included in ``stats``.
     """
@@ -133,7 +136,9 @@ def merge_knowledge_graph(
             continue
 
         for raw_triple in triples:
-            cs, cp, co = normalize_triple(raw_triple, quotes=quotes)
+            if len(raw_triple) != 3:
+                raise ValueError(f"a triple needs exactly 3 components, got {len(raw_triple)}: {raw_triple!r}")
+            cs, cp, co = (normalize_label(part, quotes=quotes) for part in raw_triple)
             n_raw_triples += 1
 
             s_surf = str(raw_triple[0]).strip()

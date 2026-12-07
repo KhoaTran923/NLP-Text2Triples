@@ -115,8 +115,23 @@ def test_quotes_keep_option_and_object_parenthetical():
     kg_strip = merge_knowledge_graph(records, quotes="strip")
     kg_keep = merge_knowledge_graph(records, quotes="keep")
 
-    assert kg_strip["stats"]["n_unique_triples"] == 2
-    assert kg_keep["stats"]["n_unique_triples"] == 3  # '"foo"' != 'foo' under quotes="keep"
+    # The metric drops an object's trailing parenthetical; KG node ids keep it.
+    assert kg_strip["stats"]["n_unique_triples"] == 3   # Bar_(city) and Bar stay distinct
+    assert kg_keep["stats"]["n_unique_triples"] == 4    # and '"foo"' != 'foo' under quotes="keep"
+    assert {n["id"] for n in kg_strip["nodes"]} == {"a", "foo", "bar (city)", "bar"}
+
+
+def test_entity_has_one_node_as_subject_and_object_and_qualifiers_stay_apart():
+    records = [
+        {"id": "1", "vote_pred": [("Castle_(comics)", "creator", "Jim_Smith")]},
+        {"id": "2", "vote_pred": [("Batman", "appearsIn", "Castle_(comics)")]},
+        {"id": "3", "vote_pred": [("Mary", "author", "Castle_(novel)")]},
+    ]
+    kg = merge_knowledge_graph(records)
+    ids = {n["id"] for n in kg["nodes"]}
+    assert ids == {"castle (comics)", "castle (novel)", "jim smith", "batman", "mary"}
+    comics = next(n for n in kg["nodes"] if n["id"] == "castle (comics)")
+    assert (comics["in_degree"], comics["out_degree"], comics["doc_ids"]) == (1, 1, ["1", "2"])
 
 
 def test_field_selection_id_keys_and_empty_input():

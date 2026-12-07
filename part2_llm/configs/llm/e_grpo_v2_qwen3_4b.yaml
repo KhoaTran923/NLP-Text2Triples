@@ -7,7 +7,8 @@
 #   - kl_beta=0.02: prevent entropy collapse relative to the SFT reference policy.
 #   - dynamic_sampling=true (max_resample_rounds=2): DAPO resampling of dead groups.
 #   - entity_swap_rate=0.5: break the 97.3% train F1 ceiling using train-only EntitySwapper.
-#   - Always compare against e_sft_ctrl_qwen3_4b.yaml (same ~4,800-sample compute budget).
+#   - Compare against e_sft_ctrl_qwen3_4b.yaml (4,800 samples = the planned GRPO prompt budget;
+#     not the same GPU time: SFT trains in minutes, GRPO in hours).
 exp: e_grpo_v2_qwen3_4b
 model: Qwen/Qwen3-4B
 method: lora

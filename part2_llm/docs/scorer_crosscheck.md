@@ -34,7 +34,8 @@ Mọi chênh lệch về số đều đến từ chuẩn hoá chuỗi, không t�
 - Nguyên nhân chủ yếu là **bỏ ngoặc cuối object** (khoảng 3/4 chênh lệch), phần còn lại do hạ chữ thường. Tách
   camelCase hơi làm giảm điểm (gold `isbnNumber` không còn khớp `ISBNNumber` sau khi tách), xoá `"` gần như
   không đóng góp. Bốn phần đo bằng cách bật lần lượt từng quy tắc, cộng lại bằng Δ trung bình. Quy tắc ngoặc đôi khi tính đúng cho thực thể khác
-  (`Castle_(comics)` khớp `Castle_(novel)`).
+  (`Castle_(comics)` khớp `Castle_(novel)`). Trên test chưa đo chặt bao nhiêu triple được tính đúng theo cách này;
+  ước lượng thô trên dự đoán test chỉ là proxy, không phải cận.
 - Xếp hạng gần như giữ nguyên: mọi cặp đảo thứ hạng đều chênh dưới 0.0065 F1.
 - Độ lớn của một cải tiến có thể đổi theo scorer: trên val_hard, CI 95% của i1c − i0 (vote, Set-MBR) không chứa 0
   khi chấm bằng K nhưng chứa 0 khi chấm bằng S strict.
