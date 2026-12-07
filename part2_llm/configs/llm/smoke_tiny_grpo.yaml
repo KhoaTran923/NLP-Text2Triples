@@ -1,0 +1,21 @@
+# CPU smoke test of the GRPO pipeline (seconds, nothing downloaded except the data):
+#   python -m kgt.llm.grpo --config configs/llm/smoke_tiny_grpo.yaml
+# The model is tiny and random; rewards and scores mean nothing. Only "it runs" matters.
+exp: smoke_tiny_grpo
+model: tiny:causal
+method: lora
+enable_thinking: false
+max_train_samples: 64
+steps: 4
+prompts_per_step: 4
+group_size: 4
+screen_samples: 16
+eval_every: 2
+lr: 1.0e-3
+kl_beta: 0.02
+eval_samples: 8
+max_new_tokens: 16
+gen_batch_size: 8
+log_every: 1
+output_dir: outputs/smoke_tiny_grpo
+results_file: outputs/smoke_results.json

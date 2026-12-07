@@ -1,0 +1,26 @@
+# A1 (ADR-001): which answer format? Same small model, one run per format (the notebook passes the format):
+#   python -m kgt.llm.sft --config configs/llm/a1_format_qwen3_0.6b.yaml --set format=gem   exp=a1_gem   output_dir=outputs/a1_gem
+#   python -m kgt.llm.sft --config configs/llm/a1_format_qwen3_0.6b.yaml --set format=rebel exp=a1_rebel output_dir=outputs/a1_rebel
+#   python -m kgt.llm.sft --config configs/llm/a1_format_qwen3_0.6b.yaml --set format=json  exp=a1_json  output_dir=outputs/a1_json max_new_tokens=320
+#   optional 4th variant ("Alan Bean" instead of "Alan_Bean"):
+#   python -m kgt.llm.sft --config configs/llm/a1_format_qwen3_0.6b.yaml --set spaces=true  exp=a1_gem_spaces output_dir=outputs/a1_gem_spaces
+# The token counts per format need no GPU:
+#   python -m kgt.llm.count_tokens --models Qwen/Qwen3-1.7B google/flan-t5-large
+# Longest answer incl. EOS with the Qwen tokenizer over train+val (measured 2026-11-16): gem 175, rebel 157,
+# json 266 tokens. So max_new_tokens=224 never cuts a gold-length gem/rebel answer; json needs 320.
+exp: a1_gem
+model: Qwen/Qwen3-0.6B           # 0.75B parameters (HF API), apache-2.0
+method: full
+format: gem
+enable_thinking: false
+train_split: fit                 # all 29,745 samples of train minus the val-hard categories
+epochs: 1
+batch_size: 16
+lr: 2.0e-5
+max_minutes: 8                   # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 224
+output_dir: outputs/a1_gem
+results_file: outputs/notebook_A_results.json

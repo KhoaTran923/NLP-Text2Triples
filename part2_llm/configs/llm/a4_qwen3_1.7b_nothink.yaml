@@ -1,0 +1,17 @@
+# A4: is the reasoning direction worth it? Zero-shot, no fine-tuning, thinking OFF, greedy.
+#   python -m kgt.llm.generate --config configs/llm/a4_qwen3_1.7b_nothink.yaml
+#   few-shot variant: --set few_shot=5 exp=a4_nothink_5shot output_dir=outputs/a4_nothink_5shot
+# This is kgt.llm.generate, not kgt.llm.sft: sft refuses method=none.
+exp: a4_nothink
+model: Qwen/Qwen3-1.7B
+method: none
+format: gem
+enable_thinking: false
+few_shot: 0
+eval_sets: [val, val_hard]       # val-hard without training: how hard are the held-out categories by themselves?
+eval_samples: 300
+gen_batch_size: 128
+max_new_tokens: 256
+do_sample: false
+output_dir: outputs/a4_nothink
+results_file: outputs/notebook_A_results.json
