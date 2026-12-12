@@ -1,0 +1,51 @@
+{
+  "predictions": "results/predictions/transformer_base-wu500.greedy.test.jsonl",
+  "date": "2026-12-12T15:56:50+07:00",
+  "command": "python -m src.predict_transformer --run results/runs/transformer_base-wu500 --split test --score",
+  "checkpoint": {
+    "file": "results/runs/transformer_base-wu500/best.pt",
+    "epoch": 1,
+    "step": 308,
+    "val1k_micro_f1": 0.0
+  },
+  "data": {
+    "file": "data/processed/test.jsonl",
+    "sha256": "48deea52f142ddede9a020cfefb5b0d9466a2ee009d4e888d4d85136a7710889",
+    "texts": 5150,
+    "truncated_sources": 0
+  },
+  "tokenizer": {
+    "file": "data/tokenizer/bpe_8000.json",
+    "sha256": "5271ea3a0601a103ae9973064ed179c375c503d0a27adf6cce6368e7ebd8f852"
+  },
+  "decoding": {
+    "method": "greedy",
+    "beam_size": 1,
+    "max_len": 256,
+    "batch_size": 500,
+    "precision": "float32",
+    "banned": [
+      "<pad>",
+      "<bos>",
+      "<unk>"
+    ]
+  },
+  "no_eos": 5150,
+  "time_s": 20.2,
+  "texts_per_s": 254.7,
+  "peak_vram_mb": 4392.2,
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "compute_capability": "12.0"
+  },
+  "git": {
+    "commit": "e2ae5075ce0b1217239257a4882a136c631a6c07",
+    "dirty": true
+  }
+}

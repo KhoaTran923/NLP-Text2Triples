@@ -9,6 +9,7 @@ from dataclasses import asdict, dataclass
 import torch
 from torch import Tensor, nn
 
+from src.transformer.copy import PointerGenerator
 from src.transformer.layers import DecoderLayer, EncoderLayer, LayerNorm, PositionalEncoding, TokenEmbedding
 from src.transformer.masks import decoder_self_mask, padding_mask
 
@@ -27,6 +28,7 @@ class TransformerConfig:
     max_len: int = 512  # longest sequence the positional encoding covers
     norm_first: bool = False  # False = Post-LN (paper, baseline); True = Pre-LN
     ln_eps: float = 1e-5
+    copy: bool = False  # True = pointer-generator output layer that can copy source tokens
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -78,6 +80,7 @@ class Seq2SeqTransformer(nn.Module):
         self.encoder = Encoder(cfg)
         self.decoder = Decoder(cfg)
         self.output_bias = nn.Parameter(torch.zeros(cfg.vocab_size))
+        self.pointer = PointerGenerator(cfg.d_model) if cfg.copy else None
         self._reset_parameters()
 
     def _reset_parameters(self) -> None:
@@ -97,34 +100,53 @@ class Seq2SeqTransformer(nn.Module):
             src_mask = padding_mask(src_ids, self.cfg.pad_id)
         return self.encoder(self.embed(src_ids), src_mask)
 
-    def decode(self, tgt_in: Tensor, memory: Tensor, src_mask: Tensor, tgt_mask: Tensor | None = None) -> Tensor:
-        if tgt_mask is None:
-            tgt_mask = decoder_self_mask(tgt_in, self.cfg.pad_id)
-        return self.decoder(self.embed(tgt_in), memory, src_mask, tgt_mask)
-
     def project(self, hidden: Tensor) -> Tensor:
         """Decoder states -> logits over the vocabulary (tied output projection)."""
         return self.embedding.project(hidden, self.output_bias)
+
+    def copy_state(self, memory: Tensor, src_ids: Tensor) -> dict[str, Tensor]:
+        """What the copy layer reads at every output position: its keys, the encoder output and the source ids."""
+        return {"copy_keys": self.pointer.keys(memory), "copy_memory": memory, "copy_src_ids": src_ids}
+
+    def output(self, hidden: Tensor, dec_input: Tensor, state: dict[str, Tensor] | None, src_mask: Tensor) -> Tensor:
+        """Decoder states [B, T, d_model] -> logits [B, T, V]. With copy these are the log-probabilities of the
+        generate/copy mixture; dec_input (embedded decoder input) and state (copy_state) are used only then."""
+        logits = self.project(hidden)
+        if self.pointer is None:
+            return logits
+        return self.pointer(logits, hidden, dec_input, state["copy_keys"], state["copy_memory"],
+                            state["copy_src_ids"], src_mask)
 
     def forward(self, src_ids: Tensor, tgt_in: Tensor) -> Tensor:
         """Teacher forcing: src [B, S], decoder input <bos> y1 .. yn [B, T] -> logits [B, T, V]."""
         src_mask = padding_mask(src_ids, self.cfg.pad_id)
         memory = self.encode(src_ids, src_mask)
-        return self.project(self.decode(tgt_in, memory, src_mask))
+        dec_input = self.embed(tgt_in)
+        hidden = self.decoder(dec_input, memory, src_mask, decoder_self_mask(tgt_in, self.cfg.pad_id))
+        state = self.copy_state(memory, src_ids) if self.pointer is not None else None
+        return self.output(hidden, dec_input, state, src_mask)
 
     # ---------------------------------------------------------- incremental decoding
-    def init_decoder_cache(self, memory: Tensor, max_len: int) -> list[dict[str, Tensor]]:
-        """One cache per decoder layer for feeding up to max_len positions (<bos> included)."""
+    def init_decoder_cache(self, memory: Tensor, max_len: int,
+                           src_ids: Tensor | None = None) -> list[dict[str, Tensor]]:
+        """One cache per decoder layer for feeding up to max_len positions (<bos> included). With copy, the last
+        layer's cache also holds copy_state(memory, src_ids); beams of one text share it, so it is never reordered."""
         if max_len > self.cfg.max_len:
             raise ValueError(f"max_len {max_len} exceeds the positional encoding's {self.cfg.max_len}")
-        return [layer.init_cache(memory, max_len) for layer in self.decoder.layers]
+        caches = [layer.init_cache(memory, max_len) for layer in self.decoder.layers]
+        if self.pointer is not None:
+            if src_ids is None:
+                raise ValueError("a model with copy needs the source ids to decode")
+            caches[-1].update(self.copy_state(memory, src_ids))
+        return caches
 
     def decode_step(self, ids: Tensor, position: int, caches: list[dict[str, Tensor]], src_mask: Tensor) -> Tensor:
         """ids [B]: the token at `position` of every sequence (<bos> at position 0).
         Returns the logits [B, V] of the token at position + 1 and fills `caches`.
         Feeding a sequence token by token gives the logits of forward() on it."""
         y = self.embed(ids[:, None], offset=position)
-        return self.project(self.decoder.step(y, caches, src_mask, position)[:, 0])
+        hidden = self.decoder.step(y, caches, src_mask, position)
+        return self.output(hidden, y, caches[-1], src_mask)[:, 0]
 
     def num_parameters(self) -> int:
         return sum(p.numel() for p in self.parameters())

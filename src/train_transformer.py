@@ -16,6 +16,7 @@ import torch
 import yaml
 
 from src.data.download import sha256_of
+from src.data.entity_swap import EntitySwapper
 from src.data.jsonl import read_jsonl, write_jsonl
 from src.eval.metrics import EVALUATOR_VERSION, corpus_scores, scorer_fingerprint
 from src.tokenizer.bpe import TripleTokenizer
@@ -139,7 +140,10 @@ def train(cfg: dict, run_dir: Path, device: torch.device, command: list[str]) ->
     tk_path = resolve(dcfg["tokenizer"])
     tk = TripleTokenizer.load(tk_path)
     pad, bos, eos = tk.pad_id, tk.bos_id, tk.eos_id
-    _, train_ex, train_info = load_split(resolve(dcfg["train"]), tk, dcfg)
+    train_rows, train_ex, train_info = load_split(resolve(dcfg["train"]), tk, dcfg)
+    swap_rate = float(dcfg.get("entity_swap", 0.0))
+    swapper = EntitySwapper(train_rows) if swap_rate > 0 else None
+    swap_rng = random.Random(cfg["seed"] + 1)  # own stream, so batching draws the same numbers as without swap
     _, val_ex, val_info = load_split(resolve(dcfg["val"]), tk, dcfg)
     sub_rows, sub_ex, sub_info = load_split(resolve(dcfg["val_subset"]), tk, dcfg)
     golds = [r["triples"] for r in sub_rows]
@@ -161,6 +165,8 @@ def train(cfg: dict, run_dir: Path, device: torch.device, command: list[str]) ->
         "tokenizer": {"file": rel(tk_path), "sha256": sha256_of(tk_path), "vocab_size": tk.vocab_size},
         "evaluator": {"version": EVALUATOR_VERSION, "fingerprint": scorer_fingerprint()},
     }
+    if swapper is not None:
+        meta["entity_swap"] = {"rate": swap_rate, "renamed_per_epoch": []}
     write_json(run_dir / "meta.json", meta)
     print(f"{run_dir.name}: {meta['parameters']:,} parameters on {meta['environment'].get('gpu', device)}; "
           f"{len(train_ex)} train / {len(val_ex)} val / {len(sub_ex)} val_subset texts")
@@ -177,6 +183,10 @@ def train(cfg: dict, run_dir: Path, device: torch.device, command: list[str]) ->
         for epoch in range(1, int(tcfg["max_epochs"]) + 1):
             model.train()
             t_epoch = time.perf_counter()
+            if swapper is not None:  # fresh names every epoch: re-encode the renamed rows
+                swapped = [swapper.swap(r, swap_rate, swap_rng) for r in train_rows]
+                train_ex, _ = encode_rows([r for r, _ in swapped], tk, dcfg["max_src_len"], dcfg["max_tgt_len"])
+                meta["entity_swap"]["renamed_per_epoch"].append(sum(n for _, n in swapped))
             batches = [collate([train_ex[i] for i in idx], pad, bos, eos)
                        for idx in make_batches(train_ex, tcfg["max_tokens"], rng)]
             meta.setdefault("batches_per_epoch", len(batches))

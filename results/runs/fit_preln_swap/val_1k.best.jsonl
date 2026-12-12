@@ -1,0 +1,1000 @@
+{"id": "train-12594-1", "raw_output": "<S> Illinois <P> largestCity <O> Celery <S> Georgia (U.S. state) <P> country <O> Illinois <S> Georgia.C. <P> leader <O> Trd Paul Ryan <S> Georgia.C. Chievo Verona <P> isPartOf <O> Illinois <S> Georgia.C. Chievo Verona <P> isPartOf <O> Illinois"}
+{"id": "train-12549-1", "raw_output": "<S> Netherlands <P> leader <O> Mark93 <S> Netherlands <P> leader <O> Paul Party (politician) <S> Netherlands <P> leader <O> Felipe Party (UK) <S> Netherlands <P> country <O> Socialist Party"}
+{"id": "train-05026-1", "raw_output": "<S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul"}
+{"id": "train-05240-0", "raw_output": "<S> France <P> leader <O> Gerd Von Rundstedt <S> France <P> dishVariation <O> Cookie"}
+{"id": "train-05665-0", "raw_output": "<S> TW93 <P> leader <O> TA buildingTypeTypeType <S> (Athnic group) <P> 'AugAugAughjjjject <O> The Ac Ac Acr"}
+{"id": "train-07758-0", "raw_output": "<S> Adamatins <P> birthPlace <O> United Kingdom <S> Adam product <O> Mayth <S> Adam product <O> U.K. <P> birthDate <O> 2005-11-26"}
+{"id": "train-10854-1", "raw_output": "<S> Auck of Mars <P> country <O> United States <S> United States <P> capital <O> Washington, D.C. <S> Auck of Mars <P> isPartOf <O> United States"}
+{"id": "train-02588-0", "raw_output": "<S> Antonis Antonis <P> leaderTitle <O> Prime Minister of the Philippines <S> Antonis Antonis Antonis Antonis <P> leader <O> Elizabeth II"}
+{"id": "train-10375-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Rome <S> Abel Hernández <P> club <O> Juanais I of Spain <S> Abel Hernández <P> birthPlace <O> Rome <S> Abel Hernández <P> deathPlace <O> Juanais I of Spain"}
+{"id": "train-10814-1", "raw_output": "<S> A T Charlie Johnson <P> countryOrigin <O> United States <S> A T Charlie Johnson <P> product <O> HVAC <S> A. T Charlie Johnson <P> location <O> United States"}
+{"id": "train-05157-2", "raw_output": "<S> William M April <P> successor <O> Albert B.C."}
+{"id": "train-03131-2", "raw_output": "<S> EIS Ham <P> product <O> EISiament"}
+{"id": "train-07769-0", "raw_output": "<S> Adam Koc <P> relatedMeanOfTransportation <O> Polonia Restituta <S> Adam Koc <P> country <O> Fruestituta <S> Adam Koc <P> ingredient <O> Olive"}
+{"id": "train-07851-2", "raw_output": "<S> Austria <P> birthPlace <O> Austria"}
+{"id": "train-07924-1", "raw_output": "<S> East African Campaign <P> country <O> Benito Mussolini <S> East African Campaign <P> leader <O> Felipe VI of East African Campaign <S> East African Campaign <P> isPartOf <O> World War"}
+{"id": "train-10897-1", "raw_output": "<S> Johnsuck University of Johns <P> president <O> Johnsuck University of Göttingen <S> Johnsuck University of Johns <P> city <O> United States <S> Johnsuck University of Johns buildingType <O> Capital city <O> Johns <S> Johns buildingType <O> Câmp77 <P> country <O> United States"}
+{"id": "train-07866-1", "raw_output": "<S> Allanuck <P> country <O> United States <S> Allanuck <P> battle <O> World War <S> Allanuck <P> product <O> Online G.C."}
+{"id": "train-10858-2", "raw_output": "<S> Garth Jones <P> genre <O> Jazz <S> Garth Jones <P> instrument <O> Câr <S> Garth Jones <P> associatedBand/associatedMusicalArtist <O> The The Ac439-9"}
+{"id": "train-03125-2", "raw_output": "<S> Acy <P> fantasy SteveP"}
+{"id": "train-05562-0", "raw_output": "<S> Auckuckuckuck <P> country <O> Lanka <S> Auckuck <P> leader <O> T-56947-301-3"}
+{"id": "train-07915-0", "raw_output": "<S> Ab buildingType <P> currency <O> Euro <S> Ab buildingType <O> C currency <S> Netherlands <P> leader <O> Markhab"}
+{"id": "train-03163-0", "raw_output": "<S> Johnsuck University of the United States <P> country <O> United States"}
+{"id": "train-05076-1", "raw_output": "<S> Bacon sandwich <P> deathPlace <O> New York City <S> Bacon Explosion <P> birthPlace <O> New York City <S> product <O> Cosmetics A.E. <P> nationality <O> United States"}
+{"id": "train-08303-1", "raw_output": "<S> Samuel Curtis Johnson Gr Sago Sago <P> location <O> Managementris Johnson <S> Samuel Curtis Johnson Gr Genoa <P> operatingOrganisation <O> HA; Admining <S> Samuel Curtis Johnson Gr Genoa <P> product <O> Cosmetics"}
+{"id": "train-07745-1", "raw_output": "<S> A.C. Connecticut <P> manager <O> United States <S> A.C. Connecticut <P> birthPlace <O> United States <S> A.C.C. Chievo Connecticut <P> birthDate <O> 1989-01-04"}
+{"id": "train-02490-0", "raw_output": "<S> leader <O> Conservative Party (UK)"}
+{"id": "train-10540-2", "raw_output": "<S> Austria <P> leader <O> Felipe VI of Austria <S> Austria <P> language <O> German language <S> Melrians <P> leader <O> Austrians <S> vesvar <P> birthPlace <O> Austria"}
+{"id": "train-02499-1", "raw_output": "<S> France <P> country <O> France"}
+{"id": "train-05493-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> country <O> United States"}
+{"id": "train-05599-2", "raw_output": "<S> (15788) <P> formerName <O> 2 Conference Grounds <S> (410777) <P> orbitalPeriod <O> pale.0"}
+{"id": "train-03053-0", "raw_output": "<S> A.E. Chievo Verona <P> fullName <O> 4980550101"}
+{"id": "train-08212-0", "raw_output": "<S> A.T. Charlie Johnson <P> fullName <O> Associazione Associazione Associazione Associazione industry <S> A.T. Charlie Johnson <P> ground <O> The"}
+{"id": "train-03101-0", "raw_output": "<S> Sciences <P> product <O> Drugs"}
+{"id": "train-07835-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Paul Cavalry <S> 1st Regiment New Mexico Volunteer Cavalry <P> country <O> United States"}
+{"id": "train-07752-2", "raw_output": "<S> John N <P> nationality <O> United States <S> John N <P> birthPlace <O> United States"}
+{"id": "train-05643-1", "raw_output": "<S> Sara. Miller McCune <P> foundingDate <O> 1913-01-01"}
+{"id": "train-12593-0", "raw_output": "<S> 3rdRunwayLengthFeet District <P> country <O> Webster <S> 3rdRunwayLengthFeet <O> 3rd mass <P> leader <O> Daniel Webster"}
+{"id": "train-05577-0", "raw_output": "<S> A93 of Mars <P> country <O> United States <S> Auck of Mars <P> location <O> Mars"}
+{"id": "train-02986-1", "raw_output": "<S> Acrop <P> leader <O> Elizabeth II"}
+{"id": "train-07776-2", "raw_output": "<S> Athens <P> leader <O> Development Minister of Greece <S> Competit Jakpetitiveness <P> country <O> Dend <S> Competit Jakess <P> ethnicGroup <O> Shipping"}
+{"id": "train-05221-1", "raw_output": "<S> Texas <P> successor <O> Daniel Martínez (politician) <S> Texas <P> manufacturer <O> Allan buildingType <O> Concert and Texas"}
+{"id": "train-10413-1", "raw_output": "<S> Adamuck <P> birthPlace <O> United Kingdom <S> Adamuck <P> activeYearsStartYear <O> 5.K <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Tories"}
+{"id": "train-05519-0", "raw_output": "<S> A T Charlie Johnson <P> country <O> United States <S> A T Charlie Johnson <P> ingredient <O> T Charlie Johnson"}
+{"id": "train-05196-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Battle of the Battle of Alfred Garthr"}
+{"id": "train-03016-2", "raw_output": "<S> (V) <P> birthDate <O> 1989-01-15"}
+{"id": "train-02587-2", "raw_output": "<S> Antonis Antonis Antonis <P> bodyStyle <O> Cosmetics"}
+{"id": "train-05222-1", "raw_output": "<S> Texas <P> succeeded <O> Daniel Martínez (politician) <S> Texas <P> buildingType <O> Concert and events venue"}
+{"id": "train-10495-1", "raw_output": "<S> 1891-05-20 <P> birthPlace <O> Argentina <S> 1891-05-20 <P> formerName <O> Sago Sago Adirst Adirst <S> 1891-05-20 <P> birthYear <O> Mendoza"}
+{"id": "train-12511-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> United States <S> United States <P> leader <O> Citruck of the United States"}
+{"id": "train-08341-2", "raw_output": "<S> Johns building University of the United States <P> parentCompany <O> Johnsuck University of the United States <S> Johnsuck University <P> product <O> Online Game"}
+{"id": "train-12733-1", "raw_output": "<S> GAEEEAT <P> league <O> The Haput Haput <S> GAEEAT <P> champions <O> TExaminer <S> GAEEEAT <P> birthPlace <O> The Haput <S> GAEEEAT <P> successor <O> Robert A.C."}
+{"id": "train-02656-1", "raw_output": "<S> Philippines <P> largestCity <O> Sago"}
+{"id": "train-10365-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Spain <S> Abel Hernández <P> club <O> Spain <S> Abel Hernández <P> club <O> Acly of Public Works"}
+{"id": "train-08233-1", "raw_output": "<S> Alyly <P> country <O> Alyly <S> Alylyly <P> leader <O> 292 292 292 292 292 292 292 292 292 292 292 292 292P <S> Alylyly <P> length <O> 0.670-670"}
+{"id": "train-10802-1", "raw_output": "<S> Influenced <P> leader <O> Robert A.kes <S> Influenced <P> birthPlace <O> CA <S> Influenced <P> isPartOf <O> CA <S> Influenced <P> leader <O> Tom Tom Tomr"}
+{"id": "train-08261-1", "raw_output": "<S> Auck of Mars product ace and 978313 ace and 978 <P> inaugurationDate <O> 318313 ace <S> Auck of Mars product <O> 978-204770-204770 <P> product <O> Online Game"}
+{"id": "train-05596-2", "raw_output": "<S> product product product the Building Management System <S> Bacon Explosion <P> areaCode <O> Ž"}
+{"id": "train-10346-0", "raw_output": "<S> Abdul mascot <P> birthPlace <O> Kingdom of Abdullo <S> Abdullyly;CCCCC <P> mission <O> Barisan Ra'P <S> AbdullylylyrC <P> operator <O> AbdulCP <S> AbdullyrCPPPP <P> birthDate <O> 1933-09-01"}
+{"id": "train-02998-1", "raw_output": "<S> Acly <P> leader <O> Conservative Party (UK)"}
+{"id": "train-12825-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-07818-1", "raw_output": "<S> William M.O. <P> league <O> West Virginia <S> William M.O. <P> birthPlace <O> West Virginia <S> William M.O. <P> successor <O> Albert B White (UK)"}
+{"id": "train-05520-0", "raw_output": "<S> GAPilm <P> failrer <O> 1.524 (degreeCet 3rdact)"}
+{"id": "train-05160-0", "raw_output": "<S> New York <P> language <O> Arabic <S> Albert buildingType <O> List of counties in New York"}
+{"id": "train-08384-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> demonym <O> Americans <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05632-0", "raw_output": "<S> American Locomotive Company <P> country <O> United States <S> American Locomotive Company <P> leader <O> EIS Philippe"}
+{"id": "train-05515-2", "raw_output": "<S> A.T. Charlie Johnson <P> architect <O> M.T. Charlie Johnson"}
+{"id": "train-12576-0", "raw_output": "<S> Argentina <P> leader <O> Felipe VI of Argentina <S> 3.E. Reddy <P> isPartOf <O> Buenos Aires <S> Subsidiary <P> country <O> Buenos Aires <S> Argentina <P> leader <O> Paul Rodríguez"}
+{"id": "train-10463-2", "raw_output": "<S> Albert B. White (company) <P> league <O> 3.O. <S> Albert B. White (company) <P> birthPlace <O> Cleveland <S> Albert B.O. <P> manager <O> William M.O. <S> Albert B. White (footballer) <P> club <O> Albert B. White (trom sist)"}
+{"id": "train-02508-0", "raw_output": "<S> Albert B. White (company) <P> birthName <O> Albert B. White (kilograms)"}
+{"id": "train-05492-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> country <O> United States"}
+{"id": "train-10859-0", "raw_output": "<S> Paul Zitarrosa <P> product <O> Cake <S> Garth Baade <P> industry <O> Building materials <S> Garth Baade <P> product <O> HVAC"}
+{"id": "train-12603-2", "raw_output": "<S> Austria <P> leader <O> Subsidiary <S> Austria <P> language <O> German language <S> Austria <P> leader <O> The Wildweeds <S> Austria <P> birthPlace <O> Austria"}
+{"id": "train-05145-1", "raw_output": "<S> product product productZ; Online Game <S> product product product product product theline Game <P> award <O> Royal of the floorCount floorCount floorCount floorCount,"}
+{"id": "train-05013-2", "raw_output": "<S> Aaron S.P. <P> league <O> Battle of Prussia, <S> Aaron S.V. <P> floorArea <O> The�."}
+{"id": "train-02533-1", "raw_output": "<S> April Senate <P> product <O> Cosmetics"}
+{"id": "train-05242-2", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the Argentina <S> Argentina <P> leader <O> Juan Party (UK)"}
+{"id": "train-05595-0", "raw_output": "<S> Ac;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"}
+{"id": "train-10494-2", "raw_output": "<S> Argentina <P> leader <O> Juanić <S> Argentina <P> dishVariation <O> Cake <S> Argentina <P> birthPlace <O> Argentina <S> AcV-EAT <P> club <O> Celery"}
+{"id": "train-02494-0", "raw_output": "<S> West Virginia <P> leader <O> Conservative Party (UK)"}
+{"id": "train-12501-2", "raw_output": "<S> British British British British <P> leader <O> Abdulia <S> British British British British British Borneo <P> alternativeName <O> Subsidiary <S> British Borneo <P> significantBuilding <O> Paul Ryan <S> British Borneo <P> significantBuilding <O> Daniel Martínez (UK)"}
+{"id": "train-10798-2", "raw_output": "<S> Ramaijan <P> leader <O> Virginia <S> Rameas <P> currency <O> Turkish lira <S> Rameas <P> product <O> Online G.E. <S> Rameas <P> country <O> Philippines <S> Rameas <P> leader <O> Virginia"}
+{"id": "train-10388-1", "raw_output": "<S> Health <P> successor <O> A.P. Reddy <S> A.C. Education <P> manager <O> Siniša Mihajlović <S> Stuart Parker (footballer) <P> deathPlace <O> United States <S> City Hall <P> birthPlace <O> New York City <S> product <O> Online Game <S> Health Education <P> champions <O> Paul Ryan"}
+{"id": "train-10938-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-08305-1", "raw_output": "<S> Management Management System <P> league <O> Samuel Curtis Grais School of Management System <S> Management System <P> country <O> Management <S> Management Management Management System <P> leader <O> T T T T T Tia Curtis <S> Management System <P> currency <O> Cris Johnson Grais"}
+{"id": "train-12763-1", "raw_output": "<S> The Association of Americanais <P> nickname <O> ''Alv C <S> University of Americanais <P> city <O> New York <S> University of Texas at the Theais <P> affiliation <O> Association of Americanais- System <S> University of Texas at the Paul York <P> competeIn <O> Big 12 Conference <S> University of Texas at the The York <P> affiliation <O> Association of Americanais"}
+{"id": "train-12760-1", "raw_output": "<S> Theject of the United States <P> president <O> Elizabeth VI of American Locomotive Company <S> University of New York <P> affiliation <O> University of Texas System <S> University of Texas at Austin <P> competeIn <O> The Star-Erive Bright"}
+{"id": "train-05108-2", "raw_output": "<S> Adam Koc <P> country <O> Polonia Restituta <S> Adam Koc <P> product <O> World War"}
+{"id": "train-05025-0", "raw_output": "<S> Ab buildingType <P> leaderParty <O> Christian Democratic Party (UK) <S> Ab buildingType <O> List of counties in Michigan <S> Ab buildingType <O> Capital City Council"}
+{"id": "train-02576-1", "raw_output": "<S> Allanilm <P> successor <O> Wilfred R. Cousins <S> Allanilm <P> relatedMeanOfTransportation <O> Cousins"}
+{"id": "train-10907-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> Airstrr <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans"}
+{"id": "train-10784-1", "raw_output": "<S> GAPPPP; 978 C1-7 <P> builder <O> 1097;;;;;;;;;;;;;;;; 978 <S> GAEPrap1 <P> product <O> Online Game"}
+{"id": "train-05024-0", "raw_output": "<S> Ab mascot <P> leaderParty <O> Democratic Party (Britishustral) <S> Abcot <P> birthPlace <O> Netherlands"}
+{"id": "train-02384-1", "raw_output": "<S> Abuck <P> almaMater <O> University of Abuck"}
+{"id": "train-05469-0", "raw_output": "<S> Acly <P> leader <O> Conservative Party (UK) <S> 3rdRunwayLengthFeet <O> Assaul <P> country <O> Philippines"}
+{"id": "train-10787-1", "raw_output": "<S> California <P> leader <O> Paul Ryan <S> California <P> leader <O> The Wildweeds <S> Dessert <P> dishVariation <O> Cake <S> TheEAT <P> country <O> California"}
+{"id": "train-08291-0", "raw_output": "<S> Pol <P> country <O> Pale product <S> Pol <P> product <O> Cosmetics <S> Pol <P> ingredient <O> Celery"}
+{"id": "train-10836-0", "raw_output": "<S> A939393 Way <P> country <O> The The The The The The The The The The The Theuckuckuck <S> A.E.670-Ex <P> product <O> World Wide Web <S> A.E.670-3 <P> revenue <O> 0-670"}
+{"id": "train-02985-1", "raw_output": "<S> The Jazz <P> leader <O> Elizabeth II <S> Trane <P> significantBuilding <O> The Assaulkr"}
+{"id": "train-05663-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-02375-0", "raw_output": "<S> Aaron Sountain <P> title <O> Battle of South Mountain"}
+{"id": "train-12766-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-10515-2", "raw_output": "<S> Allan buildingType <P> birthPlace <O> Texas <S> Allan buildingType <O> CAv party <S> Allan buildingType <O> Capital, Jr. <S> Allan buildingType <O> Capital city <O> District <S> Allan buildingType <P> leader <O> Democratic Party (Port Arthur Party (Portines)"}
+{"id": "train-10783-0", "raw_output": "<S> Acrop <P> leader <O> Tilm-1-clclrrl <S> Africa Africa Africa Africa <P> dishVariation <O> Cookie <S> 3E1-1 <P> country <O> Philippines"}
+{"id": "train-05165-0", "raw_output": "<S> Albert building Fountain Fountain <P> deathPlace <O> Dona Ana County, New Mexico <S> Albert building Fountain <P> birthPlace <O> United States"}
+{"id": "train-10807-2", "raw_output": "<S> 1046-8188 <P> discoverer <O> Trans. Inf. Syst <S> Trans Trans <P> birthPlace <O> buildingType <O> Capital <S> Trans periapsis <O> 41498400000.0 <S> Trans Transr. Inf <P> birthDate <O> 1986-05-30"}
+{"id": "train-12735-0", "raw_output": "<S> GAPPPP <P> discoverer <O> Robert A. W. Chievo Verona <S> 3.C. Reddy <P> relatedMeanOfTransportation <O> Thekroproproproproproproproproproprop;V. <S> 3rdRunwayLengthFeet <O> used used used"}
+{"id": "train-02585-1", "raw_output": "<S> Civil War <P> commander <O> City of the United States <S> Civil War <P> demonym <O> Americans"}
+{"id": "train-07832-2", "raw_output": "<S> Albert building Fountain Fountain <P> deathPlace <O> New Mexico <S> Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar AmharE <P> birthPlace <O> New York City <S> Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Fountain <P> birthYear <O> 2"}
+{"id": "train-08172-0", "raw_output": "<S> product product product with a condiment (company) <P> location <O> Virginia <S> Lanka <P> leader <O> Thekut (Put record label)"}
+{"id": "train-07778-2", "raw_output": "<S> Vice President of New 1097 <P> affiliation <O> Vice President of New York <S> Vice President of New 1097 <P> birthPlace <O> Athens"}
+{"id": "train-12747-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> A.C. Chievo Chievo Chievo Chievo Chievo <P> location <O> United States <S> United States <P> leader <O> A.F.C. Chievo Chievo Chievo Chievo Chievo Chievo"}
+{"id": "train-10417-2", "raw_output": "<S> Adam Koc <P> voice <O> Luov War <S> Adam Koc <P> birthPlace <O> Poland <S> Adam Koc <P> leader <O> Paul War <S> Adam Koc <P> significantBuilding <O> RiversideP"}
+{"id": "train-02586-0", "raw_output": "<S> Antonis Antonis Antonis Antonis Antonis Antonis Antonis Antonis Antonis Antonis <P> birthPlace <O> Athens"}
+{"id": "train-07747-1", "raw_output": "<S> A April; <P> nationality <O> United States <S> A April <P> birthPlace <O> United States <S> A April; <P> product <O> Cosmetics"}
+{"id": "train-12616-0", "raw_output": "<S> Abuck <P> currency <O> Euro <S> Ab buildingType <P> birthPlace <O> Abuck <S> Abuck <P> leader <O> Marksiläl currency <O> Euro <S> Abuck <P> leader <O> Abuck"}
+{"id": "train-10539-2", "raw_output": "<S> Austria <P> leader <O> Elizabeth II <S> Austria <P> language <O> German language <S> Austria <P> leader <O> Sago"}
+{"id": "train-05551-0", "raw_output": "<S> 1-56947-301-301-30101-301-301 <S> A.P.C. Chievo Verona <P> fullName <O> Associazione Associazione Associazione industry"}
+{"id": "train-12493-1", "raw_output": "<S> Abdul Abdul Abdul Abdul buildingType <P> birthPlace <O> Kingdom of counties in the United Kingdom <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingType <S> Abdul Abdul buildingType <P> birthDate <O> 05-05-21"}
+{"id": "train-05126-2", "raw_output": "<S> 837 837 837 <P> currency <O> Euro"}
+{"id": "train-05044-1", "raw_output": "<S> Mike buildingTypeType <P> country <O> Câmp <S> Mike buildingType <P> location <O> Capital"}
+{"id": "train-12548-0", "raw_output": "<S> Netherlands <P> leader <O> Markuck <S> Netherlands <P> country <O> Netherlands <S> Netherlands <P> leader <O> L. L.C. Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo <S> Netherlands <P> leader <O> T.P."}
+{"id": "train-03080-0", "raw_output": "<S> Univ <P> leader <O> T.M.Semin <S> Univ.Hambg <P> league <O> Greymachine <S> A.Math <P> numberOfMembers <O> İstanbul"}
+{"id": "train-05507-1", "raw_output": "<S> Al Anderson (HPA band) <P> associatedBand/associatedMusicalArtist <O> Cudying Sauli/associatedMusicalArtist <O> The Wildweeds <S> (V-Ex band) <P> instrument <O> Ciano"}
+{"id": "train-08362-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> country <O> United States"}
+{"id": "train-12622-2", "raw_output": "<S> Aermacchi <P> leader <O> Vice President <S> Aermacchi <P> leader <O> Paul Ryan <S> Aermacchi <P> leader <O> Paul Ryan <S> Aermacchi <P> transportAircraft <O> Boeing Air Force <S> Aermacchi <P> country <O> Aermacchi"}
+{"id": "train-07921-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-07839-2", "raw_output": "<S> Buenos Aires <P> governingBody <O> Buenos Aires City Council <S> Buenos Aires <P> leader <O> Felipe Party (UK)"}
+{"id": "train-02455-1", "raw_output": "<S> Adamuck <P> nationality <O> United Kingdom"}
+{"id": "train-03077-1", "raw_output": "<S> Harcourt <P> country <O> Aatins of Mars"}
+{"id": "train-07678-2", "raw_output": "<S> Abuck <P> country <O> Abirst of Representatives <S> Abuck <P> leader <O> Tff <S> Abuck <P> dishVariation <O> Cake <S> Abuck <P> course <O> Dessert"}
+{"id": "train-12786-1", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> United Kingdom <P> language <O> English language <S> Paul Ryan <P> subsidiary <O> Paul Ryan <S> Paul Ryan <P> country <O> United Kingdom"}
+{"id": "train-03167-1", "raw_output": "<S> Madeleine L'Engle <P> builder <O> George MacDonald"}
+{"id": "train-10875-2", "raw_output": "<S> Admin <P> product <O> Building Management System <S> Admin <P> revenue <O> ~500 <S> Admin <P> alternativeName <O> LL product"}
+{"id": "train-08290-1", "raw_output": "<S> Is <P> leader <O> T0567-01 <S> Is <P> dishVariation <O> Cake <S> Is <P> ingredient <O> İi <S> Is <P> country <O> Is"}
+{"id": "train-12579-2", "raw_output": "<S> GAPPPP <P> discoverer <O> Populous (company) <S> GAPP <P> birthPlace <O> Austria <S> Party (HProject <O> Austria <P> deathPlace <O> Göttingen"}
+{"id": "train-07735-1", "raw_output": "<S> Connecticut <P> birthPlace <O> Cosmetics <S> Connecticut <P> product <O> Cosmetics"}
+{"id": "train-07675-2", "raw_output": "<S> Ab buildingType <P> birthPlace <O> The buildingType <O> List of counties in Rotterdam <S> Abuck <P> leader <O> Christian Democratic Party (UK)"}
+{"id": "train-05162-1", "raw_output": "<S> New York City <P> birthPlace <O> Albertlyn Fountain"}
+{"id": "train-03082-0", "raw_output": "<S> Springer (company) <P> instrument <O> Singing <S> Springer (company) <P> genre <O> Springer"}
+{"id": "train-12551-1", "raw_output": "<S> William M. Oagle <P> discoverer <O> William M. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. O. <P> deathPlace <O> West Virginia <S> West Virginia <P> birthPlace <O> Cleveland <P> nationality <O> United States"}
+{"id": "train-03029-0", "raw_output": "<S> A.E. Grey <P> fullName <O> 51969173"}
+{"id": "train-02376-0", "raw_output": "<S> Aaron S.S. Chievo Verona <P> league <O> Battle of White Oak Swamp"}
+{"id": "train-05487-2", "raw_output": "<S> Ram 1097 <P> starring <O> Rametherland <S> Ram 1097 <P> significantBuilding <O> The Wildweeds"}
+{"id": "train-02501-0", "raw_output": "<S> product product VI of Michigan <P> birthPlace <O> Cosmetics"}
+{"id": "train-08220-2", "raw_output": "<S> A93 of Grey <P> country <O> J V Jones <S> Aly of Grey Ice <P> ingredient <O> 672"}
+{"id": "train-12520-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leader <O> Paul Ryan <S> Acuck A.E. <P> countryOrigin <O> United States <S> United States <P> leaderTitle <O> United States"}
+{"id": "train-12802-1", "raw_output": "<S> Auck of Mars <P> president <O> Barack Obama <S> Auck of Mars <P> language <O> English language <S> Auck of Mars <P> country <O> United States"}
+{"id": "train-08250-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Auckuckuck <P> country <O> United States"}
+{"id": "train-02556-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-02528-1", "raw_output": "<S> Albert buildingTypeType <P> country <O> United States <S> Albert building Fountain <P> ingredient <O> Albert2"}
+{"id": "train-05179-2", "raw_output": "<S> 3rdRunwayLengthFeet <P> leaderParty <O> Austin Party (UK) <S> 3rdRunwayLengthFeet <O> Juan Assaul <P> location <O> Ireland"}
+{"id": "train-05102-0", "raw_output": "<S> Adam Koc <P> battle <O> ília <S> Adam Koc <P> battle <O> Josephperberg"}
+{"id": "train-12577-0", "raw_output": "<S> GAV President of the Genoa Senate <P> president <O> Juania <S> Juania <P> leader <O> Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tomia <P> birthPlace <O> Argentina <S> Acly City Council <P> governingBody <O> Sri Lanka"}
+{"id": "train-10418-0", "raw_output": "<S> Adam Koc <P> birthPlace <O> Suwalki <S> Adam Koc <P> mission <O> Russian <S> Russian <P> leader <O> Tivil War <S> Adam Koc <P> birthPlace <O> Suwalki"}
+{"id": "train-10872-2", "raw_output": "<S> 0965-2140 <P> periapsis <O> 416136000000.0"}
+{"id": "train-05502-0", "raw_output": "<S> 0269-9370 <P> periapsis <O> 288749000000.0 <S> 0269-9370 <P> apoapsis <O> In Soldevanahalli, in the 2.V."}
+{"id": "train-02581-0", "raw_output": "<S> 3rdRunwayLengthFeet <P> club <O> 3rdRunwayLengthFeet <O> 3rd 1097"}
+{"id": "train-03007-0", "raw_output": "<S> (HE188) <P> inaugurationDate <O> 1046-8188"}
+{"id": "train-08356-2", "raw_output": "<S> A.C. Grey <P> countryOrigin <O> United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-10870-2", "raw_output": "<S> 0965-2140 <P> formerName <O> HA; Irhalf of the Society <S> 0965-2140 <P> periapsis <O> 445895000000.0 <S> 0965-2140 <P> transportAircraft <O> Tiaiaiaiaia of Ireland"}
+{"id": "train-05042-1", "raw_output": "<S> product product Air Force <P> location <O> Coconut President <S> uckuck <P> country <O> Philippines"}
+{"id": "train-05061-1", "raw_output": "<S> Abelrrr buildingType buildingTypeTypeTypeType <P> country <O> Spain <S> Abelrrrr buildingType <O> Capital"}
+{"id": "train-12823-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> President of the United States <S> United States <P> capital <O> Washington, D.C."}
+{"id": "train-10496-0", "raw_output": "<S> product productZ; <P> deathPlace <O> Austria <S> The Air Force <P> birthPlace <O> Austria-12-31 <S> Africans <P> isPartOf <O> Illinois"}
+{"id": "train-05539-1", "raw_output": "<S> A April 19 A April 19670-4 <P> totalProduction <O> 0-670-4"}
+{"id": "train-08224-0", "raw_output": "<S> A.H. Chievo Verona <P> manager <O> John City Council <S> A.E. Chievo Verona <P> location <O> The The Group"}
+{"id": "train-05542-1", "raw_output": "<S> A939393 Way <P> location <O> Ireland <S> Alylylyly Way <P> product <O> Online Game"}
+{"id": "train-12818-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> Ram Populous (United States) <P> countryOrigin <O> United States <S> United States <P> leaderTitle <O> Ramoncert Americans"}
+{"id": "train-10931-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> A.C. United States <P> countryOrigin <O> United States"}
+{"id": "train-02536-0", "raw_output": "<S> Ac <P> successor <O> LaV"}
+{"id": "train-10913-1", "raw_output": "<S> Aids <P> family <O> thoretrovirinae <S> Aids <P> genus <O> Lentivirus <S> Aids <P> genus <O> Lentivirus"}
+{"id": "train-07861-1", "raw_output": "<S> Alfred N. W.S. <P> dateOfRetirement <O> 1939-01-01 <S> Alfred N.S. <P> country <O> United States <S> Alfred N.M. <P> currentTenants <O> Whiskey Sago"}
+{"id": "train-05475-0", "raw_output": "<S> Jazz <P> leader <O> Virginia <S> Bakewell pudding <P> dishVariation <O> Cake <S> Bakewell tart <P> region <O> The;"}
+{"id": "train-03152-0", "raw_output": "<S> Retroviruses <P> family <O> Solanaceae"}
+{"id": "train-02988-0", "raw_output": "<S> Ac <P> leader <O> Elizabeth II"}
+{"id": "train-10332-1", "raw_output": "<S> Ab buildingType <P> associatedBand/associatedMusicalArtist <O> Chameleon Circuit (band) <S> Ab buildingType <O> List of counties in Netherlands <S> Ab buildingType <O> List of counties in Netherlands <S> Ab buildingTypeTypeTypeTypeType <P> birthPlace <O> Netherlands"}
+{"id": "train-05593-2", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> CAMAHE9 <S> Bakewell tart <P> areaCode <O> İ"}
+{"id": "train-07844-1", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the Senate <S> Argentina <P> leader <O> Claude President <S> Argentina <P> birthPlace <O> Argentina"}
+{"id": "train-03073-1", "raw_output": "<S> Mars <P> leader <O> Conservative Party (UK)"}
+{"id": "train-05229-2", "raw_output": "<S> 3irdlyn District <P> representative <O> GA of local government"}
+{"id": "train-05560-0", "raw_output": "<S> Alylyly <P> country <O> United States <S> Alylyly <P> ethnicGroup <O> English in the United States"}
+{"id": "train-10924-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-07751-2", "raw_output": "<S> John N.E. <P> birthPlace <O> New Jersey <S> John N.E. <P> successor <O> John N. The The The C.P. <S> John N.P. <P> birthPlace <O> New Jersey"}
+{"id": "train-02491-0", "raw_output": "<S> GA GA GA GA <P> league <O> Socialist Party (Project <O> Netherlands"}
+{"id": "train-05118-1", "raw_output": "<S> Bacon Explosion <P> relatedMeanOfTransportation <O> Peter Custom <S> United States <P> leader <O> Antoniscot"}
+{"id": "train-10342-0", "raw_output": "<S> Abdul Abdul Abdul Abdul buildingType <P> country <O> United Kingdom <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingTypeTypeTypeTypeTypeTypeTypeTypeTypeType <O> Capital, Michigan <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul"}
+{"id": "train-05141-0", "raw_output": "<S> Ac Marchrospital <P> product <O> Cosmetics <S> 3th Marchr Marchaijan <P> floorCount <O> 30"}
+{"id": "train-10429-2", "raw_output": "<S> Spokesman of Popularx Rally <P> affiliation <O> Spokesman of Popularx Rally <S> Spokesman of Popularx Rally <P> mascot <O> Paul Ryan <S> Spokesman of Popularx Rally <P> birthPlace <O> Athens"}
+{"id": "train-05171-0", "raw_output": "<S> Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar AmharE <P> deathPlace <O> Austin, Texas <S> Albert Albert Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar AmharE <P> product <O> Edmund J. Davis (company)"}
+{"id": "train-10316-2", "raw_output": "<S> Aaron Saff <P> deathPlace <O> Massachusetts <S> Aaron Saff <P> birthPlace <O> ly, Michigan <S> Aaron Sly <P> award <O> Purple finin <S> Aaron Sly <P> birthDate <O> 1989-01-15"}
+{"id": "train-10806-2", "raw_output": "<S> 1558-2868 <P> formerName <O> 1967 <S> 1558-2868 <P> totalProduction <O> 2 <S> 1558-2868 <P> product <O> Online Game"}
+{"id": "train-05541-0", "raw_output": "<S> TA93 Way <P> country <O> Ireland <S> A.F.C. Way <P> fullName <O> Associazionekkk cuisine"}
+{"id": "train-08302-1", "raw_output": "<S> Admin <P> alternativeName <O> Admin <S> Admin <P> product <O> Cosmetics <S> Admin <P> product <O> Cosmetics <S> Admin <P> product <O> Cosmetics"}
+{"id": "train-05079-1", "raw_output": "<S> GA GA GA GAuck <P> deathPlace <O> New York City <S> GA GA GA <P> birthPlace <O> United States"}
+{"id": "train-12829-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-10837-0", "raw_output": "<S> Bacon Explosion <P> country <O> United States <S> United States <P> leader <O> Annie Dunne <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-07883-0", "raw_output": "<S> Aaron S.Z. <P> league <O> Battle of local government <S> Aaron S.E. <P> country <O> United States <S> Aaron S.V. <P> season <O> Civil War"}
+{"id": "train-07824-1", "raw_output": "<S> Albert building Fountain Fountain <P> deathPlace <O> New York City <S> Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar <P> birthPlace <O> New York City <S> Albert Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar Amhar <P> ethnicGroup <O> African Americans"}
+{"id": "train-10420-2", "raw_output": "<S> Adam Koc <P> title <O> Russian Civil War <S> Adam Koc <P> birthPlace <O> Suwalki <S> Suwalki <P> leader <O> Joseph Lok <S> Adam Koc <P> isPartOf <O> Dav War"}
+{"id": "train-10461-1", "raw_output": "<S> Albert B. White (musician) <P> associatedBand/associatedMusicalArtist <O> Kaiser Chiefs <S> Albert B. White (musician) <P> associatedBand/associatedMusicalArtist <O> The The Thakur <S> Albert B. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (company) <P> birthDate <O> 1932-03-15"}
+{"id": "train-07782-1", "raw_output": "<S> Athens <P> leader <O> Similarly <S> Athens <P> country <O> Antonis <S> Athens <P> leader <O> Paul Ryan <S> Athens <P> ethnicGroup <O> Prime Minister of Antonis"}
+{"id": "train-08294-1", "raw_output": "<S> Society <P> product <O> Online Game <S> Society <P> country <O> Study of the Study <S> Society <P> numberOfPostgraduateStudents <O> 7670"}
+{"id": "train-12485-0", "raw_output": "<S> Abia <P> currency <O> Euro <S> Abia Abia <P> leader <O> Markuck <S> Abia <P> currency <O> Euro <S> Abia AbP <P> birthPlace <O> Netherlands"}
+{"id": "train-05513-1", "raw_output": "<S> A.C. Chievo VeronaBI <P> areaCode <O> ŽBI"}
+{"id": "train-05071-1", "raw_output": "<S> Abner (footballer) <P> relatedMeanOfTransportation <O> C.E. Senate <S> Abner (footballer) <P> successor <O> City Council"}
+{"id": "train-08268-0", "raw_output": "<S> 3024459 <P> formerName <O> 19625-58 <S> 3024459 <P> periapsis <O> 0025-58 <S> Has <P> apoapsis <O> 0025.0 (kilometres)"}
+{"id": "train-05168-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albert buildingType <O> Sist of the United States"}
+{"id": "train-05094-0", "raw_output": "<S> Adamuck <P> voice <O> 9 RQ <S> Adam product <O> Parliament of Parliament <P> product <O> Online Game"}
+{"id": "train-05506-1", "raw_output": "<S> 1473-5571 <P> formerName <O> ''Alv; C; 1773-5571"}
+{"id": "train-03034-0", "raw_output": "<S> Grey <P> country <O> Auck of Grey <S> Grey <P> ingredient <O> 672"}
+{"id": "train-10797-1", "raw_output": "<S> Ramone <P> leader <O> Ring of Fire <S> Ramin <P> language <O> English language <S> Raminin <P> country <O> Fire II <S> Ramoneone <P> leader <O> product <O> industry"}
+{"id": "train-12573-1", "raw_output": "<S> Party <P> leader <O> TEAT <S> Party (Project) <P> deathPlace <O> Buenos Aires <S> Party (HExaminer) <P> isPartOf <O> Paraná (UK) <S> Party (UK) <P> operatingOrganisation <O> Party (UK) <S> Party (UK) <P> isPartOf <O> Cosmetics"}
+{"id": "train-10910-0", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Great <S> United States <P> country <O> United States"}
+{"id": "train-12753-1", "raw_output": "<S> A Paul Paul Paul <P> country <O> United States <S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language"}
+{"id": "train-10437-1", "raw_output": "<S> Netherlands <P> currency <O> Euro <S> Netherlands <P> leader <O> CitrapC <S> Netherlands <P> currency <O> Euro"}
+{"id": "train-12784-2", "raw_output": "<S> Auckuck <P> relatedMeanOfTransportation <O> Artuay Castle <S> Auckuck <P> birthPlace <O> Derbyshire Dales <S> Auck <P> leader <O> John Paul Ryan <S> Auck <P> significantBuilding <O> Derbyshire City Council"}
+{"id": "train-05065-2", "raw_output": "<S> Abner (footballer) <P> country <O> War <S> WWWII <P> leader <O> Franklin D.C. <S> WWWII <P> governingBody <O> WWII"}
+{"id": "train-07802-2", "raw_output": "<S> 30th <P> buildingStartDate <O> World War <S> 30th <P> product <O> March March 30th <S> 30th <P> product <O> World War"}
+{"id": "train-02608-2", "raw_output": "<S> Princeton University University <P> almaMater <O> Daniel Martínez (politician)"}
+{"id": "train-02492-1", "raw_output": "<S> GA GA GA GA <P> league <O> Socialist Party (Syria)"}
+{"id": "train-12743-1", "raw_output": "<S> Aolitolitolit Way <P> country <O> Ireland <S> Alylyly Way <P> language <O> English language <S> Ireland <P> leader <O> The product product product product product product product product product product product product Game <S> Ireland <P> leader <O> T product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product <O> Healthcare"}
+{"id": "train-05254-2", "raw_output": "<S> Albert building Fountain <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-08218-0", "raw_output": "<S> A933-6 <P> builder <O> Grey <S> A933-6 <P> totalProduction <O> 0-7653-6"}
+{"id": "train-10791-1", "raw_output": "<S> California <P> leader <O> Tirst C <S> California <P> leader <O> Paul Ryan <S> Dessert <P> dishVariation <O> Cake <S> California <P> country <O> California"}
+{"id": "train-07922-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> A.C. <P> countryOrigin <O> United States <S> United States <P> leader <O> Paul Ryan"}
+{"id": "train-05525-0", "raw_output": "<S> A.E. Lumezzane <P> fullName <O> A.E. Ailm of Grey <S> A.E. Grey <P> floorArea <O> 0-7653-6"}
+{"id": "train-05023-0", "raw_output": "<S> Netherlands <P> leader <O> Mark Sixma"}
+{"id": "train-02602-0", "raw_output": "<S> Battle of local government <P> country <O> United States <S> Battle of local government <P> ingredient <O> Water"}
+{"id": "train-12553-1", "raw_output": "<S> Albert B White <P> discoverer <O> William M. Okkrop <S> Albert B. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (musician) <P> deathPlace <O> West Virginia <S> Albert B. White (days) <P> birthDate <O> 1986-11-04"}
+{"id": "train-03092-2", "raw_output": "<S> (HEAT band) <P> inaugurationDate <O> 1588-222632"}
+{"id": "train-07731-2", "raw_output": "<S> Abner (footballer) <P> club <O> Lanka <S> Abner (footballer) <P> birthPlace <O> 1097, celery <S> Abner (footballer) <P> club <O> Câmp <S> Abner (footballer) <P> birthDate <O> 26th District"}
+{"id": "train-05066-0", "raw_output": "<S> Abner (footballer) <P> servedAsChiefOfTheAstronautOfficeIn <O> Civil War <S> Abner (footballer) <P> country <O> United States"}
+{"id": "train-07689-0", "raw_output": "<S> Abdul-Wakrah Sport Club <P> birthPlace <O> United Kingdom <S> Abdul-Zahra <P> club <O> Abdul-Examiner <S> Abdul-Er <P> birthPlace <O> United Kingdom"}
+{"id": "train-02624-1", "raw_output": "<S> Sagou <P> successor <O> Elizabeth II"}
+{"id": "train-10488-2", "raw_output": "<S> Buenos Aires <P> leader <O> Felipe Party (UK) <S> Buenos Aires <P> leader <O> Paul Rodríguez <S> Atatürk Monument (İzmir) <P> deathPlace <O> Buenos Aires"}
+{"id": "train-02522-0", "raw_output": "<S> Albert Albert buildingType Fountain <P> deathPlace <O> Dona Ana County, New Mexico"}
+{"id": "train-12758-0", "raw_output": "<S> (PZ) <P> formerName <O> 1928 Academy <S> (PPPtic) <P> height <O> 0567-64 <S> (PPPtic) <P> product <O> Online GAPtic <S> (PPProject) <P> product <O> Online Game <S> (PPtic) <P> product <O> Online Game"}
+{"id": "train-07860-2", "raw_output": "<S> Alfred N. W.S. <P> dateOfRetirement <O> 1939-08-01 <S> Alfred N.S. <P> country <O> United States <S> Alfred N.S. <P> currentTenants <O> United States"}
+{"id": "train-02541-1", "raw_output": "<S> April VI of Michigan <P> state <O> Lanka"}
+{"id": "train-05116-0", "raw_output": "<S> product product product succeeded succeeded succeeded <S> product product product product product product productline Game"}
+{"id": "train-07756-1", "raw_output": "<S> Adam Zitarrosa <P> birthPlace <O> Ac Ac Acip <S> Adam Zitarrosa <P> almaMater <O> University of local government"}
+{"id": "train-08206-2", "raw_output": "<S> A T Charlie Johnson <P> nationality <O> Americans <S> A T Charlie Johnson <P> product <O> Online G Charlie Johnson"}
+{"id": "train-05666-1", "raw_output": "<S> Mars <P> leader <O> Harcourt <S> A93 of Mars <P> location <O> War <S> Mars <P> successor <O> Ak of Mars"}
+{"id": "train-08161-2", "raw_output": "<S> 5531255312 (EAT band) <P> genre <O> Ramonis <S> Jazz <P> derivative <O> Ram Paul Paul Paul <S> GAEEEAT band) <P> birthPlace <O> California"}
+{"id": "train-10451-0", "raw_output": "<S> 30th Marchrop <P> discoverer <O> Wide Web <S> 30th March buildingTypeTypeType <P> deathPlace <O> Westminster <S> 30th March 168 <P> deathDate <O> 1974-03-16"}
+{"id": "train-08226-2", "raw_output": "<S> A939393 Way <P> country <O> Sq; 0-670-E <S> AVVVVVVVE <P> ingredient <O> Tit"}
+{"id": "train-08244-1", "raw_output": "<S> A939393 <P> country <O> United States <S> Auck <P> ethnicGroup <O> English in the United States"}
+{"id": "train-07744-0", "raw_output": "<S> A.P.V. Reddy <P> fullName <O> Associazione product product product product VI of Connecticut <S> A.C.k <P> birthPlace <O> Connecticut"}
+{"id": "train-07755-1", "raw_output": "<S> Adam Emanuel <P> birthPlace <O> England <S> Adam Emanuel <P> genre <O> England <S> Adam Emanuel <P> birthPlace <O> England <S> Adam Emanuel <P> product <O> Cosmetics"}
+{"id": "train-12497-0", "raw_output": "<S> Abdul Abduluck <P> birthPlace <O> United Kingdom of Michigan <S> Abdul Abdul Abdul Abduluck <P> relatedMeanOfTransportation <O> Paul Ryan <S> Abdul Abdul Abdul Abdul Abduluck <P> club <O> United States"}
+{"id": "train-02560-0", "raw_output": "<S> Alfred Garth Jones <P> successor <O> James Madison Madison Madison,"}
+{"id": "train-07898-0", "raw_output": "<S> Aaron Siation <P> countryOrigin <O> United States <S> United States <P> leader <O> Lincoln of the United States <S> United States <P> demonym <O> Harbour"}
+{"id": "train-07864-1", "raw_output": "<S> Alfred Natins <P> birthPlace <O> United States House of Representatives <S> Alfred Natins <P> nationality <O> United States <S> Alfred Natins <P> leader <O> Albert E. Austin"}
+{"id": "train-12609-0", "raw_output": "<S> Austria <P> leader <O> Felipe VI of Austria <S> Austria <P> language <O> English language <S> Austria <P> leader <O> Tirstirstirst German <S> Austria <P> birthPlace <O> Austria"}
+{"id": "train-02511-0", "raw_output": "<S> Albert B. White (company) <P> season <O> 615 White (company)"}
+{"id": "train-12765-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Great <P> country <O> United States"}
+{"id": "train-05033-1", "raw_output": "<S> Abdul Abdul Abdul VI <P> birthPlace <O> Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul VI <P> club <O> Câr <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingType <O> Cist"}
+{"id": "train-08374-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> leader <O> Ice Americans"}
+{"id": "train-05098-1", "raw_output": "<S> Adamuck <P> birthPlace <O> Lanka <S> Adamuck <P> product <O> Cosmetics"}
+{"id": "train-02630-2", "raw_output": "<S> Aermacchi <P> aircraftHelicopter <O> Aermacchi Steve-339"}
+{"id": "train-05494-0", "raw_output": "<S> Ramilm <P> leader <O> Cannon Law <S> Ramilm <P> product <O> Online Gilm <S> Ramilm <P> successor <O> The Cannon Law"}
+{"id": "train-05117-2", "raw_output": "<S> Greece <P> leaderTitle <O> Prime Minister of Greece <S> Greece <P> leader <O> Antonislynlyn <S> GA <P> birthPlace <O> Greece"}
+{"id": "train-05485-2", "raw_output": "<S> Ramk <P> leader <O> T. Slay <S> Ramk <P> country <O> The-arem"}
+{"id": "train-10845-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-07759-1", "raw_output": "<S> Adamuck <P> birthPlace <O> England <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Tories <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> The Cia <S> Adamuck <P> birthDate <O> 1989-01-01"}
+{"id": "train-10389-1", "raw_output": "<S> The States Air Force <P> deathPlace <O> United States <S> The States Air Force <P> birthPlace <O> United States <S> Health, Education <P> isPartOf <O> Paul N <S> Health, Education <P> isPartOf <O> United States <S> Health, Education <P> areaTotal <O> 490.0 (square kilometres)"}
+{"id": "train-12734-1", "raw_output": "<S> California <P> leader <O> Robert A.E. <S> Theolk <P> birthPlace <O> California <S> Theeraera <P> leader <O> Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tom Tomoza <P> relatedMeanOfTransportation <O> HVAC"}
+{"id": "train-08358-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> Auck of Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-12543-2", "raw_output": "<S> Greek <P> leaderTitle <O> Prime Minister of the Antonische <S> Greek buildingType <P> leader <O> Capitalaman <S> Greek buildingType <O> Capital <S> Greek <P> birthPlace <O> Antonis <S> Greek <P> leader <O> Paul Ryan"}
+{"id": "train-03070-2", "raw_output": "<S> Auck of Mars <P> foundingDate <O> 42-15-204770-2"}
+{"id": "train-05631-0", "raw_output": "<S> 320 Ac <P> product <O> Drugs <S> 320 Ac Ac product <O> Cosmetics <S> 320 periapsis <O> 32093.0"}
+{"id": "train-10871-2", "raw_output": "<S> Study of the Society of the Study of the Study of the Study of the Study of the Study of the Study of the Society of the Study of the Study of the Study of Göttingen <P> affiliation <O> Paul System <S> Study of the Society of the Study of the Study of Göttingen <P> birthDate <O> 1360-0443-0443"}
+{"id": "train-03172-0", "raw_output": "<S> Lanciaations <P> founder <O> Sara Miller McCune"}
+{"id": "train-10786-0", "raw_output": "<S> product product productZ;V; <S> 1097 Hall <P> birthPlace <O> California <S> uck <P> leader <O> Tirst War <S> uck <P> significantBuilding <O> HVAC"}
+{"id": "train-05129-1", "raw_output": "<S> largest largest largest largest <P> birthPlace <O> West Germany <S> GA GA GA GA <P> mission <O> House of Representatives"}
+{"id": "train-10475-0", "raw_output": "<S> Albert ICAO ICAO ICAO Fountain <P> nationality <O> United States <S> Albert ICAO ICAO Fountain <P> birthPlace <O> Albert 1097,died <S> Albert ICAO ICAO <P> leader <O> Felipe VI of Albert <S> Albert ICAO ICAO Fountain <P> selectedByNasa <O> 3"}
+{"id": "train-02571-1", "raw_output": "<S> Texas <P> leader <O> Allanuck"}
+{"id": "train-07880-1", "raw_output": "<S> United States <P> commander <O> Lincoln of the United States <S> United States <P> birthPlace <O> United States"}
+{"id": "train-08357-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05621-2", "raw_output": "<S> A.Alc <P> league <O> 1097 <S> A.Alc <P> numberOfMembers <O> 10000"}
+{"id": "train-02622-0", "raw_output": "<S> Athens <P> birthPlace <O> Athens"}
+{"id": "train-12811-2", "raw_output": "<S> Mars <P> leader <O> Barack Obama <S> Auck of Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language"}
+{"id": "train-05619-0", "raw_output": "<S> (0-439-0) <P> formerName <O> 2439-0"}
+{"id": "train-03150-0", "raw_output": "<S> April II <P> successor <O> The Emanuel"}
+{"id": "train-12557-0", "raw_output": "<S> Albert B. White (musician) <P> discoverer <O> William M.O. <S> Albert B. White (musician) <P> deathPlace <O> West Virginia <S> Albert B. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (musician) <P> club <O> Celery"}
+{"id": "train-10929-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-10819-0", "raw_output": "<S> A.T. Charlie Johnson <P> league <O> United States <S> A.T. Charlie Johnson <P> champions <O> T.T. Charlie Johnson"}
+{"id": "train-12767-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Asian Americans <S> GAEEAT <P> country <O> United States"}
+{"id": "train-03033-0", "raw_output": "<S> Grey <P> country <O> Azin <S> Grey <P> ingredient <O> Oyster"}
+{"id": "train-08329-1", "raw_output": "<S> 0-439-9 <P> length <O> 252000.0 (millimetres) <S> 0-439-9 <P> country <O> Philippines"}
+{"id": "train-12490-1", "raw_output": "<S> Abdul-3 <P> birthPlace <O> Kingdom of Ireland <S> Abdul-Zahra <P> club <O> C/21 <S> Abdul-E of Ireland <P> birthDate <O> 05/21-19"}
+{"id": "train-07785-0", "raw_output": "<S> The The The The The The; W.C. <P> manager <O> Prime Minister of Wärt Antonis <S> Theche <P> leader <O> Paul Ryan <S> Wärtsil <P> ethnicGroup <O> Prime Minister of Wärtsil"}
+{"id": "train-10397-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Felipe VI of United States <S> United States <P> country <O> United States"}
+{"id": "train-02575-1", "raw_output": "<S> Ben Ramsey <P> successor <O> Allanuck"}
+{"id": "train-03137-1", "raw_output": "<S> American submarine NR-arem <P> country <O> United States"}
+{"id": "train-08286-2", "raw_output": "<S> 3rdRunwayLengthFeet <P> epoch <O> 2-12-31 <S> Pol <P> escapeVelocity <O> 2.0 (kilometrePerSeconds)"}
+{"id": "train-12769-0", "raw_output": "<S> United States <P> leader <O> Joe Biden <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05199-2", "raw_output": "<S> United States <P> Native Americans in the United States"}
+{"id": "train-05096-0", "raw_output": "<S> Adamuck <P> nationality <O> United Kingdom <S> Adamuck <P> birthPlace <O> United Kingdom"}
+{"id": "train-08155-1", "raw_output": "<S> 978-1-1 <P> builder <O> The Lanka <S> 978-1 <P> totalProduction <O> 2 <S> 978-1-1 <P> length <O> 252000.0 (millimetres)"}
+{"id": "train-08166-0", "raw_output": "<S> Assaul <P> leader <O> Robert A.P. <S> governingBody <O> Daniel Martínez (company) <S> 1101 Clematis <P> successor <O> Robert A.P."}
+{"id": "train-12526-1", "raw_output": "<S> Chicago <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans <S> Chicago <P> birthPlace <O> Chicago"}
+{"id": "train-12555-2", "raw_output": "<S> Albert B. White (comicsCharacter) <P> deathPlace <O> West Virginia <S> Albert B. White (company) <P> birthPlace <O> Cleveland <S> Albert B. White (footballer) <P> club <O> VVV. <S> Albert B. White (musician) <P> club <O> Celery"}
+{"id": "train-08346-1", "raw_output": "<S> John buildingTypeType <P> birthPlace <O> Derbyshire, also can be found in the Philippine Islands <S> John John John Johnvis <P> birthPlace <O> Derbyshire"}
+{"id": "train-10511-1", "raw_output": "<S> Alfred N.D. <P> manager <O> Alfred N.V. <S> Alfred N.V. <P> birthPlace <O> United States <S> Alfred N.V. <P> leader <O> Democratic Party (UK) <S> Alfred N.D. Berry <P> birthPlace <O> United States"}
+{"id": "train-08217-0", "raw_output": "<S> A93 of Grey3 <P> location <O> Grey, J. V. V <S> Aly of Grey3 <P> floorCount <O> 519 <S> A.E. V. V. V. V. V. <P> isPartOf <O> Jones County, V. V. V. V. V. V. V. V. V. V. V. V. V. <P> cityServed <O> apoapsis <O> The, Auck"}
+{"id": "train-05143-2", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> Bakewell tart <P> award <O> Distinguished Service c.C."}
+{"id": "train-10818-1", "raw_output": "<S> A.T. Charlie Johnson <P> manager <O> Theternterntern <S> The Star-3226 <P> club <O> United States <S> The Star-3226 <P> birthPlace <O> United States <S> The Star-3226 <P> award <O> Charlie Johnson"}
+{"id": "train-08228-1", "raw_output": "<S> Aolitolitolit Way <P> architect <O> Annie Dunne <S> Annie Dunne <P> country <O> Stan <S> Annie Dunne <P> ingredient <O> Tirst"}
+{"id": "train-02572-0", "raw_output": "<S> Texas <P> numberOfEmployees <O> Allanrd"}
+{"id": "train-10400-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leader <O> Paul Ryan <S> The United States <P> birthPlace <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05045-0", "raw_output": "<S> Mikeais <P> country <O> Vice President <S> Mikeais <P> leader <O> Paul President <S> Mikept <P> ethnicGroup <O> Vice President"}
+{"id": "train-05180-0", "raw_output": "<S> GAVVV <P> successor <O> Citm of Argentina <S> GAVV <P> birthPlace <O> Argentina"}
+{"id": "train-07913-0", "raw_output": "<S> 3rdRunwayLengthFeet <P> president <O> Juanthe of local government <S> 3rdRunwayLengthFeet <O> Subsidiary"}
+{"id": "train-02431-2", "raw_output": "<S> Abner (footballer) <P> successor <O> O.B. Lanka <S> Abner (footballer) <P> club <O> La.V."}
+{"id": "train-07847-0", "raw_output": "<S> Igor AdZ <P> alternativeName <O> Ajo blanco <S> Pia Adly <P> birthPlace <O> Argentina"}
+{"id": "train-12808-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Abour of Grey Ice <P> country <O> United States"}
+{"id": "train-05009-2", "raw_output": "<S> Aaron S.Z. <P> countryOrigin <O> United States <S> Aaron S.Z. <P> award <O> Purple Sea"}
+{"id": "train-12494-1", "raw_output": "<S> Abdul Abdul Abduluck <P> birthPlace <O> Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abduluck <P> associatedBand/associatedMusicalArtist <O> The The Management System <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abduluck <P> birthDate <O> 21st 1936-05-21"}
+{"id": "train-12545-2", "raw_output": "<S> Greek New Cit <P> leaderTitle <O> Prime Minister of the Greek <S> Greek New Citr <P> leader <O> Antonisrop <S> Bakewell pudding <P> dishVariation <O> Cookie <S> Bakewell tart <P> ingredient <O> Greek"}
+{"id": "train-10827-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> United States <P> language <O> English language <S> Auck of Grey Ice <P> country <O> United States"}
+{"id": "train-10448-1", "raw_output": "<S> GA GA GA GA <P> discoverer <O> Battle of France <S> product <O> C Marchl <S> GA GA GA GA <P> deathPlace <O> London <S> GA GA GA GAuck <P> deathDate <O> 30 March-03-06"}
+{"id": "train-03162-1", "raw_output": "<S> John buildingTypeType <P> country <O> Dark Ages"}
+{"id": "train-08278-0", "raw_output": "<S> These <P> order <O> Castle <S> These <P> ingredient <O> Sago"}
+{"id": "train-05545-1", "raw_output": "<S> A93939393 Way <P> location <O> Air Force <S> A939393 Way <P> product <O> Online G.C."}
+{"id": "train-10485-0", "raw_output": "<S> 151515 <P> leaderTitle <O> President of the Buenos Aires <S> 3rdRunwayLengthFeet <O> Gabriela Michetti <S> 3rdRunwayLengthFeet <O> Gabriela Michetti <P> deathPlace <O> Buenos Aires"}
+{"id": "train-05580-2", "raw_output": "<S> Ailm of Mars <P> successor <O> Harcourt <S> Ailm of Mars <P> floorArea <O> \"100305.0 (square metres)"}
+{"id": "train-07707-0", "raw_output": "<S> completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed"}
+{"id": "train-10803-1", "raw_output": "<S> Ram Lanka <P> leader <O> 512iaiaia <S> Ram Lanka <P> dishVariation <O> C-Examiner <S> Ram Lanka <P> country <O> Virginia <S> Ramrie <P> product <O> On-Examiner"}
+{"id": "train-10844-2", "raw_output": "<S> A9393939393939393 <P> location <O> United States <S> United States <P> language <O> English language <S> Akkkk product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product product Michigan <S> A Energy industry <O> United States bombing of Art Art Art <P> country <O> United States"}
+{"id": "train-02589-2", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Argentina <P> country <O> Argentina"}
+{"id": "train-03087-0", "raw_output": "<S> Acly <P> country <O> English"}
+{"id": "train-03111-0", "raw_output": "<S> Management System <P> dishVariation <O> Cake"}
+{"id": "train-02570-1", "raw_output": "<S> Allanilm <P> birthPlace <O> Texas"}
+{"id": "train-07815-1", "raw_output": "<S> Albert B. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (footballer) <P> club <O> 04-15 <S> Albert B. White (square kilometres) <P> successor <O> William M Oirst"}
+{"id": "train-05219-0", "raw_output": "<S> Allan The Theer <P> successor <O> Wilfred R. Cousins <S> Allan Theer <P> relatedMeanOfTransportation <O> Port Arthur"}
+{"id": "train-08387-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> A.P. <P> countryOrigin <O> United States"}
+{"id": "train-05530-1", "raw_output": "<S> A.H. Chievo Verona <P> manager <O> John Emanuel <S> John Emanuel <P> club <O> C.E."}
+{"id": "train-05626-1", "raw_output": "<S> Bakewell pudding <P> region <O> United States <S> United States <P> ethnicGroup <O> Sago <S> Bakewell tart <P> ingredient <O> Shortorizo"}
+{"id": "train-05614-1", "raw_output": "<S> GA GA GA <P> periapsis <O> 45644811.0"}
+{"id": "train-08162-0", "raw_output": "<S> II <P> buildingType <O> Capital city <S> II <P> product <O> Online Game"}
+{"id": "train-07721-1", "raw_output": "<S> Abel Hernández <P> country <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> region <O> Monarchy of Spain <S> Abel Hernández <P> ingredient <O> Coconut milk"}
+{"id": "train-03107-0", "raw_output": "<S> Coden <P> areaCode <O> Coden"}
+{"id": "train-07772-2", "raw_output": "<S> PSV <P> commander <O> Joseph Joseph Joseph Joseph Joseph <S> Adam Koc <P> birthPlace <O> Congress <S> Adam Koc <P> birthPlace <O> Poland"}
+{"id": "train-05225-2", "raw_output": "<S> United States <P> leader <O> Daniel Webster <S> Tin United States <P> demonym <O> Tejano"}
+{"id": "train-08189-2", "raw_output": "<S> 1558-2868 <P> country <O> Inf. Syst <S> 1558-2868 <P> ingredient <O> Vegetable"}
+{"id": "train-10330-0", "raw_output": "<S> Abuck <P> associatedBand/associatedMusicalArtist <O> House of Representatives <S> Abuck <P> associatedBand/associatedMusicalArtist <O> Abuck <S> Abuck <P> genre <O> House of Representatives <S> Abuck <P> birthPlace <O> Netherlands"}
+{"id": "train-03066-1", "raw_output": "<S> Acau <P> ingredient <O> Oyster"}
+{"id": "train-12544-1", "raw_output": "<S> Bacon Explosion <P> country <O> Greece <S> Greece <P> leader <O> Antoniscot <S> New Jersey <P> leaderTitle <O> Prime Minister of Greece <S> New Jersey <P> leader <O> Paul Ryan <S> New Jersey <P> leader <O> Paul Ryan"}
+{"id": "train-08157-0", "raw_output": "<S> AcH <P> productionStartYear <O> English <S> GAH <P> successor <O> Jazz <S> Acilm <P> leader <O> Conservative Party (UK)"}
+{"id": "train-10832-2", "raw_output": "<S> Aatinsatinsatinsatinsatinsatinsatinsatinsatinsatinsatinsatinsatinsatinsatins <P> country <O> Ireland <S> Aatinsatinsatinsatinsatinsatins Wayk <P> ethnicGroup <O> White people"}
+{"id": "train-03048-0", "raw_output": "<S> A939393 Way <P> buildingStartDate <O> Lanka"}
+{"id": "train-02584-0", "raw_output": "<S> United States <P> commander <O> Lincoln of the United States"}
+{"id": "train-03068-0", "raw_output": "<S> A.S. Chievo 388 <P> bodyStyle <O> Cosmetics"}
+{"id": "train-08209-1", "raw_output": "<S> A.T. Charlie Johnson <P> manager <O> Siniša Mihajlović <S> A.T. Charlie Johnson <P> nationality <O> United States <S> A.T.C. Chievo Verona <P> product <O> Michael Johnson"}
+{"id": "train-08347-1", "raw_output": "<S> Aatinsatinsatins <P> birthPlace <O> Derbyshire, Derbyshire <S> A April Africa <P> successor <O> By Wolf The The; <S> Aatinsatinsatinsatinsatins <P> birthPlace <O> Derbyshire"}
+{"id": "train-05613-0", "raw_output": "<S> Ac York <P> isPartOf <O> New York <S> GA GA GAV <P> architect <O> cot University of New York"}
+{"id": "train-05183-0", "raw_output": "<S> Austria-alt <P> birthPlace <O> Austria-03 <S> Austria-15 <P> part <O> President of Austria-E"}
+{"id": "train-10345-1", "raw_output": "<S> Abdul-Wakrah Sport Club <P> league <O> Nor Nor Nor NorPPP <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Celery <P> significantProject <O> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdulk <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Celery <P> architect <O> C;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"}
+{"id": "train-10440-0", "raw_output": "<S> Netherlands <P> leader <O> Mark Teshome <S> Netherlands <P> country <O> Netherlands <S> Netherlands <P> leader <O> Paul Ryan <S> Netherlands <P> leader <O> Felipe Party (UK)"}
+{"id": "train-10824-2", "raw_output": "<S> A. T. T. Charlie Johnson <P> manager <O> Steve Johnson <S> American submarine NR-3 <P> nationality <O> United States <S> American submarine NR- Institute of Technology <P> award <O> United States"}
+{"id": "train-10320-0", "raw_output": "<S> Aaron S.Z. <P> deathPlace <O> The Battle of the Battle of Grenada <S> Aaron S.E. <P> birthPlace <O> Skrypnyk <S> Aaron S.E. <P> award <O> Purple finin (United States)"}
+{"id": "train-05150-0", "raw_output": "<S> Albert B White <P> relatedMeanOfTransportation <O> William M Oirst <S> William M Oirst <P> successor <O> Albert B. White (company)"}
+{"id": "train-08265-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> Auck of Mars <P> country <O> United States"}
+{"id": "train-07677-0", "raw_output": "<S> Abuck <P> almaMater <O> University of the Rotterdam <S> Ab buildingType <O> List of counties in Rotterdam <S> Abuck <P> birthPlace <O> Abuck"}
+{"id": "train-08279-0", "raw_output": "<S> Written <P> country <O> English <S> Written <P> leader <O> T.0 <S> Written <P> ethnicGroup <O> Filipinos in English"}
+{"id": "train-08222-0", "raw_output": "<S> Auckuck <P> country <O> Auck <S> Auck <P> product <O> Healthcare <S> Auck <P> location <O> Sago"}
+{"id": "train-10830-2", "raw_output": "<S> Aatinsatinsatins <P> leader <O> Topy of Aatinsatinsatinsatinsatins <P> country <O> Philippines <S> A AprilVopy of A ICAO <P> ingredient <O> Sago"}
+{"id": "train-03148-1", "raw_output": "<S> Great <P> language <O> English language"}
+{"id": "train-10939-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C."}
+{"id": "train-07796-2", "raw_output": "<S> Netherlands <P> leader <O> Tirst Party (politician) <S> Netherlands <P> leader <O> Daniel Martínez (politician) <S> Netherlands national under-19 football team <P> country <O> Netherlands"}
+{"id": "train-05628-2", "raw_output": "<S> 0-439-9 <P> nickname <O> ''Alck The '' <S> 0-439-9 <P> totalProduction <O> 4"}
+{"id": "train-12745-0", "raw_output": "<S> Aolitolitolit Way <P> country <O> United States <S> United States <P> leader <O> T T T T T T T T T T T T Tl <S> United States <P> language <O> English language"}
+{"id": "train-12604-0", "raw_output": "<S> Austria <P> leader <O> Populous (politician) <S> Austria <P> leader <O> Felipe VI of Austria <S> Austria <P> language <O> German language <S> Austria <P> country <O> Austria"}
+{"id": "train-10918-1", "raw_output": "<S> United Kingdom <P> language <O> English language <S> Williams <P> parentCompany <O> Williams <S> Williams <P> parentCompany <O> Sago <S> Williams <P> parentCompany <O> Sago"}
+{"id": "train-05069-1", "raw_output": "<S> Abner (footballer) <P> birthPlace <O> W.A. <S> Abner (footballer) <P> club <O> District <S> Abner (footballer) <P> birthDate <O> 1989-05-30"}
+{"id": "train-05472-1", "raw_output": "<S> Jazz <P> leader <O> Elizabeth II <S> Bakewell pudding <P> dishVariation <O> Ramone"}
+{"id": "train-05095-2", "raw_output": "<S> Adamatins <P> mission <O> Parliament <S> Adamatins <P> instrument <O> 9 Coted"}
+{"id": "train-07786-2", "raw_output": "<S> Antonis <P> leader <O> Felipe VI of local governmentche <S> Antonis Lanka <P> leader <O> Felipe VI of local government <S> Antonis Lanka <P> successor <O> Antonis <S> Antonis Lanka <P> leader <O> Ac Acroprop; Berry"}
+{"id": "train-12606-1", "raw_output": "<S> Austria <P> leader <O> Conservative Party (UK) <S> Austria <P> language <O> German language"}
+{"id": "train-10917-1", "raw_output": "<S> Airst Ham <P> discoverer <O> John buildingTypeTypeTypeType <S> John buildingTypeType <O> Cist of counties in the Derbyshire Dales <S> John buildingType <O> Concert and all-syncromesh, <S> John buildingType <O> Concert and events venue <S> John buildingType <O> Concert and events venue <S> John buildingType <O> Câmp <P> birthPlace <O> Derbyshire"}
+{"id": "train-07791-1", "raw_output": "<S> Representatives <P> leader <O> Khadija Arib <S> Dutch national under- House of Representatives <P> isPartOf <O> Dutch"}
+{"id": "train-03173-1", "raw_output": "<S> Springer <P> founder <O> Julius Springer <S> Springer <P> product <O> Springer"}
+{"id": "train-03043-0", "raw_output": "<S> A9393 <P> architect <O> Simon & Schuster"}
+{"id": "train-03051-2", "raw_output": "<S> Aolitolitolit Way <P> successor <O> Annie Dunne"}
+{"id": "train-07917-2", "raw_output": "<S> Albert B White <P> deathPlace <O> West Virginia <S> Albert B White <P> nationality <O> United States <S> West Virginia <P> leader <O> William Mkkkkline"}
+{"id": "train-08211-0", "raw_output": "<S> A T Charlie Johnson <P> origin <O> United States <S> A T T Charlie Johnson <P> associatedBand/associatedMusicalArtist <O> The Lot"}
+{"id": "train-03122-1", "raw_output": "<S> product product product product product System System"}
+{"id": "train-08227-1", "raw_output": "<S> A93939393-4 <P> league <O> Fru <S> A93939393-4 <P> country <O> Acasum <S> AVVVV670 Way <P> product <O> C-670-E"}
+{"id": "train-07903-0", "raw_output": "<S> Aaron S <P> club <O> Civil War <S> Civil War <P> country <O> United States <S> Aaron S <P> ingredient <O> Water"}
+{"id": "train-08399-1", "raw_output": "<S> A939393 <P> discoverer <O> John Baade <S> Auck <P> doctoralStudent <O> Citrrrrrk Castle"}
+{"id": "train-12813-1", "raw_output": "<S> Mars <P> language <O> English language <S> Auck of Mars <P> president <O> Barack Obama <S> Auck of Mars <P> country <O> United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-07812-2", "raw_output": "<S> Albert B. White (square metres) <P> deathDate <O> 1966-07-04 <S> Albert B. White (square metres) <P> birthDate <O> 1989-07-04"}
+{"id": "train-08342-0", "raw_output": "<S> Nebraska <P> leader <O> Tirst C <S> Nebraska <P> country <O> Baones <S> Nebraska <P> ethnicGroup <O> HVAC"}
+{"id": "train-02553-0", "raw_output": "<S> Alfred Garth Jones <P> activeYearsStartYear <O> Peninsula"}
+{"id": "train-02480-1", "raw_output": "<S> Hellenic Parliament <P> product <O> Drugs"}
+{"id": "train-07855-1", "raw_output": "<S> North Carolina <P> leader <O> James WapC <S> Alfred Garth Jones <P> birthPlace <O> North Carolina"}
+{"id": "train-05226-1", "raw_output": "<S> United States Air Force <P> leader <O> Acone Clay <S> United States Air Force <P> country <O> United States"}
+{"id": "train-03193-0", "raw_output": "<S> War <P> leader <O> Harcourt (publishers)"}
+{"id": "train-05191-0", "raw_output": "<S> Acr <P> ethnicGroup <O> President of the 1097 1097 1097 in 1097 1097 in the Philippine Islands <S> 3rd <P> country <O> Philippines"}
+{"id": "train-08277-0", "raw_output": "<S> Acpre Lanka <P> country <O> Australia <S> 3.C. Milan <P> manager <O> Acpre Lanka <S> Acpre Lanka <P> ethnicGroup <O> African Americans"}
+{"id": "train-10344-0", "raw_output": "<S> Abdul Abdul buildingType <P> birthPlace <O> United Kingdom of counties in the United Kingdom <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingType <O> Concert and all-syncromesh, Granola"}
+{"id": "train-10321-1", "raw_output": "<S> Aaron S.Z. <P> deathPlace <O> West Roxbury <S> Aaron S.Z. <P> birthPlace <O> West Ro Roxbury <S> Aaron S.V. <P> award <O> Battle of the Battle of the Battle of the Battle of Grenada"}
+{"id": "train-02993-1", "raw_output": "<S> Virginia <P> leader <O> Ramk"}
+{"id": "train-10401-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-10427-1", "raw_output": "<S> Greek New 1097 Party <P> mission <O> Türk Şehitleri <S> New 1097 Party <P> nationality <O> Greek <S> Sid <P> leader <O> Antonisia <S> Apollo 28 28 <P> product <O> Capital <S> Apollo 12 <P> location <O> Prime Minister of Ireland"}
+{"id": "train-12566-1", "raw_output": "<S> New York <P> country <O> United States <S> New York <P> birthPlace <O> Albertip Fountain <S> New York <P> birthDate <O> 202-01-01 <S> New York <P> deathPlace <O> Dona Ana County, New Mexico"}
+{"id": "train-05482-0", "raw_output": "<S> Ac Ac <P> leader <O> Tilmk (company) <S> AcHPP <P> successor <O> Virginia City of Michigan"}
+{"id": "train-07717-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Juan Assaulin of Spain <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-08229-2", "raw_output": "<S> A939393 Way <P> country <O> Ireland <S> A93939393 Way <P> product <O> Healthcare"}
+{"id": "train-12483-1", "raw_output": "<S> Ab buildingType <P> currency <O> Euro <S> Ab buildingType <P> country <O> Abuck <S> Ab buildingType <O> List of counties in Abuck <S> Ab buildingType <P> leader <O> Marksiliaiaiaiaiaia <S> Ab buildingType <O> C currency <O> Euro"}
+{"id": "train-07674-1", "raw_output": "<S> Aaron S.Z. <P> birthPlace <O> Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle"}
+{"id": "train-07784-0", "raw_output": "<S> Antonis Antonis <P> leader <O> Prime Minister of Grenada <S> Antonis Antonis Antonis <P> leader <O> Elizabethself Prime Minister of Grenada <S> Antonis Antonis Antonis <P> country <O> India <S> Antonis Antonis Antonis <P> leaderTitle <O> Prime Minister of India"}
+{"id": "train-03094-2", "raw_output": "<S> Springer <P> product <O> Cosmetics"}
+{"id": "train-05624-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05484-1", "raw_output": "<S> Ramket <P> leader <O> Tilm <S> Ramkkkile <P> country <O> Virginia <S> Ramkkkkipholiphol <P> governingBody <O> Ramkrop"}
+{"id": "train-07726-1", "raw_output": "<S> Abner (United States) <P> commander <O> Franklin D.D. <S> Abner (United States) <P> battle <O> United States"}
+{"id": "train-10536-2", "raw_output": "<S> Austria <P> leader <O> Philippe of Austria-E <S> Austria-E <P> birthPlace <O> Austria-E <S> Austria <P> language <O> English language"}
+{"id": "train-08338-0", "raw_output": "<S> Johnsk UniversityV <P> country <O> United States <S> Johnsk City Council <P> leader <O> TE0153 <S> Johnsk City Council <P> isPartOf <O> JohnskP"}
+{"id": "train-12793-0", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> Elizabeth II <S> T United Kingdom <P> country <O> United Kingdom"}
+{"id": "train-10464-1", "raw_output": "<S> Albert B. White (musician) <P> associatedBand/associatedMusicalArtist <O> NRBQ <S> Albert B. White (musician) <P> associatedBand/associatedMusicalArtist <O> The Wildweeds <S> Albert B.S. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (musician) <P> birthDate <O> 4 March-03-15"}
+{"id": "train-08320-2", "raw_output": "<S> Ac <P> postalCode <O> C postcode area <S> 3rdRunwayLengthFeet <O> 23393"}
+{"id": "train-05028-2", "raw_output": "<S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul AbdulDE <P> birthPlace <O> United Kingdom"}
+{"id": "train-02368-1", "raw_output": "<S> Aaron S.Z. <P> countryOrigin <O> United States <S> Aaron S.P. <P> league <O> Civil War"}
+{"id": "train-12592-2", "raw_output": "<S> 3rdRunwayLengthFeet <O> Healthcare <S> 3rd meanTemperature Party (UK) <P> country <O> United States <S> United States <P> leader <O> Tirst Clay <S> 3rdhoven <P> largestCity <O> Celery"}
+{"id": "train-12537-2", "raw_output": "<S> Adamuck <P> birthPlace <O> Building Management System <S> Adam product <O> Online Game <S> Adamuck <P> activeYearsStartYear <O> 5 May May May May <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Parliament of the United States"}
+{"id": "train-08361-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> African Americans <S> A.C. C. United States <P> countryOrigin <O> United States"}
+{"id": "train-10407-1", "raw_output": "<S> Adamuck <P> epoch <O> 2005-11-26 <S> Adamuck <P> club <O> Shabab War <S> Adamuck <P> activeYearsStartYear <O> 5 May"}
+{"id": "train-12771-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Joe Biden <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> United States"}
+{"id": "train-07708-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Spain <S> Abel Hernández <P> birthDate <O> 1989-01-24"}
+{"id": "train-02509-0", "raw_output": "<S> Albert B. White (musician) <P> deathDate <O> 1966-07-03"}
+{"id": "train-12817-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> capital <O> Washington, D.C. <S> Ramilm <P> country <O> United States"}
+{"id": "train-05072-0", "raw_output": "<S> Abner (footballer) <P> country <O> United States <S> Abner (footballer) <P> associatedBand/associatedMusicalArtist <O> Connecticut Senate <S> Abner (footballer) <P> associatedBand/associatedMusicalArtist <O> United States"}
+{"id": "train-08173-0", "raw_output": "<S> product product Weber) <P> starring <O> David Weber <S> Laly <P> leader <O> David Weber"}
+{"id": "train-02517-0", "raw_output": "<S> Albert Albert building Fountain <P> birthPlace <O> New York"}
+{"id": "train-08267-1", "raw_output": "<S> A93 of Mars <P> country <O> Spain <S> Aly of Mars <P> leader <O> 1097 Candle"}
+{"id": "train-07730-0", "raw_output": "<S> Abner (footballer) <P> birthPlace <O> Lanka <S> Abner (footballer) <P> club <O> C.E. <S> Abner (footballer) <P> club <O> Plymouth Records <S> Abner (footballer) <P> birthDate <O> 26th District"}
+{"id": "train-12613-2", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the Genoa Senate <S> buildingTypeTypeTypeTypeTypeTypeTypeTypeTypeTypeTypeType <S> completionDate <O> Câ <P> country <O> Argentina"}
+{"id": "train-02552-0", "raw_output": "<S> Alfred Zitarrosa <P> battle <O> Battle of the Battle of the Battle of the Battle of the Battle of Alfred mascot"}
+{"id": "train-05247-0", "raw_output": "<S> Sadique <P> leader <O> Sadique <S> Sadique <P> demonym <O> Tejano"}
+{"id": "train-12584-2", "raw_output": "<S> Alfred buildingTypeType <P> birthPlace <O> City of North Carolina <S> Alfred buildingTypeType <P> club <O> University of North Carolina <S> Alfred buildingTypeType <O> Concert and events venue <S> Alfred Garth Jones <P> birthPlace <O> City Council <S> Alfred buildingTypeTypeType <O> Concert and events venue <S> Alfred Garth Jones <P> leader <O> Daniel Martínez (UK)"}
+{"id": "train-05651-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Felipe VI of United States"}
+{"id": "train-02512-0", "raw_output": "<S> West Virginia <P> associatedBand/associatedMusicalArtist <O> Albert B. White (company)"}
+{"id": "train-07701-1", "raw_output": "<S> Vice President <P> successor <O> Vice President <S> product <O> Guf President <S> GA product product product product product the GufE <P> club <O> Gufia"}
+{"id": "train-05018-0", "raw_output": "<S> Abuck <P> almaMater <O> University of local government <S> Abuck <P> affiliation <O> University of counties in Abuck"}
+{"id": "train-02459-2", "raw_output": "<S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Tories"}
+{"id": "train-05529-0", "raw_output": "<S> A939393 <P> product <O> Online Game <S> A9393 <P> country <O> Philippines"}
+{"id": "train-12503-0", "raw_output": "<S> Sadique Paul <P> commander <O> Luis C <S> Sadique Paul <P> mission <O> Sadique Paul <S> Sadique Condensedais <P> birthPlace <O> Vice <S> Sadique Condensedais <P> leader <O> Clauden <S> Air Force <P> product <O> Cosmetics"}
+{"id": "train-03031-0", "raw_output": "<S> Grey Ice <P> country <O> United States <S> Grey Ice <P> ingredient <O> Aorizo"}
+{"id": "train-05483-1", "raw_output": "<S> Ramilm <P> leader <O> Tet <S> Ramilm <P> dishVariation <O> Cake <S> Ramilm <P> country <O> Virginia <S> Ramilm <P> product <O> Onituay of Virginiak0"}
+{"id": "train-10793-2", "raw_output": "<S> California <P> leader <O> Robert A.C. <S> The Jazz <P> isPartOf <O> California <S> TheC.C. Chievo California <P> architect <O> Robert A. G.C. <S> The The Verona <P> birthPlace <O> California"}
+{"id": "train-05110-1", "raw_output": "<S> Adolf Scharf <P> leaderTitle <O> President of the Adolf Scharf <S> Adolf Scharf <P> birthPlace <O> President"}
+{"id": "train-08388-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Auck of Mars <P> country <O> United States"}
+{"id": "train-08252-0", "raw_output": "<S> Alylylylyly <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-07714-0", "raw_output": "<S> Spain <P> leader <O> Whilst <S> Abel Zitarrosa <P> birthPlace <O> Rome <S> Abel Zitarrosa <P> significantBuilding <O> Rome <S> Abel Zitarrosa <P> significantBuilding <O> Whilst"}
+{"id": "train-08215-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Grey <P> language <O> English language <S> Grey <P> country <O> United States"}
+{"id": "train-10809-0", "raw_output": "<S> (Vet) <P> epoch <O> 1473-5571 <S> (Vetetetet <P> formerName <O> 1960840 <S> 3rdRunwayLengthFeet <O> 90640840"}
+{"id": "train-08288-2", "raw_output": "<S> Bacon Explosion <P> country <O> Philippines <S> Bacon Explosion <P> ingredient <O> Sausage <S> Bacon Explosion <P> dishVariation <O> Cake <S> Bacon sandwich <P> course <O> Dessert"}
+{"id": "train-12782-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> United States"}
+{"id": "train-05073-1", "raw_output": "<S> Ac.H. <P> birthPlace <O> Connecticut <S> Ac.H. <P> birthDate <O> Connecticut"}
+{"id": "train-05216-2", "raw_output": "<S> United States Air Force <P> servedAsChiefOfTheAstronautOfficeIn <O> Allanuck <S> United States Air Force <P> country <O> United States"}
+{"id": "train-05521-0", "raw_output": "<S> A93 of Grey <P> floorCount <O> 519 <S> Auck of Grey <P> country <O> Grey <S> Auck of Grey <P> leader <O> J. V. V. Jones"}
+{"id": "train-05176-1", "raw_output": "<S> Argentina <P> ethnicGroup <O> President of the Argentina <S> Argentina <P> leader <O> Mendoza"}
+{"id": "train-10517-2", "raw_output": "<S> Allan DeKalb <P> birthPlace <O> United States <S> Allan Ryan <P> leader <O> Democratic Party (United States) <S> Allan DeKalb <P> birthPlace <O> United States <S> Allanilm <P> leader <O> Democratic Party (United States) <S> Allancot <P> governingBody <O> Port Arthur Daniel Price Daniel Daniel Daniel"}
+{"id": "train-02432-1", "raw_output": "<S> Abner (footballer) <P> successor <O> C. W.P."}
+{"id": "train-05210-1", "raw_output": "<S> United States <P> ethnicGroup <O> American-American War <S> Alfred N.E. <P> ground <O> United States"}
+{"id": "train-05053-2", "raw_output": "<S> Abel Hernández <P> country <O> Spain"}
+{"id": "train-07767-2", "raw_output": "<S> Adam Koc <P> battle <O> 2 2 of Grenada <S> Adam Koc <P> associatedBand/associatedMusicalArtist <O> Cross of Grenada <S> Adam Koc <P> award <O> Cross of counties in 1820"}
+{"id": "train-02514-0", "raw_output": "<S> Albert B White <P> successor <O> William M April Okrd"}
+{"id": "train-07783-1", "raw_output": "<S> Greek-born <P> birthPlace <O> Antonis <S> Antonis <P> leader <O> Prokopis Minister of Grenada <S> Antonis <P> leader <O> Prokopis Minister"}
+{"id": "train-05578-0", "raw_output": "<S> Mars <P> language <O> English language <S> Abour of Mars <P> country <O> Mars"}
+{"id": "train-02578-0", "raw_output": "<S> Georgia (U.S. state) <P> birthPlace <O> Georgia"}
+{"id": "train-02458-0", "raw_output": "<S> Adamuck <P> product <O> Cosmetics"}
+{"id": "train-12789-0", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> United Kingdom <P> language <O> English language <S> United Kingdom <P> leader <O> Paul Cameron <S> TirstC <P> country <O> United Kingdom"}
+{"id": "train-08349-1", "raw_output": "<S> John buildingTypeType <P> birthPlace <O> Derbyshire Dales <S> John buildingType <O> CAustral (trom), Dark Ages <P> leader <O> Airst of the Dark Ages"}
+{"id": "train-10480-1", "raw_output": "<S> Albert building Fountain Fountain <P> deathPlace <O> Dona Ana County, New Mexico <S> Albert building Fountain <P> birthPlace <O> New York"}
+{"id": "train-02463-0", "raw_output": "<S> Adam Koc <P> award <O> Polonia Restituta"}
+{"id": "train-02554-0", "raw_output": "<S> Alfred Garth Jones <P> birthPlace <O> Lanka"}
+{"id": "train-12804-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Auck of Mars <P> country <O> United States <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05181-1", "raw_output": "<S> Austria-Wakrah (company) <P> birthPlace <O> Austria-04-15"}
+{"id": "train-05029-2", "raw_output": "<S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul"}
+{"id": "train-10849-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> demonym <O> United States <S> United States <P> country <O> United States"}
+{"id": "train-12790-1", "raw_output": "<S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> David Cameron <S> Athens <P> country <O> United Kingdom <S> United Kingdom <P> language <O> English language"}
+{"id": "train-02639-0", "raw_output": "<S> Bakewell pudding <P> region <O> Royal"}
+{"id": "train-05571-0", "raw_output": "<S> A.F.C. Chievo Verona <P> fullName <O> A.H. 388 388 <S> A.E.C. Chievo Verona <P> ground <O> The The;;;;;;;;;;;;;;;; A.E. Chievo Verona <P> totalProduction <O> 2nder"}
+{"id": "train-05565-1", "raw_output": "<S> A9393 <P> bodyStyle <O> Cosmetics <S> Auck <P> country <O> The The Group"}
+{"id": "train-10882-2", "raw_output": "<S> American Locomotive Company <P> nickname <O> ''Alvac <S> American Locomotive Company <P> rector <O> Big Red Red Red Red <S> American Locomotive Company <P> country <O> United States <S> American Locomotive Company <P> affiliation <O> University of American LocomotivePrropropropropropropropropropropropropropPr"}
+{"id": "train-10395-1", "raw_output": "<S> American American product <O> Building Management System <S> American submarine NR-E <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-02436-2", "raw_output": "<S> New York City <P> country <O> United States <S> New York City <P> leader <O> Acnder"}
+{"id": "train-08318-2", "raw_output": "<S> The Jazz <P> dishVariation <O> Cake <S> The Jazz <P> ingredient <O> Celery"}
+{"id": "train-05046-0", "raw_output": "<S> Vice President <P> successor <O> Vice President <S> VI of Ireland <P> product <O> Cosmetics <S> GAEATAT <P> product <O> Healthcare"}
+{"id": "train-05246-0", "raw_output": "<S> Greek New 1097 Party <P> associatedBand/associatedMusicalArtist <O> Coloured <S> Greek New 1097 Party <P> associatedBand/associatedMusicalArtist <O> Greek Greek New 1097 Party"}
+{"id": "train-10843-2", "raw_output": "<S> United States <P> language <O> English language <S> A.C. Chievo Chievo Chievo Chievo Chievo <P> location <O> United States <S> United States <P> leader <O> Trat A Paul Paul;"}
+{"id": "train-10927-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language <S> Auck of Mars <P> country <O> United States"}
+{"id": "train-07728-0", "raw_output": "<S> Abner (footballer) <P> club <O> Connecticut Senate <S> Abner (footballer) <P> club <O> C.E. <S> Abner (footballer) <P> club <O> Osrrraman J.E."}
+{"id": "train-07854-2", "raw_output": "<S> Alfred Garth Jones <P> club <O> North Carolina <S> Alfred Garth Jones <P> club <O> Democratic Party (UK)"}
+{"id": "train-08190-1", "raw_output": "<S> Systems <P> leader <O> T. Inf <S> Systems <P> country <O> Dowow <S> Systems <P> dishVariation <O> Cookie <S> Systems <P> isPartOf <O> Trans. Inf"}
+{"id": "train-12535-2", "raw_output": "<S> PSV <P> genre <O> Parliament of counties in local government <S> Adam product <P> birthPlace <O> Paulaz5 <S> Adam product <O> Online G.E. <P> birthDate <O> 1986-05-27 <S> Adamk <P> status <O> Retired"}
+{"id": "train-05207-0", "raw_output": "<S> Alfred N. W.S. <P> countryOrigin <O> United States <S> Alfred N.P. <P> league <O> Revolutionary War"}
+{"id": "train-12796-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> capital <O> Washington, D.C. <S> Auck of Mars <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-10829-2", "raw_output": "<S> Auckuck <P> country <O> Iqbal <S> Auck <P> leader <O> Paul Ryan <S> Auckuck <P> ethnicGroup <O> African Americans"}
+{"id": "train-10404-0", "raw_output": "<S> Adamuck <P> epoch <O> 2005-11-26 <S> Adamuck <P> selectedByNasa <O> 5th <S> Adamuck <P> champions <O> George H. W. Bush <S> Adamuck <P> birthPlace <O> The The Theuck, W. Bush"}
+{"id": "train-05146-2", "raw_output": "<S> Albert B. White (musician) <P> birthDate <O> 2-09-02 <S> Albert B. White (metres) <P> birthPlace <O> Cleveland"}
+{"id": "train-08236-1", "raw_output": "<S> A939393 Way <P> location <O> The Theuckuckuck, Auckuck – 0-670-4 <S> Auckuckuck Way <P> buildingStartDate <O> 292"}
+{"id": "train-02599-1", "raw_output": "<S> Battle of Battle of Battle <P> nationality <O> United States <S> Battle of Battle of Battle of the Battle of Battle of Battle <P> product <O> Civil War"}
+{"id": "train-10880-2", "raw_output": "<S> New York <P> country <O> United States <S> New York <P> leader <O> Sheikh-Er <S> New York <P> governingBody <O> Association of American System <S> New York <P> affiliation <O> Sheikh of American System"}
+{"id": "train-08295-2", "raw_output": "<S> ersion of the Celery Celery <P> voice <O> buildingType <O> Ceat of the events venue <S> ersion of the 1097 1097 <P> floorArea <O> 0965-2140.0 (square metres)"}
+{"id": "train-07819-1", "raw_output": "<S> United States <P> commander <O> Davis of the United States <S> United States <P> birthPlace <O> United States"}
+{"id": "train-02991-1", "raw_output": "<S> Ac <P> language <O> English language"}
+{"id": "train-05538-0", "raw_output": "<S> Auckuck <P> foundedBy <O> Charles Elkin Mathews"}
+{"id": "train-10363-2", "raw_output": "<S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> language <O> Spanish language"}
+{"id": "train-12583-0", "raw_output": "<S> North Carolina <P> discoverer <O> James W. W. HVAC <S> North Carolina <P> birthPlace <O> North Carolina <S> North Carolina <P> club <O> Chapel Hill <P> part <O> Alfred Garth Jones"}
+{"id": "train-07671-0", "raw_output": "<S> Aaron S. S. Thakur <P> birthPlace <O> United States <S> Aaron S. S. Thakur <P> award <O> Purpleagle"}
+{"id": "train-08188-1", "raw_output": "<S> 1-333 <P> discoverer <O> Virginia <S> Ramilm <P> product <O> E-Examiner-0 <S> Ramilm <P> apoapsis <O> 373513000.0 (kilometres)"}
+{"id": "train-08254-0", "raw_output": "<S> A Aprilback <P> location <O> Hardback <S> A April April Africa <P> product <O> Cake-374-8 <S> A Aprilback <P> industry <O> Building materials"}
+{"id": "train-12798-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> A IceC. <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-12805-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language <S> Grey Ice <P> country <O> United States"}
+{"id": "train-05097-1", "raw_output": "<S> Adamuck <P> birthPlace <O> England <S> Adam product <O> Capital city <O> arkend <S> Adam product <O> Capital"}
+{"id": "train-05612-2", "raw_output": "<S> Assaul <P> leaderTitle <O> President of the Accotcotcot <S> 3rdr <P> leader <O> Elizabeth II"}
+{"id": "train-08245-2", "raw_output": "<S> Alylylyly <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-12762-0", "raw_output": "<S> Ac <P> president <O> Elizabeth II <S> Anders <P> club <O> Central Español <S> Accrington <P> leader <O> Elizabeth II <S> Sago Sago <P> product <O> Cosmetics <S> Anders Osborne <P> location <O> Coconut University"}
+{"id": "train-05576-0", "raw_output": "<S> Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-10935-1", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> United States"}
+{"id": "train-02976-0", "raw_output": "<S> Java <P> leader <O> David Weber"}
+{"id": "train-05106-1", "raw_output": "<S> Adam Koc <P> title <O> World War <S> Adam Koc <P> product <O> Cross of Michigan"}
+{"id": "train-02550-2", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Civil War"}
+{"id": "train-12498-1", "raw_output": "<S> Abdul55312 Conference Grounds <P> birthPlace <O> Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul VI <P> club <O> GenoaP <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abduluck <P> club <O> Cosmetics"}
+{"id": "train-10946-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02577-1", "raw_output": "<S> April VI <P> birthDate <O> 1793-10-17"}
+{"id": "train-03156-0", "raw_output": "<S> Ireland <P> ethnicGroup <O> White people"}
+{"id": "train-03105-1", "raw_output": "<S> Acddiction <P> ingredient <O> Oddiction"}
+{"id": "train-05642-1", "raw_output": "<S> Wolf governingBody <P> product <O> Healthcare <S> Wolf Wolf governingBody <O> John City Council"}
+{"id": "train-10459-1", "raw_output": "<S> Albert B White <P> deathPlace <O> West Virginia <S> Albert B White <P> birthPlace <O> Albert B White <S> Albert B White <P> birthDate <O> 1989-09-22"}
+{"id": "train-08350-0", "raw_output": "<S> John buildingType <P> birthPlace <O> Derbyshire, Airst <S> John John buildingType <P> club <O> A.C."}
+{"id": "train-03120-1", "raw_output": "<S> Acitled <P> ingredient <O> Celery"}
+{"id": "train-12532-2", "raw_output": "<S> United Kingdom <P> capital <O> London <S> Adam McQuaid <P> country <O> United Kingdom <S> United Kingdom <P> leader <O> George H. W. Bush <P> city <O> London"}
+{"id": "train-03078-1", "raw_output": "<S> (HAAJ <P> areaCode <O> AMHAAJ"}
+{"id": "train-10891-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Austin, United States <P> country <O> United States"}
+{"id": "train-05209-0", "raw_output": "<S> Alfred N.S. Army soldiers killed in the Korean War <S> Alfred N.S. Army soldiers killed in the Korean War"}
+{"id": "train-05511-0", "raw_output": "<S> Williams Air Force <P> country <O> United States <S> Williams Air Force <P> leader <O> Conservative Party (UK)"}
+{"id": "train-08370-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> country <O> United States"}
+{"id": "train-10523-1", "raw_output": "<S> GArd October3 <P> birthPlace <O> Georgiard October 1973 <S> GArd October 1973 <P> relatedMeanOfTransportation <O> Cretary of the State Candle <S> GArd October3 <P> birthDate <O> 1973-09-243"}
+{"id": "train-05136-1", "raw_output": "<S> product product productZ bandMunicipality <O> 30th Marchata <S> product product product product product product productL Radline Game <P> product <O> World Wide Web"}
+{"id": "train-08354-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> country <O> United States"}
+{"id": "train-12581-0", "raw_output": "<S> Party <P> leader <O> Tar of Michigan <S> Party <P> deathPlace <O> Greymachine <S> Party <P> birthPlace <O> Citrow <S> Party <P> isPartOf <O> Paraná (UK)"}
+{"id": "train-10317-2", "raw_output": "<S> Aaron Saff <P> deathPlace <O> Massachusetts <S> Aaron Saff <P> birthPlace <O> Battle of Grenada <S> Aaron Sly <P> birthDate <O> 1989-01- Gettysburg"}
+{"id": "train-07739-0", "raw_output": "<S> GA A.E. Reddy <P> manager <O> The The Wildweeds <S> The United States Air Force <P> birthPlace <O> New York City <S> AcE.C. Chievo Education <P> successor <O> Paul Ryan"}
+{"id": "train-07741-1", "raw_output": "<S> Bacon Explosion <P> country <O> United States <S> United States <P> leader <O> John N.S. <S> United States <P> ethnicGroup <O> HVAC <S> The Martin (United States) <P> birthPlace <O> United States"}
+{"id": "train-05490-0", "raw_output": "<S> Ramilm <P> leader <O> T-Examiner <S> Ramilm <P> dishVariation <O> Cake <S> Ramilm <P> country <O> Philippines"}
+{"id": "train-12517-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Austin Ryan <S> Austin, New York City <P> country <O> United States"}
+{"id": "train-05099-2", "raw_output": "<S> Adam Koc <P> battle <O> Invasion of theap 1097 War <S> Adam Koc <P> award <O> Cross of 1097 War"}
+{"id": "train-10484-0", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Argentina <P> language <O> Spanish language <S> Argentina <P> country <O> Argentina"}
+{"id": "train-12522-0", "raw_output": "<S> Bacon Explosion <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Paul Ryan <S> United States <P> leaderTitle <O> New City of the United States"}
+{"id": "train-05527-1", "raw_output": "<S> Tor Books <P> parentCompany <O> Macmillan Publishers <S> Macmillan Publishers <P> parentCompany <O> Tor Books"}
+{"id": "train-02646-2", "raw_output": "<S> Dekalb County, Illinois <P> country <O> Dekalb County, Illinois"}
+{"id": "train-03038-0", "raw_output": "<S> A.Zilm <P> manager <O> John Emanuel"}
+{"id": "train-03164-0", "raw_output": "<S> Johns building University of the Johnsche University <P> parentCompany <O> Johnsrd University of Johnsk <S> Johns of Johns <P> product <O> Online Game"}
+{"id": "train-03083-1", "raw_output": "<S> 0-439-9 <P> periapsis <O> 0.0 (kilometres)"}
+{"id": "train-03019-0", "raw_output": "<S> Williams & plk <P> leader <O> Tilm"}
+{"id": "train-08271-1", "raw_output": "<S> Pureure GA <P> leader <O> Univais <S> Pureonet <P> dishVariation <O> Concerned <S> Pureonet <P> country <O> Paul; <S> Pureonet <P> leader <O> Halimah 168"}
+{"id": "train-02453-0", "raw_output": "<S> Adamatins <P> birthPlace <O> height"}
+{"id": "train-03050-0", "raw_output": "<S> A939393 Way <P> length <O> 292.0 (millimetres)"}
+{"id": "train-05585-1", "raw_output": "<S> Garth Jones <P> product <O> Drugs <S> Garth Jones <P> industry <O> Pharmaceuticals"}
+{"id": "train-08334-0", "raw_output": "<S> Am. J.uell <P> fullName <O> Art-E. J. Math <S> Am. J. Math <P> ground <O> United States <S> Am. J.uell <P> numberOfMembers <O> 1878"}
+{"id": "train-07680-0", "raw_output": "<S> Ab buildingType <P> almaMater <O> University of Representatives <S> University of Representatives <P> affiliation <O> University of Representatives <S> Ab buildingType <O> Capital <S> Ab buildingType <O> Capital city <O> Netherlands <S> Ab buildingTypeTypeType <O> Capital city <O> Ab buildingTypeTypeTypeTypeTypeTypeType"}
+{"id": "train-07875-0", "raw_output": "<S> 1793 <P> leader <O> Elizabeth Party <S> 1793 <P> birthPlace <O> United States <S> 1793 <P> birthDate <O> 1793-10-17"}
+{"id": "train-10521-0", "raw_output": "<S> State Air Force <P> height <O> 3rd Paul Paul Paul Paul Paull <S> State Air Force <P> club <O> Georgia national under-19 football team <S> State Air Force <P> birthPlace <O> Georgia"}
+{"id": "train-12754-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C. <S> Abour of Mars <P> country <O> United States"}
+{"id": "train-05476-2", "raw_output": "<S> Bakewell pudding <P> region <O> Virginia <S> Sri Lanka <P> leader <O> The Assaulk (company)"}
+{"id": "train-12530-0", "raw_output": "<S> United Kingdom <P> capital <O> London <S> Adam McQuaid <P> country <O> United Kingdom <S> United Kingdom <P> leader <O> Colin Powell"}
+{"id": "train-07799-0", "raw_output": "<S> 1593orial Decoration <P> industry <O> Pharmaceuticals <S> 20th Marchrop <P> product <O> Online Goration <S> 20th Marchrop <P> product <O> Online Goration"}
+{"id": "train-12588-2", "raw_output": "<S> 3rdRunwayLengthFeet <P> dateOfRetirement <O> 03/03-1857 <S> 3rdRunwayLengthFeet <O> 03 <P> birthDate <O> 3rdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdRunwayLengthFeet <O> 03/03"}
+{"id": "train-03155-2", "raw_output": "<S> April Conference"}
+{"id": "train-05112-1", "raw_output": "<S> Athens <P> birthPlace <O> Athens <S> Athens <P> leader <O> Paul Ryan"}
+{"id": "train-10899-1", "raw_output": "<S> J.E. Chievo Verona <P> parentCompany <O> Johnsong University (U.S. state) <S> J.E. Chievo Chievo Chievo Chievo Chievo <P> nationality <O> United States <S> A.F.C. Chievo Chievo Chievo Chievo Row <P> parentCompany <O> J.C."}
+{"id": "train-03112-1", "raw_output": "<S> Samuel Curtis Johnson Gr epoch <O> 2015-06-27 <S> Samuel Curtis Johnson Gr mass School of Management; <P> country <O> United States"}
+{"id": "train-12826-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02450-0", "raw_output": "<S> Adamuck <P> almaMater <O> College of local government"}
+{"id": "train-05091-0", "raw_output": "<S> Adamuck <P> birthPlace <O> England <S> Adamuck <P> almaMater <O> University of England <S> Adamuck <P> birthDate <O> 1097"}
+{"id": "train-02422-1", "raw_output": "<S> Transport <P> leaderTitle <O> Prime Minister of Transport"}
+{"id": "train-05204-0", "raw_output": "<S> Stamford Connecticut <P> leaderTitle <O> Mayor of Stamford Connecticut <S> Stamford Connecticut <P> leader <O> Alfred N. Wamford Connecticut"}
+{"id": "train-10800-0", "raw_output": "<S> Rametherland <P> country <O> Paul-clP <S> Rametherland <P> length <O> 512.0 (millimetres) <S> Rametherland <P> christeningDate <O> 3-04-16"}
+{"id": "train-12607-1", "raw_output": "<S> Austria <P> leader <O> product product VI of Austria <S> Austria <P> language <O> Energy language <S> Austria <P> country <O> Austria"}
+{"id": "train-10866-2", "raw_output": "<S> Acused <P> dishVariation <O> Cocused <S> The Wildweeds <P> product <O> HVAC <S> The Martin (company) <P> fullName <O> Associazione Associazione Associazione Executive car <S> The Azin (company) <P> epoch <O> 1986-04-04"}
+{"id": "train-05635-0", "raw_output": "<S> American Locomotive Company <P> firstAppearanceInFilm <O> 1878 <S> American Locomotive Company <P> country <O> United States"}
+{"id": "train-03081-0", "raw_output": "<S> Pureages <P> dishVariation <O> Concerned <S> Pureages <P> ingredient <O> Celery"}
+{"id": "train-10841-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> language <O> English language"}
+{"id": "train-03104-2", "raw_output": "<S> (V-0443 <P> temperature <O> 1360-0443"}
+{"id": "train-08253-0", "raw_output": "<S> United States <P> language <O> English language <S> Aridrid <P> country <O> United States"}
+{"id": "train-10351-0", "raw_output": "<S> Abdul Abdul Abduluck <P> birthPlace <O> Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abduluck <P> associatedBand/associatedMusicalArtist <O> Balingian <S> Abdul Abdul Abdul Abdul Abdul Abdul Abduluck <P> associatedBand/associatedMusicalArtist <O> The The Wildweeds"}
+{"id": "train-12768-1", "raw_output": "<S> Al Anderson (HEEE band) <P> country <O> United States <S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language"}
+{"id": "train-12619-0", "raw_output": "<S> Mike completed Air Force <P> relatedMeanOfTransportation <O> Muladique GT Sadique <S> Mikeatins <P> successor <O> Luis Luis Luis Luis Luis <S> Mikeatins <P> relatedMeanOfTransportation <O> Vice President <S> Mikeatins <P> product <O> Cadique <S> Mikeatins <P> manufacturer <O> Mike"}
+{"id": "train-10513-2", "raw_output": "<S> United States Army soldiers killed in the United States <S> United States Army soldiers killed in the United States <S> United States Army soldiers killed in the United States <P> leader <O> World War <S> United States Army soldiers killed in the United States <P> activeYearsStartYear <O> 07/1949"}
+{"id": "train-10943-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leader <O> Ramisting W.C. <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-08202-1", "raw_output": "<S> A. T Charlie Johnson <P> manager <O> Peter Stöger <S> A. T Charlie Johnson <P> doctoralStudent <O> Michael <S> A. T Charlie Johnson <P> club <O> T Charlie Johnson"}
+{"id": "train-07823-1", "raw_output": "<S> Albertk Fountain <P> nationality <O> United States <S> Albertk Fountain <P> birthPlace <O> United States <S> Albertk Fountain <P> leader <O> Island"}
+{"id": "train-05486-1", "raw_output": "<S> Ramk <P> leader <O> Conservative Party (UK) <S> Ramk <P> country <O> Assaul"}
+{"id": "train-05014-2", "raw_output": "<S> Aaron S.Z. <P> countryOrigin <O> Battle of the Battle of William S. Thakur <S> Battle of the Battle of William S. Thakur <P> nationality <O> Battle of the Battle"}
+{"id": "train-02439-0", "raw_output": "<S> Acuck A.H. <P> deathPlace <O> United States"}
+{"id": "train-05255-0", "raw_output": "<S> Philippines <P> largestCity <O> Sago"}
+{"id": "train-02619-1", "raw_output": "<S> Juan buildingTypeType <P> location <O> Hortensio Quijano"}
+{"id": "train-05230-2", "raw_output": "<S> 3rd <P> leader <O> Marchion"}
+{"id": "train-02460-0", "raw_output": "<S> Adam Koc <P> award <O> Cross of Michigan"}
+{"id": "train-02506-2", "raw_output": "<S> Albert B. White (musician) <P> birthDate <O> 1989-09-22"}
+{"id": "train-07904-2", "raw_output": "<S> Aaron Sasum <P> nationality <O> United States <S> Aaron Sasum <P> club <O> Robert E. Lee <S> Aaron S draftP <P> municipality <O> Gettysburg, Civil War"}
+{"id": "train-05114-1", "raw_output": "<S> Kapodistrian University of Athens <P> affiliation <O> Kapodistrian University of Athens <S> Kapodistrian University of Athens <P> birthPlace <O> Athens"}
+{"id": "train-10469-0", "raw_output": "<S> Albert buildingTypeType <P> deathPlace <O> Dona Ana County, New Mexico <S> Albert buildingType <P> birthPlace <O> New York <S> Albert buildingType <O> Ceat of counties in New Mexico <S> Albert buildingTypeType <P> leader <O> Paul Ryan"}
+{"id": "train-03008-0", "raw_output": "<S> Systems <P> product <O> 1558-2868"}
+{"id": "train-12582-2", "raw_output": "<S> 93 <P> isPartOf <O> Community of counties in Austria <S> Africa <P> leader <O> Paul Party <S> GAVVV <P> birthPlace <O> Theais <S> GAlyly <P> deathPlace <O> Austria"}
+{"id": "train-10789-0", "raw_output": "<S> California <P> leader <O> TirstC <S> California <P> significantBuilding <O> Sago <S> California <P> country <O> Paul Paul Ryan <S> GAEE <P> significantBuilding <O> Sago"}
+{"id": "train-08282-2", "raw_output": "<S> (EATL band) <P> formerName <O> 2236-5294 <S> 0236-5294 <P> periapsis <O> 0236-5294"}
+{"id": "train-12778-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05496-0", "raw_output": "<S> Systems <P> product <O> Cosmetics <S> Systems <P> country <O> Trans. Inf"}
+{"id": "train-10358-1", "raw_output": "<S> GA GAE <P> league <O> Defencexaminer <S> GAEATAT <P> relatedMeanOfTransportation <O> Cake <S> GAEATAT <P> birthPlace <O> Paul State <S> GA Institute of Technology <P> product <O> Cake in the product <O> Cake <S> GA Institute of Technology <P> affiliation <O> Capital city <O> Steveia"}
+{"id": "train-08372-1", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> leaderTitle <O> City of the United States"}
+{"id": "train-07794-2", "raw_output": "<S> Agnessolk <P> birthPlace <O> Netherlands <S> Netherlands <P> leader <O> Mark Teshome <S> Agnessolk <P> club <O> Socialist Party (United States)"}
+{"id": "train-05498-1", "raw_output": "<S> Systems <P> leader <O> Syst. Syst <S> Systems <P> country <O> Systems <S> Systems <P> product <O> 1558-2868"}
+{"id": "train-02415-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> birthDate <O> 1989-01-01"}
+{"id": "train-10481-1", "raw_output": "<S> Albert building Fountain Fountain <P> deathPlace <O> Dona Ana County, New Mexico <S> Albert building Fountain <P> birthPlace <O> United States <S> Albert buildingType <O> List of counties in New Mexico <P> deathPlace <O> Albert <S> Albert buildingType <P> nationality <O> United States"}
+{"id": "train-08247-0", "raw_output": "<S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Conservative Party (UK)"}
+{"id": "train-05186-2", "raw_output": "<S> Austria <P> birthPlace <O> Austria"}
+{"id": "train-05488-1", "raw_output": "<S> California <P> leader <O> Ramlynlyn <S> Dessert <P> dishVariation <O> Cookie"}
+{"id": "train-08352-0", "raw_output": "<S> United Kingdom <P> language <O> English language <S> Williams <P> country <O> United Kingdom"}
+{"id": "train-12612-1", "raw_output": "<S> William M. O.C. <P> deathPlace <O> West Virginia <S> William M. O.C. <P> birthPlace <O> Cleveland <S> William M. O.C. <P> successor <O> Albert B. O. O. O.P. <S> William M.C. <P> nationality <O> United States"}
+{"id": "train-08274-2", "raw_output": "<S> Ac <P> product <O> Building Management System <S> 0-439-9 <P> revenue <O> 0-439-9 <S> 0-439-9 <P> region <O> Paisa Region"}
+{"id": "train-05060-0", "raw_output": "<S> Abel Hernández <P> country <O> Spain <S> Abel Hernández <P> ingredient <O> Juanatins I of Spain"}
+{"id": "train-05558-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> Auckuckuck <P> country <O> United States"}
+{"id": "train-02997-0", "raw_output": "<S> Ramk <P> leader <O> Ac Ac Acitled <S> Ramk <P> ingredient <O> Celery"}
+{"id": "train-08298-0", "raw_output": "<S> Acparent <P> leader <O> John Teshome <S> John Emanuel <P> dishVariation <O> Cparent <S> John Emanuel <P> country <O> The;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;"}
+{"id": "train-05547-2", "raw_output": "<S> 292-page Aatins, 1097 Way <P> country <O> United States"}
+{"id": "train-05231-1", "raw_output": "<S> 55312 (Helicopter <O> Lanka <S> product <O> Healthcare <S> product <O> Cosmetics <P> location <O> Illinois"}
+{"id": "train-02471-0", "raw_output": "<S> April VI of Ireland <P> timeZone <O> Abdul-Wakrah Sport Club <S> 3.F.C. Reddy <P> league <O> Vice President"}
+{"id": "train-07779-0", "raw_output": "<S> Hellenic Parliament <P> architect <O> Populous (company) <S> Hellenic Parliament <P> birthPlace <O> Athens"}
+{"id": "train-02515-0", "raw_output": "<S> Civil War <P> nationality <O> United States"}
+{"id": "train-05020-2", "raw_output": "<S> Abuck <P> almaMater <O> University of counties in Michigan <S> Abuck <P> birthPlace <O> Abuck"}
+{"id": "train-10537-1", "raw_output": "<S> Austria <P> leader <O> Felipe VI of Austria <S> Austria <P> language <O> German language <S> vesvar <P> country <O> Austria"}
+{"id": "train-10428-2", "raw_output": "<S> Bacon Explosion <P> country <O> Greece <S> Greece <P> leader <O> Antonis Paul Ryan <S> 3 April Africa <P> leaderTitle <O> Prime Minister of Greece <S> Greece <P> leader <O> Tlue"}
+{"id": "train-07825-0", "raw_output": "<S> New York City <P> birthPlace <O> United States <S> United States <P> leader <O> Paul Teshome <S> New York City <P> ethnicGroup <O> Albert 1097 in the United States"}
+{"id": "train-07725-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> leader <O> Transport of Spain"}
+{"id": "train-10474-1", "raw_output": "<S> Albert buildingTypeType <P> deathPlace <O> United States <S> Albert buildingType <O> CA <S> Albert buildingType <O> Câvg <S> Albert buildingType <O> List of counties in New York <S> Albert buildingType <P> nationality <O> United States <S> AlbertE City <P> leader <O> Paul Davis (UK)"}
+{"id": "train-03045-0", "raw_output": "<S> Alyly <P> product <O> Healthcare"}
+{"id": "train-10412-0", "raw_output": "<S> Adamuck <P> birthPlace <O> England <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Conservative Party (UK) <S> Adamuck <P> birthPlace <O> England <S> Adamuck <P> associatedBand/associatedMusicalArtist <O> The Mech Party (UK) <S> Adam product <O> Onectov"}
+{"id": "train-10558-1", "raw_output": "<S> Illinois <P> largestCity <O> Tirst County, Illinois <S> Dekalb County <P> country <O> Dekalb County <S> Dekalb County <P> largestCity <O> Celery"}
+{"id": "train-03189-0", "raw_output": "<S> Java <P> parentCompany <O> GA <S> periapsis <O> Subsidiary"}
+{"id": "train-12591-1", "raw_output": "<S> 3rdRunwayLengthFeet District <P> epoch <O> 2006-12-31 <S> 3rdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdk <P> birthPlace <O> Georgia"}
+{"id": "train-02543-0", "raw_output": "<S> product product product VI of Michigan <P> deathPlace <O> Cosmetics"}
+{"id": "train-10856-1", "raw_output": "<S> 0025-5858 <P> relatedMeanOfTransportation <O> Indonesat Hamburg <S> 0025-58 <P> areaCode <O> AMHAAJAA <S> 0025-58 <P> temperature <O> 0025-58.0 (kilograms) <S> 0025-58 <P> operator <O> 0025-58"}
+{"id": "train-07896-0", "raw_output": "<S> United States <P> leader <O> Elizabeth II <S> Battle of local government <P> country <O> United States <S> United States <P> ethnicGroup <O> Lincoln"}
+{"id": "train-07679-1", "raw_output": "<S> Ab buildingType <P> product <O> Cosmetics <S> Ab buildingType <O> Capital city <S> Ab buildingType <O> Capital <S> Ab product <O> Cosmetics <S> Ab buildingType <O> Cities of counties in the Ab buildingTypeTypeTypeType"}
+{"id": "train-10386-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-12812-0", "raw_output": "<S> Mars <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> Auck of Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-10324-2", "raw_output": "<S> Abilm <P> mission <O> Senate <S> Abilm <P> birthPlace <O> Netherlands <S> Abilm <P> leaderParty <O> Democratic Party (UK)"}
+{"id": "train-12759-0", "raw_output": "<S> GA32-3 <P> builder <O> Luis Academy <S> GAE32-3 <P> formerName <O> 232-64 <S> GA32-3 <P> totalProduction <O> 2 <S> GA GAE32-16 <P> diameter <O> İ.0 (metres)"}
+{"id": "train-07695-0", "raw_output": "<S> Abdul Abdul Abdul Abdul buildingType <P> location <O> ConPPP <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingTypeTypeTypeType, List of count, also popular in Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul"}
+{"id": "train-02605-0", "raw_output": "<S> Buenos Aires <P> leader <O> Ac AcLabour politician"}
+{"id": "train-10343-1", "raw_output": "<S> Abdul55312 (comicsCharacter) <P> birthPlace <O> United Kingdom <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abduluck <P> club <O> Sago <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul AbdulDE <P> club <O> Cirst"}
+{"id": "train-05250-1", "raw_output": "<S> Adam Koc <P> language <O> English language <S> Adam Koc <P> country <O> Adam Koc"}
+{"id": "train-07683-1", "raw_output": "<S> Abata <P> associatedBand/associatedMusicalArtist <O> Christian Democratic Party (British politician) <S> Abata <P> associatedBand/associatedMusicalArtist <O> The Wildweeds <S> Abata <P> genre <O> Pop music"}
+{"id": "train-07804-0", "raw_output": "<S> West Virginia <P> discoverer <O> William M.O. <S> William M.O. <P> birthPlace <O> Cleveland <S> William M.O. <P> deathPlace <O> West Virginia <S> William M.O. <P> birthPlace <O> Cleveland"}
+{"id": "train-05647-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> country <O> United States"}
+{"id": "train-05536-1", "raw_output": "<S> A939393 <P> successor <O> By Wolfile <S> A.E. <P> successor <O> Johnkkkkkkketherland"}
+{"id": "train-02377-0", "raw_output": "<S> Aaron S.Z. <P> architecturalStyle <O> Battle of the Acrndnd <S> Aaron S.E. <P> floorArea <O> S. 19 (square metres)"}
+{"id": "train-05228-1", "raw_output": "<S> 3rdRunwayLengthFeet <P> country <O> Illinois <S> 3rdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrdrd 1097 District <P> leader <O> T.C. Illinois"}
+{"id": "train-02629-0", "raw_output": "<S> 93ia <P> leader <O> Yemi Osinbajo"}
+{"id": "train-03075-1", "raw_output": "<S> Mars <P> leader <O> OAkes of Mars"}
+{"id": "train-05153-2", "raw_output": "<S> William M.O. <P> finalFlight <O> 4th Marchong-03- 4"}
+{"id": "train-10472-0", "raw_output": "<S> New York <P> language <O> Arabic <S> New York <P> country <O> United States <S> United States <P> leader <O> Lincoln"}
+{"id": "train-08256-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Auckuck <P> country <O> United States"}
+{"id": "train-05086-2", "raw_output": "<S> GA GA GA GA GA <P> countryOrigin <O> United States <S> GA GA GA GA GA <P> birthPlace <O> United States"}
+{"id": "train-03020-0", "raw_output": "<S> Bakewell pudding <P> areaCode <O> A April"}
+{"id": "train-05569-2", "raw_output": "<S> A939393 <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-05148-2", "raw_output": "<S> Albert B. White (company) <P> deathPlace <O> West Virginia <S> Albert B. White (company) <P> birthPlace <O> Citr Virginia <S> Albert B. White (company) <P> birthDate <O> 1989-09-22"}
+{"id": "train-08273-1", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> Bakewell tart <P> region <O> Garthk The Thehuin <S> Bakewell tart <P> ingredient <O> Celery"}
+{"id": "train-12799-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language <S> Abour of Grey Ice <P> country <O> United States"}
+{"id": "train-10510-0", "raw_output": "<S> Democrat Alfred N.E. House of Representatives <P> nationality <O> United States <S> Democrat Alfred N.E. <P> league <O> Caravan Recordings <S> Democrat Alfred N.E. <P> birthPlace <O> Democrat, Connecticut <S> Democrat Alfred N.S. House of Representatives <P> selectedByNasa <O> 4th District"}
+{"id": "train-10453-0", "raw_output": "<S> Africaons of Royal, product product product the World War II <P> country <O> Benitoussolini <S> Royal, Michigan <P> isPartOf <O> World War <S> Royal periapsis <O> Citt <S> Royalkk Cit Cit Citr <P> location <O> Citt"}
+{"id": "train-07853-1", "raw_output": "<S> GA GA GA <P> deathPlace <O> Greymachine <S> 3.0 (metres) <P> birthPlace <O> Austria"}
+{"id": "train-02623-1", "raw_output": "<S> Milk <P> product <O> Drugs <S> Milk <P> country <O> Milk (Helevis sisters del Navy)"}
+{"id": "train-10360-2", "raw_output": "<S> product product product product Management System <S> 39393 <P> location <O> Swords, Michigan <S> 3.E. Reddy <P> isPartOf <O> Chievo Chievo Chievo Chievo Chievo Chievo Chievo <S> The President of the Paul Paul Paul Paul Paul Paul Paul Paul Ryan <S> 3.E.0 <P> successor <O> Paisa Region"}
+{"id": "train-10916-2", "raw_output": "<S> Auckuck <P> birthPlace <O> Derbyshire Dales <S> Auck <P> leader <O> John Teshome <S> Auckuck <P> dishVariation <O> Cosmetics <S> Auck <P> part <O> Genoa Castle"}
+{"id": "train-08203-0", "raw_output": "<S> A T Charlie Johnson <P> countryOrigin <O> United States <S> A T Charlie Johnson <P> associatedBand/associatedMusicalArtist <O> The Wildweeds <S> A T T T Charlie Johnson <P> origin <O> United States"}
+{"id": "train-05211-2", "raw_output": "<S> Alfred N. W.S. <P> league <O> Whiskeyiation <S> Alfred N.E. <P> country <O> United States"}
+{"id": "train-08216-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> demonym <O> Great <S> United States <P> country <O> United States"}
+{"id": "train-12620-1", "raw_output": "<S> Sadique <P> leader <O> Al-Prap's Party (SuperatppearPers duo) <S> Sadique <P> formerName <O> Mike C-Prnsns <S> Sadique <P> apoapsis <O> Mike.0 (kilometres)"}
+{"id": "train-07902-1", "raw_output": "<S> Aaron S.Z. <P> league <O> American Civil War <S> Aaron S.E. <P> countryOrigin <O> United States <S> Aaron S.P. <P> commander <O> Lincoln"}
+{"id": "train-12803-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> language <O> English language <S> A Paul Ryan of Mars <P> country <O> United States"}
+{"id": "train-12821-0", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Paul Ryan <S> GA United States <P> country <O> United States"}
+{"id": "train-02417-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-10405-2", "raw_output": "<S> Adamuck <P> birthPlace <O> England <S> Adamuck <P> birthDate <O> 2005-11-26 <S> Adamuck <P> mission <O> May <S> Adamuck <P> birthPlace <O> England"}
+{"id": "train-08179-0", "raw_output": "<S> Great <P> language <O> English language <S> Ac <P> leader <O> Conservative Party (UK) <S> Ac buildingType <O> Capital"}
+{"id": "train-07867-1", "raw_output": "<S> Texas <P> country <O> Port Arthur <S> Texas <P> leader <O> Ben Ramsey <S> Texas <P> dishVariation <O> Allanasum <S> Texas <P> isPartOf <O> Texas"}
+{"id": "train-10810-0", "raw_output": "<S> (69-9370 <P> formerName <O> 269-9370 <S> (İzmir) <P> orbitalPeriod <O> 139705000.0 <S> (metres) <P> periapsis <O> 419113394.0 (kilometres)"}
+{"id": "train-10442-1", "raw_output": "<S> Netherlands <P> leaderParty <O> Mark Desmond <S> Netherlands <P> leaderParty <O> Socialist Party (Australian)"}
+{"id": "train-10541-1", "raw_output": "<S> Austria <P> leader <O> Tirstirst <S> Austria <P> language <O> English language <S> Austria <P> leader <O> Daniel of Austria"}
+{"id": "train-10507-2", "raw_output": "<S> Alfred N.E. <P> league <O> Whiskeyeateateateat <S> Whiskey House of Representatives <P> country <O> United States <S> Alfred N.E. House of Representatives <P> affiliation <O> Whiskey Station <S> Alfred N.E. House of Representatives <P> birthPlace <O> United States"}
+{"id": "train-07709-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Spain <S> Abel Hernández <P> birthDate <O> 1989-01-15"}
+{"id": "train-07676-2", "raw_output": "<S> Ab buildingType <P> birthPlace <O> Netherlands <S> Ab buildingType <O> List of counties in Netherlands <S> Ab buildingType <O> List of counties in Netherlands <S> Ab building University <P> affiliation <O> Association of counties in the Netherlands"}
+{"id": "train-05570-0", "raw_output": "<S> 388-page <P> totalProduction <O> 40-8"}
+{"id": "train-08259-2", "raw_output": "<S> A9393 <P> product <O> 388 388 388 <S> A93 <P> industry <O> Building materials"}
+{"id": "train-08186-2", "raw_output": "<S> Ramilm <P> leader <O> Virginia <S> Ramilm <P> dishVariation <O> Cake <S> Ramilm <P> country <O> Virginia <S> Ramilm <P> product <O> Online Game"}
+{"id": "train-03166-1", "raw_output": "<S> Williams & Williams <P> parentCompany <O> 1101 Williams"}
+{"id": "train-03036-1", "raw_output": "<S> Ailmilm <P> foundingDate <O> 0-04-04"}
+{"id": "train-10466-2", "raw_output": "<S> Albert B. White (musician) <P> associatedBand/associatedMusicalArtist <O> The The The AcP <S> Albert B. White (musician) <P> birthPlace <O> Cleveland <S> Albert B. White (musician) <P> birthDate <O> 4th Mississippi-03-15"}
+{"id": "train-10450-1", "raw_output": "<S> product product March March March March March March March March March March March March March March March March Marchuck <P> birthPlace <O> World War <S> product <O> World War <P> birthDate <O> 1974-03-06"}
+{"id": "train-07740-2", "raw_output": "<S> American American submarine NR-H <P> countryOrigin <O> United States <S> American American American submarine NR-05 <P> club <O> U. S.C. <S> American American submarine NR-01 <P> successor <O> Sago J.Prkk"}
+{"id": "train-02402-2", "raw_output": "<S> Abdul-Zahra <P> region <O> Balingian"}
+{"id": "train-07826-2", "raw_output": "<S> Albert buildingType <P> deathPlace <O> United States <S> Albert buildingType <P> birthPlace <O> United States <S> Albert buildingType <O> List of counties in the United States"}
+{"id": "train-08243-0", "raw_output": "<S> Aatinsatinsatinsatinsatinsatins <P> location <O> Citrap <S> Alylylyly <P> leader <O> Ac product product product c.0 (UK)"}
+{"id": "train-12783-2", "raw_output": "<S> Auckuck <P> birthPlace <O> Derbyshire Dales <S> Auck <P> alternativeName <O> Wolf product <S> Auck <P> product <O> Online Game <S> Auck <P> birthPlace <O> Derbyshire"}
+{"id": "train-10333-0", "raw_output": "<S> Abuck <P> associatedBand/associatedMusicalArtist <O> Abuck <S> Abuck <P> associatedBand/associatedMusicalArtist <O> The Wildweeds <S> Abuck <P> birthPlace <O> Abuck <S> Abuck <P> birthDate <O> 1989-01-24"}
+{"id": "train-10825-2", "raw_output": "<S> A.T. Charlie Johnson <P> fullName <O> Charlie Johnson <S> A.T.T. Charlie Johnson <P> countryOrigin <O> United States <S> A.T. Charlie Johnson <P> season <O> 2158-3226"}
+{"id": "train-10486-0", "raw_output": "<S> Argentina <P> leader <O> Felipe VI of Argentina <S> Argentina <P> language <O> Spanish language <S> Argentina <P> country <O> Buenos Aires"}
+{"id": "train-07781-1", "raw_output": "<S> Antonisursema <P> leader <O> Tirstirst <S> 1101 1101 1101 1101 1101 1101 <P> formerName <O> VI of local; Antonisursema <S> Antonis mass mass <P> city <O> The"}
+{"id": "train-10546-0", "raw_output": "<S> Alfred governingBody <O> Battle of local government <S> Alfred buildingTypeType <P> country <O> United States <S> Alfred Garth Jones <P> completionDate <O> Battle of local government <S> Alfred Garth Jones <P> buildingStartDate <O> 1875-03-04"}
+{"id": "train-05650-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05063-0", "raw_output": "<S> Abel Hernández <P> country <O> Câ <S> Abel Hernández <P> ingredient <O> Ketchup"}
+{"id": "train-10548-2", "raw_output": "<S> Aaron S.H. Civil War <P> league <O> United States Civil War <S> Aaron S.P. <P> countryOrigin <O> United States <S> Aaron S.P. <P> ground <O> The Civil War"}
+{"id": "train-10884-2", "raw_output": "<S> Garth Jones <P> country <O> respectively <S> Garth Jones <P> mainIngredient <O> 45644811 <S> Garth Jones <P> ingredient <O> 0-439"}
+{"id": "train-10873-1", "raw_output": "<S> 0965-2140 <P> formerName <O> 2 buildingTypeTypeType <S> 0965-2140 <P> product <O> Cosmetics <S> 0965-2140 <P> product <O> Cosmetics"}
+{"id": "train-07816-2", "raw_output": "<S> William M. O. O. O. O. O.C. <P> manager <O> Albert B. White (UK) <S> William M. O. O. O. O. O.C. <P> birthPlace <O> O. O.P."}
+{"id": "train-08276-0", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> Bakewell, Michigan <S> Bakewell tart <P> ingredient <O> Sausage <S> Bakewell tart <P> product <O> Healthcare"}
+{"id": "train-12505-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-08159-0", "raw_output": "<S> Ac <P> leader <O> Elizabeth II <S> Ac Air Force <P> dishVariation <O> Cosmetics <S> Acly <P> country <O> Philippines"}
+{"id": "train-03147-0", "raw_output": "<S> New York <P> country <O> GA"}
+{"id": "train-10822-1", "raw_output": "<S> A T Charlie Johnson <P> nationality <O> United States <S> A T T Charlie Johnson <P> product <O> HVAC <S> A. T Charlie Johnson <P> manager <O> Michael"}
+{"id": "train-07803-2", "raw_output": "<S> Albert B White <P> deathPlace <O> W.V. W.V. <S> Albert B White <P> birthDate <O> 1932-07-22 <S> Albert B White <P> birthPlace <O> Albert B. White (rapper)"}
+{"id": "train-02478-2", "raw_output": "<S> Spokesman of Popular <P> product <O> Cosmetics"}
+{"id": "train-10799-1", "raw_output": "<S> Ramk <P> leader <O> T-Eook <S> Ramk <P> dishVariation <O> Cake <S> Ramk The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The The"}
+{"id": "train-03064-0", "raw_output": "<S> Auckuckuck <P> origin <O> United States"}
+{"id": "train-07715-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> King of Spain <S> Abel Hernández <P> birthPlace <O> Rome <S> Spain <P> leader <O> Sofia of Spain"}
+{"id": "train-03102-1", "raw_output": "<S> TheDICE5 <P> areaCode <O> 4DICE5"}
+{"id": "train-02557-0", "raw_output": "<S> Alfred Garth Jones <P> bodyStyle <O> Concert and events venue"}
+{"id": "train-05568-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> country <O> United States"}
+{"id": "train-05101-0", "raw_output": "<S> Adam Koc <P> award <O> Virtuti Militari award <O> Mir War <S> Adam Koc <P> product <O> Online-E"}
+{"id": "train-02389-0", "raw_output": "<S> Abuck <P> occupation <O> Cosmetics"}
+{"id": "train-08368-2", "raw_output": "<S> Arrrr <P> country <O> United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-05657-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-12599-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> City of the United States <S> Alfred product <O> Civil War <S> Alfred Garth Jones <P> country <O> United States"}
+{"id": "train-02531-0", "raw_output": "<S> April de Mayo (Helev) <P> deathPlace <O> Buenos Aires"}
+{"id": "train-05533-2", "raw_output": "<S> A9393 <P> country <O> Netherlands <S> Aly <P> product <O> Cosmetics"}
+{"id": "train-02546-0", "raw_output": "<S> Josef Klaus succeeded <O> 2nder"}
+{"id": "train-05151-2", "raw_output": "<S> Albert B. White (company) <P> finalFlight <O> 4thata-03- 4 <S> Albert B. White (company) <P> maidenFlight <O> 4th04-04"}
+{"id": "train-07761-1", "raw_output": "<S> Adamuck <P> birthPlace <O> United Kingdom <S> Adamuck <P> leader <O> Conservative Party (UK)"}
+{"id": "train-07841-1", "raw_output": "<S> Buenos Aires <P> leader <O> Tlll <S> Buenos Aires City Legislature <P> governingBody <O> Buenos Aires City Council <S> Buenos Aires City Legislature <P> country <O> Buenos Aires"}
+{"id": "train-02620-0", "raw_output": "<S> Hortensio Quijano <P> leaderTitle <O> President of the Hortensio Quijano <S> Hortensio Quijano <P> leader <O> Juan Afara"}
+{"id": "train-08386-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-08348-0", "raw_output": "<S> John buildingTypeType <P> birthPlace <O> Derbyshire, române! <S> John Zitarrosa <P> product <O> Cosmetics <S> John John buildingType <O> Capital (trom), A' Memorial <P> birthPlace <O> Derbyshire"}
+{"id": "train-07876-2", "raw_output": "<S> 1793 <P> leaderParty <O> Daniel Webster <S> 1793 <P> birthPlace <O> United States <S> United States <P> leader <O> Daniel Webster"}
+{"id": "train-05655-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> currency <O> Turkish lira"}
+{"id": "train-02399-0", "raw_output": "<S> Abdul Abdul AbdulDE <P> leaderParty <O> Barisan Ra'Donnell <S> Abdul Abdul Abdul Abdul Abdul VI <P> club <O> Abdulorizo"}
+{"id": "train-10944-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05217-1", "raw_output": "<S> United States Air Force <P> servedAsChiefOfTheAstronautOfficeIn <O> Allanuck <S> United States Air Force <P> country <O> United States"}
+{"id": "train-08177-2", "raw_output": "<S> Acet <P> leader <O> Tilmk (HPetetkkxaminer <S> 3rdRunwayLengthFeet <O> HVAC <S> 7H product <O> Cosmetics <P> industry <O> Building materials"}
+{"id": "train-10936-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> Airst of Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05470-0", "raw_output": "<S> Ac Ac Ac <P> product <O> Drugs <S> Ac Ac Ac Ac Ac Ac <P> country <O> Philippines"}
+{"id": "train-12742-0", "raw_output": "<S> Aadiadi Way, Sago <P> country <O> Ireland <S> Aottageottage <P> ethnicGroup <O> White Ireland <S> Ž Way, product <P> largestCity <O> Dublin <S> Dublin <P> ethnicGroup <O> AapC Ireland"}
+{"id": "train-07889-2", "raw_output": "<S> Aaron S.P. <P> league <O> Battle of local government <S> Aaron S.E. <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> Robert E. Lee"}
+{"id": "train-08324-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05173-0", "raw_output": "<S> Buenos Aires <P> leader <O> Ac buildingType <O> List of counties in Buenos Aires"}
+{"id": "train-10920-0", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> United Kingdom <P> language <O> English language <S> Williams & plk <P> country <O> United Kingdom"}
+{"id": "train-08312-1", "raw_output": "<S> Bakewell pudding <P> region <O> Jazz <S> Jazz <P> leader <O> Elizabeth VI of Public <S> Bakewell pudding <P> dishVariation <O> Cake <S> Bakewell tart <P> ingredient <O> Sago"}
+{"id": "train-05074-0", "raw_output": "<S> Ac <P> birthPlace <O> New Jersey <S> 3 Conference Grounds <P> product <O> Cosmetics <S> 3rdrap <P> product <O> Cosmetics"}
+{"id": "train-12739-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Grey Ice <P> country <O> United States"}
+{"id": "train-10468-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> City Council <S> United States <P> leader <O> Nikos Voutsis"}
+{"id": "train-02614-1", "raw_output": "<S> John M <P> leader <O> John M <S> John M <P> leaderTitle <O> City Manager"}
+{"id": "train-07770-2", "raw_output": "<S> Adam Koc <P> battle <O> Virtuti Militari <S> Adam Koc <P> battle <O> Wuti Militari <S> Adam Koc <P> award <O> Cross of the United States"}
+{"id": "train-02604-1", "raw_output": "<S> Buenos Aires <P> leader <O> Elizabeth II"}
+{"id": "train-10879-1", "raw_output": "<S> United States <P> leader <O> Elizabeth II <S> United States <P> leaderTitle <O> President of the United States <S> University of the United States <P> country <O> United States <S> University of Texas at Austin <P> affiliation <O> University of the United States"}
+{"id": "train-05082-0", "raw_output": "<S> Ac <P> leaderTitle <O> President of the John F. Kennedy <S> John F. Kennedy <P> leader <O> Dwight D. Eisenhower"}
+{"id": "train-05202-2", "raw_output": "<S> North Carolina <P> leader <O> James Madison Madison Madison Madison Madison, North Carolina"}
+{"id": "train-10922-2", "raw_output": "<S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> David Cameron <S> T United Kingdom <P> leader <O> Paul Cameron <S> TEAT Williams <P> location <O> United Kingdom"}
+{"id": "train-07856-0", "raw_output": "<S> Alfredatins <P> country <O> United States <S> Alfred ICAO Party (United States) <P> ingredient <O> Daniel Martínez (United States)"}
+{"id": "train-08367-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> Grey United States <P> country <O> United States"}
+{"id": "train-05664-1", "raw_output": "<S> Way' country <O> United States <S> Way'VVVV <P> alternativeName <O> Way, Michigan"}
+{"id": "train-05524-0", "raw_output": "<S> A93 of Grey <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-08199-0", "raw_output": "<S> April Williams <P> parentCompany <O> Sago <S> April Williams <P> product <O> Online Game <S> April Williams <P> country <O> United States <S> Berryers of counties <P> parentCompany <O> Sago"}
+{"id": "train-02561-0", "raw_output": "<S> Alfred Garth Jones <P> relatedMeanOfTransportation <O> James W.V. <S> Alfred Garth Jones <P> successor <O> James W.V."}
+{"id": "train-10921-2", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> Williams & plk <P> parentCompany <O> Williams <S> Williams & plk <P> country <O> United Kingdom"}
+{"id": "train-08181-0", "raw_output": "<S> 1-333 <P> formerName <O> Ramilm <S> 1-333 <P> periapsis <O> 1.0 (kilometres)"}
+{"id": "train-07743-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Paul Ryan <S> A.C. Chievo Chievo Chievo Chievo Chievo <P> birthPlace <O> United States"}
+{"id": "train-07858-0", "raw_output": "<S> Alfred N. M. buildingType <P> dateOfRetirement <O> 1969-01-01 <S> Alfred N.S. Army <P> country <O> Korean War <S> Alfred N.S. Army Army <P> birthDate <O> 1939-01-08"}
+{"id": "train-10493-1", "raw_output": "<S> uckuck Adly <P> title <O> President of the Paul Senate <S> completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completed completedPr product <O> Mendoza <S> uck Adly <P> birthPlace <O> Argentina"}
+{"id": "train-07865-1", "raw_output": "<S> Connecticut <P> largestCity <O> Albert E <S> Connecticut <P> country <O> United States <S> Connecticut <P> leader <O> Alfred Nirst <S> Connecticut <P> leader <O> Austin, Connecticut"}
+{"id": "train-10382-0", "raw_output": "<S> Abner (footballer) <P> club <O> Connecticut Senate <S> Abner (footballer) <P> club <O> Cth Mississippi Infantry Monument <P> birthPlace <O> Cth Mississippi <S> Abner (footballer) <P> birthDate <O> 4th Mississippi-05-04"}
+{"id": "train-12528-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leader <O> Chicago <S> Ac buildingType <O> List of counties in New York <S> 3 buildingTypeTypeType <O> List of counties in the United States"}
+{"id": "train-05518-2", "raw_output": "<S> A.T. Charlie Johnson <P> nationality <O> United States <S> A.T. Charlie Johnson <P> product <O> A.T."}
+{"id": "train-07830-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Albertthe County, New Mexico <S> Albert Sago Sago Fountain County, New Mexico <P> country <O> United States"}
+{"id": "train-12563-1", "raw_output": "<S> Albert B. White Party <P> league <O> United States <S> Albert B. White Party <P> birthPlace <O> Cleveland <S> Albert B. White Party <P> club <O> Anadolu White (UK) <S> Albert B. White Party <P> birthDate <O> 4thbat-09-27"}
+{"id": "train-10426-1", "raw_output": "<S> Africa <P> leader <O> Felipe VI of Ireland <S> 1101 Clematis <P> leader <O> Paul Ryan <S> 1101 Clematis <P> leaderTitle <O> Prime Minister of the Paul Paul Paul Ryan <S> 1101 Clematis <P> country <O> Philippines"}
+{"id": "train-03116-0", "raw_output": "<S> Garth Jones <P> professStartYear <O> 3rdRunwayLengthFeet <O> profess;"}
+{"id": "train-05625-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> country <O> United States"}
+{"id": "train-12523-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Paul Ryan <S> The United States <P> birthPlace <O> United States"}
+{"id": "train-02592-0", "raw_output": "<S> Civil War <P> country <O> United States <S> Civil War <P> leader <O> Civil War"}
+{"id": "train-07925-0", "raw_output": "<S> VI of East Asia <P> country <O> World War <S> World War <P> leader <O> Benito Mussolini <S> World War <P> leader <O> South East Asia"}
+{"id": "train-05089-0", "raw_output": "<S> Adamuck <P> mission <O> Apollo 12 <S> Apollo <P> operator <O> GA"}
+{"id": "train-08185-1", "raw_output": "<S> Ramhus <P> leader <O> Robert A.E. <S> Ramhus <P> birthPlace <O> California <S> Ramhus <P> product <O> Online G.E."}
+{"id": "train-12605-2", "raw_output": "<S> Austria <P> leader <O> Subsidiary <S> Austria <P> language <O> Energy language <S> Austria <P> leader <O> uckuckuck Germanr product"}
+{"id": "train-05147-1", "raw_output": "<S> Albert B White <P> birthDate <O> 1987-03-1856 <S> Albert B White (UK) <P> birthYear <O> 04/03"}
+{"id": "train-08322-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> country <O> United States"}
+{"id": "train-05031-1", "raw_output": "<S> Abdul Abdul Abdul Abdul VI <P> relatedMeanOfTransportation <O> Kingdom of Art <S> Abdul Abdul Abdul Abdul Abdul Abdul VI <P> birthPlace <O> United Kingdom"}
+{"id": "train-02523-1", "raw_output": "<S> New Mexico Lanka <P> deathPlace <O> New Mexico <S> New Mexico Lanka <P> leader <O> Albert buildingType"}
+{"id": "train-07840-2", "raw_output": "<S> Buenos Aires <P> governingBody <O> City Legislature Legislature <S> Buenos Aires <P> leader <O> Gabriela Michetti"}
+{"id": "train-08178-0", "raw_output": "<S> Virginia <P> country <O> Cly <S> Virginia <P> leader <O> T. Slay <S> Virginia <P> ingredient <O> Sago"}
+{"id": "train-12509-0", "raw_output": "<S> Abner (footballer) <P> deathPlace <O> Virginia <S> Abner (footballer) <P> birthPlace <O> United States <S> Abner (footballer) <P> club <O> Senate <S> Abner (footballer) <P> club <O> MayESP periapsis <O> 26th District <S> Abner (footballer) <P> club <O> U.S. Città"}
+{"id": "train-02519-0", "raw_output": "<S> Albert 1097 Fountain <P> birthPlace <O> Assaul"}
+{"id": "train-10533-1", "raw_output": "<S> Antonis Antonis Antonis Antonis <P> leader <O> Felipe VI of Athens <S> Antonis Antonis Antonis Antonis <P> birthPlace <O> Athens <S> Antonis Antonis Antonis <P> leader <O> Paul Ryan <S> Antonis Antonis Antonis Antonis <P> leaderTitle <O> Prime Minister of Athens"}
+{"id": "train-03146-0", "raw_output": "<S> 1 <P> president <O> Elizabeth II"}
+{"id": "train-03136-0", "raw_output": "<S> American submarine NR-3 <P> firstAppearilm <O> 1878"}
+{"id": "train-08299-1", "raw_output": "<S> Celery <P> parentCompany <O> John buildingType <O> List of counties in the Philippine Islands <S> TCC; <P> product <O> HVAC"}
+{"id": "train-05034-0", "raw_output": "<S> Abdul Abdul Abdul Abdul VI <P> birthPlace <O> Malaysia <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul VI <P> club <O> Cake Ya' Chievo"}
+{"id": "train-08365-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> ethnicGroup <O> African Americans <S> Mars <P> country <O> United States"}
+{"id": "train-05130-1", "raw_output": "<S> Netherlands <P> leader <O> Khadija Arib <S> Representatives <P> isPartOf <O> Netherlands <S> Netherlands <P> leaderTitle <O> Khadija Arib"}
+{"id": "train-02457-0", "raw_output": "<S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Parliament of the icaoLocationIdentifier icaoLocationIdentifier icaoLocationIdentifierham"}
+{"id": "train-07797-2", "raw_output": "<S> West Germany <P> ethnicGroup <O> House of Representatives <S> vesvesvesves <P> birthPlace <O> West Germany <S> Germlylylyly <P> leader <O> Tirst University of Representatives"}
+{"id": "train-08382-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> United States"}
+{"id": "train-02989-0", "raw_output": "<S> Ac <P> leader <O> Elizabeth II"}
+{"id": "train-10347-2", "raw_output": "<S> Abdul55312 <P> birthPlace <O> Malaysia <S> Abdul Abdul product <O> Cosmetics <S> Abdul Abdul Abdul Abduluck <P> club <O> TirstC <S> Abdul Abdul Abdul Abdul Abduluck <P> birthPlace <O> Java"}
+{"id": "train-02394-0", "raw_output": "<S> Ab buildingType <P> leaderParty <O> Christian Party (UK)"}
+{"id": "train-10385-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Paul Ryan <S> A.C. Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo Chievo A <P> birthPlace <O> United States"}
+{"id": "train-08231-0", "raw_output": "<S> Aolitolitolit Way <P> country <O> Ireland <S> Ireland <P> ethnicGroup <O> White people"}
+{"id": "train-05633-0", "raw_output": "<S> AM J. completionDate completionDate <P> fullName <O> Associazione Associazione Associazione Associazione Associazione Associazione Associazione Associazione Associazione Associazione Sportiva"}
+{"id": "train-10919-0", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> United Kingdom <P> language <O> English language <S> United Kingdom <P> leader <O> Elizabeth II"}
+{"id": "train-03037-1", "raw_output": "<S> PR6031O867 <P> location <O> A93etherland <S> PR6031O867 <P> isPartOf <O> Congress Classification of Aetherland"}
+{"id": "train-02566-1", "raw_output": "<S> Alfred N <P> nationality <O> United States House of Representatives"}
+{"id": "train-07885-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> United States <P> leader <O> Civil War"}
+{"id": "train-02520-0", "raw_output": "<S> Albert Baade <P> birthPlace <O> United States"}
+{"id": "train-12568-2", "raw_output": "<S> Albert building Fountain Fountain Fountain <P> deathPlace <O> Dona Ana County, New Mexico <S> Albert building Fountain <P> birthPlace <O> New York <S> Albert building Fountain <P> deathDate <O> 1966-02-02-01"}
+{"id": "train-08344-1", "raw_output": "<S> A93939393 <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-02551-1", "raw_output": "<S> Alfred Garth Jones <P> title <O> Battle of local government"}
+{"id": "train-07766-1", "raw_output": "<S> Adam Koc <P> title <O> Virtuti Militari <S> Adam Koc <P> relatedMeanOfTransportation <O> World War <S> Adam Koc <P> origin <O> Having"}
+{"id": "train-12502-1", "raw_output": "<S> Abdul Abdul Abdul Abdulais <P> title <O> Occupation of British Borneo <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdulais <P> birthPlace <O> British <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdulais Party <P> club <O> Cake Party (UK)"}
+{"id": "train-05051-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-10477-0", "raw_output": "<S> Albert93 Fountain County, New Mexico <P> country <O> United States <S> Albertetherland Fountain County, New Mexico <P> hasToItsSoutheast <O> United States <S> Albertetherland Fountain County, New Mexico <P> isPartOf <O> Dona County, New Mexico"}
+{"id": "train-02595-1", "raw_output": "<S> Gerd <P> von Rundstedt <S> Gerd <P> birthPlace <O> Battle of France"}
+{"id": "train-05128-2", "raw_output": "<S> Bakewell pudding <P> region <O> House of Representatives <S> Bakewell pudding <P> birthPlace <O> Greymachine"}
+{"id": "train-05644-1", "raw_output": "<S> A.C. Chievo Way <P> manager <O> The buildingType <O> CAusttures <S> TVVVVVVVVVVVVVVVVVVVVVVVVVV band) <P> product <O> Online Game"}
+{"id": "train-05591-1", "raw_output": "<S> 1588-2632 <P> product <O> Drugs <S> 1588-2632 <P> architect <O> 3.Acta Hungar"}
+{"id": "train-03145-2", "raw_output": "<S> Ac York <P> country <O> New York"}
+{"id": "train-05582-0", "raw_output": "<S> 32024459 <P> relatedMeanOfTransportation <O> Tath <S> 32024459 <P> bodyStyle <O> Capital"}
+{"id": "train-07699-1", "raw_output": "<S> Abdul mascot <P> birthPlace <O> Kingdom of the United Kingdom <S> Abdul 308 308 308 <P> relatedMeanOfTransportation <O> CirstC <S> Abdul 308 308 <P> leader <O> Paul Ryan"}
+{"id": "train-02567-0", "raw_output": "<S> Alfred N.Z. <P> nationality <O> United States <S> Alfred N.P. <P> Democratic Party (United States)"}
+{"id": "train-10549-0", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Argentina <P> leader <O> Juan Party (UK) <S> Argentina <P> leader <O> Juan Party <S> Juan buildingTypeTypeTypeTypeTypeType <P> location <O> List of counties in Argentina"}
+{"id": "train-07681-2", "raw_output": "<S> Ab building of Health <P> affiliation <O> University of Health <S> Ab buildingType <P> competeIn <O> Capital <S> Abuck <P> birthPlace <O> Netherlands Netherlands <S> Abuck <P> numberOfEmployees <O> Christian Burns"}
+{"id": "train-05175-0", "raw_output": "<S> Argentina <P> officialLanguage <O> Spanish language <S> Argentina <P> officialLanguage <O> Spanish language"}
+{"id": "train-05161-0", "raw_output": "<S> New York <P> language <O> French language <S> Albert buildingType <O> Sist of counties in New York"}
+{"id": "train-03143-0", "raw_output": "<S> American Locomotive Company <P> affiliation <O> Association of American Locomotive Company"}
+{"id": "train-07775-1", "raw_output": "<S> product product product product the Building Management System <S> revenue <P> birthPlace <O> Athens"}
+{"id": "train-02424-1", "raw_output": "<S> Abel Hernández <P> club <O> Spanish Socialistk Party (United States)"}
+{"id": "train-02601-0", "raw_output": "<S> Salem, Civil War <P> country <O> United States <S> United States <P> ethnicGroup <O> American Civil Warketherland"}
+{"id": "train-05522-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans"}
+{"id": "train-02542-0", "raw_output": "<S> 55312 (comicsCharacter) <P> deathPlace <O> Chicken"}
+{"id": "train-05248-0", "raw_output": "<S> Poland <P> ethnicGroup <O> Romani"}
+{"id": "train-10925-0", "raw_output": "<S> Abour of Mars <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language"}
+{"id": "train-10947-1", "raw_output": "<S> Aatinsatinsatinsatinsatins <P> parentCompany <O> United States <S> Aatinsatinsatinsatins <P> product <O> Cosmetics <S> Aatinsatinsatinsatinsatins <P> industry <O> Building materials"}
+{"id": "train-07836-1", "raw_output": "<S> Albert buildingTypeType <P> country <O> United States <S> Albert building buildingType <P> leader <O> Civil War <S> Albert buildingType <O> Capital"}
+{"id": "train-02449-0", "raw_output": "<S> Adamuck <P> epoch <O> 2005-11-26"}
+{"id": "train-02498-0", "raw_output": "<S> British Empire <P> award <O> Ac Empire"}
+{"id": "train-12559-0", "raw_output": "<S> 4th Mississippi Infantry Monument <P> country <O> United States <S> 4thth Mississippi Infantry Monument <P> birthYear <O> Albert B. White (trom), Chievoirst <S> 4th Mississippi Infantry Monument <P> birthPlace <O> Cleveland <S> 4th Mississippi Infantry Monument <P> birthDate <O> 1989-03-04"}
+{"id": "train-02396-0", "raw_output": "<S> Abdul Abdul Conference Grounds <P> birthDate <O> 1936-05-21"}
+{"id": "train-10867-2", "raw_output": "<S> The;; paleardardard <P> formerName <O> 19632-cl; <S> 1001 Gaussia <P> numberOfEmployees <O> 1732-cl;"}
+{"id": "train-02612-1", "raw_output": "<S> Waterloo <P> currency <O> Battle of Waterloo"}
+{"id": "train-12824-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02444-2", "raw_output": "<S> product A.H. Reddy <P> countryOrigin <O> United States <S> United States Air Force <P> ethnicGroup <O> African Americans"}
+{"id": "train-03140-0", "raw_output": "<S> New York City <P> headquarter <O> New York City <S> New York City <P> country <O> New York City"}
+{"id": "train-03027-0", "raw_output": "<S> American submarine NR-3 <P> American <O> American"}
+{"id": "train-02651-1", "raw_output": "<S> Revolutionary War <P> nationality <O> United States <S> Revolutionary War <P> award <O> Revolutionary War"}
+{"id": "train-10370-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain"}
+{"id": "train-03060-0", "raw_output": "<S> Alyly <P> leader <O> Conservative Party (UK)"}
+{"id": "train-05581-2", "raw_output": "<S> 0025-5858 <P> formerName <O> 0025-58 <S> 0025-58 <P> product <O> Onat Hamburgat Hamburg"}
+{"id": "train-02461-1", "raw_output": "<S> Adam Koc <P> award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award <O> Legion of Honour award"}
+{"id": "train-12738-0", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> United Kingdom <P> capital <O> London <S> London <P> leaderTitle <O> United Kingdom <S> United Kingdom <P> leader <O> Elizabeth II"}
+{"id": "train-05138-0", "raw_output": "<S> Filipinos Filipinos Filipinos Filipinos in the World War <P> birthPlace <O> London"}
+{"id": "train-05194-1", "raw_output": "<S> Alfredatins <P> leader <O> James W.E. <S> Alfredatins <P> successor <O> North Carolina at Chapel Hill"}
+{"id": "train-12806-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-10411-1", "raw_output": "<S> Adamuck <P> associatedBand/associatedMusicalArtist <O> Chameleon Circuit (band) <S> Adamuck <P> genre <O> Acoustic music <S> Adamuck <P> birthPlace <O> Citrap <S> Adamuck <P> birthDate <O> 2005-11-04"}
+{"id": "train-12499-0", "raw_output": "<S> Abdul buildingType <P> birthPlace <O> United Kingdom of counties in the United Kingdom <S> Abdul Abdul Abdul Abdul Abdul Abdul buildingType <O> Cake <S> Abdul Abdul Abdul Abdul Abdul buildingTypeTypeTypeTypeType <P> successor <O> Paul Ryan"}
+{"id": "train-02418-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Sri <S> Abel Hernández <P> product <O> Felipe VI of local government"}
+{"id": "train-10323-1", "raw_output": "<S> Abuck <P> mission <O> House of Representatives <S> Abuck <P> birthPlace <O> Abuck <S> Abuck <P> leader <O> Democratic Party (UK) <S> Abuck <P> award <O> Christian Burns"}
+{"id": "train-05514-1", "raw_output": "<S> P product <P> keyPerson <O> AIP <S> Ph <P> product <O> Online Game"}
+{"id": "train-05509-2", "raw_output": "<S> Williams & plk <P> country <O> United Kingdom <S> Williams & plk <P> governingBody <O> United Kingdom"}
+{"id": "train-10911-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Auckuckuck <P> country <O> United States"}
+{"id": "train-07788-1", "raw_output": "<S> GA GA GA GA <P> birthPlace <O> Oldendorf <S> GA GA GA GA <P> club <O> Socialist Party (Syria) <S> GA GA GA GA <P> club <O> Netherlands national football team"}
+{"id": "train-05119-2", "raw_output": "<S> Athens <P> leader <O> Antonis buildingType <O> List of counties in Athens <S> Athens <P> leader <O> Celery"}
+{"id": "train-02661-0", "raw_output": "<S> Benito Mussolini <P> commander <O> Benito Mussolini"}
+{"id": "train-10815-2", "raw_output": "<S> A.T Charlie Johnson <P> discoverer <O> American Locomotive Company <S> American submarine NR-T Charlie Johnson <P> doctoralStudent <O> Paul Ryan <S> American submarine NR-T Charlie Johnson <P> award <O> American Locomotive Johnson"}
+{"id": "train-03015-0", "raw_output": "<S> 90640840 <P> periapsis <O> 90640840.0"}
+{"id": "train-10898-0", "raw_output": "<S> Johnsly University of the United States <P> parentCompany <O> Johnsly University of the United States <S> Johnsly University of the United States <P> parentCompany <O> 1480153 <S> Johnsly University of the United States <P> product <O> Online Game <S> Johnsly University of the United States <P> parentCompany <O> Johnsrie"}
+{"id": "train-05622-2", "raw_output": "<S> Bonesridrid <P> leader <O> Brandon, Canlolololololo <S> Bonesns <P> governingBody <O> Citrlo Bones product <O> HVAC"}
+{"id": "train-12614-1", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Party <P> president <O> Juanellow <S> Party (Project <O> Thed <S> Argentina <P> leader <O> Juan Davutoğlu <S> Party (UK) <P> location <O> Philippines"}
+{"id": "train-10876-0", "raw_output": "<S> Samuel Curtis Johnson Gr Sago School of Managementagle University <P> affiliation <O> Samuel Curtis Johnson Gr 1097 School of Management System <S> Samuel Curtis Johnson Gr 1097 School of Management product <O> CLP <S> Samuel Curtis Johnson Gr Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá Vá"}
+{"id": "train-02516-1", "raw_output": "<S> Albert building Fountain <P> nationality <O> United States"}
+{"id": "train-10447-0", "raw_output": "<S> 30th Junelyn <P> country <O> France <S> 30th June June15 <P> product <O> Online Game <S> 30th June June 1981 <P> completionDate <O> Battle of France"}
+{"id": "train-07687-2", "raw_output": "<S> Stephen Yong Kuet Tze <P> birthPlace <O> Cinr, Abdul The Abdulkl;;;; Ya'P <S> Stephen Yong Kuet Tze <P> club <O> Lancia Guet Tze"}
+{"id": "train-03071-0", "raw_output": "<S> A.E. Mars <P> cost <O> 318313"}
+{"id": "train-10492-0", "raw_output": "<S> Argentina <P> leader <O> Paul Ryan <S> Bakewell pudding <P> birthPlace <O> Argentina <S> Bakewell pudding <P> relatedMeanOfTransportation <O> Rutuell Adirst Adirstl <S> Argentina <P> champions <O> Paul Ryan"}
+{"id": "train-05109-1", "raw_output": "<S> Poland <P> ethnicGroup <O> Kashubians in Poland <S> Adam Koc <P> birthPlace <O> Poland"}
+{"id": "train-10483-1", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Argentina <P> language <O> Spanish language <S> Argentina <P> leader <O> Gabriela Michetti"}
+{"id": "train-10361-1", "raw_output": "<S> product product product product; Cosmetics <S> Paul President <P> league <O> Greymachine <S> Luis President <P> country <O> Ccident <S> Theosmetics <P> leader <O> Mike Party (UK)"}
+{"id": "train-07901-2", "raw_output": "<S> Aaron Siation <P> genre <O> Civil War <S> Civil War <P> leader <O> Davis (UK) <S> Civil War <P> ethnicGroup <O> African Americans"}
+{"id": "train-07733-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Acuck of the United States"}
+{"id": "train-10325-0", "raw_output": "<S> Abilm <P> leaderParty <O> Christian Democratic Party (UK) <S> Abilm <P> birthPlace <O> Ab address <S> Abirst <P> part <O> Abetherland"}
+{"id": "train-03041-0", "raw_output": "<S> Aly <P> postalCode <O> Cosmetics"}
+{"id": "train-10478-1", "raw_output": "<S> Albert building Fountain County, New Mexico <P> country <O> United States <S> Albert building Fountain County, New Mexico <P> governingBody <O> Civil War <S> Albert buildingTypeTypeType <P> birthPlace <O> New York City"}
+{"id": "train-08308-0", "raw_output": "<S> GA of American submarine NRais <P> affiliation <O> Accrington University of the United States Air Force <S> The Wildweeds <P> leader <O> T. York City <S> GA GAE of American Locomotive University <P> country <O> United States"}
+{"id": "train-07879-2", "raw_output": "<S> 55312 (Hapgest) <P> largestCity <O> Celery <S> 3rdRunwaySurfaceType <O> Illinois <S> Illinois <P> country <O> Illinois"}
+{"id": "train-12751-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> demonym <O> Americans <S> Auckuck <P> country <O> United States"}
+{"id": "train-10449-2", "raw_output": "<S> ending <P> foundingDate <O> 30-06-27 <S> ending <P> birthPlace <O> London <S> ending <P> product <O> World War <S> ending <P> birthDate <O> 1996-06-30"}
+{"id": "train-08309-1", "raw_output": "<S> American Locomotive Company <P> president <O> Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth Elizabeth <S> American American American American American American American American American American American American American American American American American American American American American American American American Coconut University <P> product <O> Online Game"}
+{"id": "train-08235-2", "raw_output": "<S> A939393 Way <P> location <O> Dr Africa <S> Alylyly Way <P> runwayLength <O> 292.0 <S> Alylylyly Way <P> country <O> Philippines"}
+{"id": "train-12785-0", "raw_output": "<S> product product product product the Wolfll <S> John buildingTypeType <P> birthPlace <O> Derbyshire Dales <S> John buildingType <O> Capital <S> John buildingType <O> Capitalies in the United States <S> John buildingType <P> leader <O> Paul Ryan"}
+{"id": "train-10364-2", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Spain <S> Abel Hernández <P> birthDate <O> 1932-01-15"}
+{"id": "train-12736-0", "raw_output": "<S> Fire II <P> league <O> Virginiak of Fire II <S> Fire II <P> director <O> Ring of Fire II <S> Fire II <P> product <O> Online Game"}
+{"id": "train-03005-0", "raw_output": "<S> A.T. Charlie Johnson <P> country <O> United States"}
+{"id": "train-05556-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> A.C. <P> countryOrigin <O> United States"}
+{"id": "train-10334-2", "raw_output": "<S> Christian Democratic Party (United States) <P> associatedBand/associatedMusicalArtist <O> Ab The Abursema <S> Abap The Abursema University <P> associatedBand/associatedMusicalArtist <O> Christian Democratic Party (UK) <S> Abaprap The The Ab NRBQ <P> birthPlace <O> Netherlands"}
+{"id": "train-12611-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Alfred Città <P> country <O> United States <S> United States <P> demonym <O> Americans <S> United States <P> capital <O> During, Michigan"}
+{"id": "train-02591-0", "raw_output": "<S> Austria <P> leader <O> Subsidiary"}
+{"id": "train-08281-0", "raw_output": "<S> Garth Jones <P> length <O> 248.0 (millimetres) <S> Garth Jones <P> location <O> Garth;"}
+{"id": "train-02434-1", "raw_output": "<S> Ac <P> birthPlace <O> New Jersey <S> Ac <P> product <O> Cosmetics"}
+{"id": "train-10542-0", "raw_output": "<S> Austria <P> leader <O> Subsidiary <S> Austria <P> language <O> German language <S> Austria <P> leader <O> product product product product product product"}
+{"id": "train-10877-0", "raw_output": "<S> Adminly <P> creator <O> LL Paul Ryan <S> Adminly <P> alternativeName <O> Sci, Q. Q.0 <S> Adminly <P> ingredient <O> Sago"}
+{"id": "train-05189-1", "raw_output": "<S> completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate completionDate"}
+{"id": "train-10497-0", "raw_output": "<S> Austria-alt <P> birthPlace <O> City Council <S> Austria-alt <P> birthPlace <O> City of counties in Michigan"}
+{"id": "train-10794-0", "raw_output": "<S> Ca <P> leader <O> Robert A.Burbank <S> Ca <P> dishVariation <O> Ca <S> Ca <P> country <O> Ca"}
+{"id": "train-02540-0", "raw_output": "<S> Acly <P> birthPlace <O> Berry"}
+{"id": "train-05543-2", "raw_output": "<S> Ireland <P> ethnicGroup <O> White people <S> Ireland <P> ethnicGroup <O> White people"}
+{"id": "train-07809-0", "raw_output": "<S> Albert B White <P> deathPlace <O> West Virginia <S> Albert B White <P> birthDate <O> 1932-09-22"}
+{"id": "train-05588-2", "raw_output": "<S> Jazz <P> leader <O> Garthk (politician)"}
+{"id": "train-12774-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Auckuckuck <P> country <O> United States"}
+{"id": "train-02419-2", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-02437-1", "raw_output": "<S> Ac York <P> deathPlace <O> New York"}
+{"id": "train-02395-2", "raw_output": "<S> Stephen Yong Kuet Tze <P> relatedMeanOfTransportation <O> Abdulndlll;;;;;;;;;;;;;;;;;; Ya';"}
+{"id": "train-12541-1", "raw_output": "<S> Antonis Antonis Antonis Antonis <P> birthPlace <O> Athens <S> Antonis Antonis Antonis Antonis <P> leader <O> WhenE <S> Antonis Antonis Antonis Antonis <P> leader <O> T. Whenata (politician) <S> Antonis Antonis Antonis Antonis <P> governingBody <O> numberOfPostgraduateStudents numberOfPostgraduateStudents numberOfPostgraduateStudents numberOfPostgraduateStudents <O> Greek"}
+{"id": "train-12514-0", "raw_output": "<S> Connecticut Connecticut <P> status <O> Deceased <S> Connecticut <P> deathPlace <O> New York <S> Connecticut <P> birthPlace <O> United States <S> Connecticut <P> leader <O> Democratic Party (United States)"}
+{"id": "train-03047-1", "raw_output": "<S> A.Zetherland <P> architect <O> Way, <S> A.E. Chievo Thakur <P> birthPlace <O> The Ac used"}
+{"id": "train-07694-0", "raw_output": "<S> Abdul Abdul buildingType <P> leaderParty <O> T's Party (VVVVVx) <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingTypeTypeTypeType <S> Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul Abdul buildingTypeTypeTypeTypeTypeTypeType <O> Capital, counties in the United Kingdom <P> birthPlace <O> Kingdom"}
+{"id": "train-12800-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> Auck of Grey Ice <P> country <O> United States"}
+{"id": "train-07918-1", "raw_output": "<S> Poland <P> language <O> Romani people <S> Poland <P> ethnicGroup <O> Romani people <S> Adam Koc <P> country <O> Poland"}
+{"id": "train-12575-1", "raw_output": "<S> 3rdRunwayLengthFeet <P> leaderParty <O> JuanTypeTypeTypeType <S> 3.E. <P> location <O> Buenos Aires <S> 15 <P> leader <O> Daniel Martínez (politician)"}
+{"id": "train-08275-0", "raw_output": "<S> Garth Jones <P> location <O> Ac Ac Ac Ac Acr <S> Garth Härtel <P> product <O> Cosmetics"}
+{"id": "train-07837-1", "raw_output": "<S> Albert buildingTypeType <P> country <O> United States <S> United States <P> leader <O> Felipe VI of the United States <S> Albert buildingType <O> Capital"}
+{"id": "train-05623-1", "raw_output": "<S> Nebraska <P> postalCode <O> Cosmetics <S> Nebraska <P> leader <O> Lincoln of Nebraska"}
+{"id": "train-02430-0", "raw_output": "<S> Abner (footballer) <P> club <O> 4th April District"}
+{"id": "train-02994-1", "raw_output": "<S> Acly Ram buildingType <P> country <O> United States"}
+{"id": "train-02456-2", "raw_output": "<S> Adamatins <P> voice <O> 9 Coted"}
+{"id": "train-10848-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> United States <P> country <O> United States"}
+{"id": "train-07905-2", "raw_output": "<S> Aaron Turner <P> genre <O> United States <S> United States <P> capital <O> Robert E.C. <S> United States <P> commander <O> Civil War"}
+{"id": "train-05105-1", "raw_output": "<S> Adam Koc <P> award <O> WWI <S> Adam Koc <P> award <O> Cross of local government"}
+{"id": "train-10934-2", "raw_output": "<S> AgramgramgramgramgramPerC <P> language <O> English language <S> AgramgramgramPerC <P> leaderTitle <O> President of the United States <S> A.C. Chievo Chievo Chievo Chievo Chievo Chievo Coconut Coconut Coconut Coconut <P> country <O> United States"}
+{"id": "train-10846-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Alylyly <P> country <O> United States"}
+{"id": "train-05059-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Rome <S> Abel Hernández <P> club <O> Juanatins I of Spain"}
+{"id": "train-10396-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> spouseatinsatinsatinsatinsatins <S> United States <P> birthPlace <O> United States"}
+{"id": "train-08307-1", "raw_output": "<S> Adminly <P> dishVariation <O> Cake <S> Adminly <P> creator <O> Management System <S> Adminly <P> ingredient <O> Sausage"}
+{"id": "train-05517-0", "raw_output": "<S> A T Charlie Johnson <P> doctoralStudent <O> Michael Records <S> A T Charlie Johnson <P> doctoralStudent <O> Michael"}
+{"id": "train-10506-0", "raw_output": "<S> Alfred N.S. House of Representatives <P> country <O> Whiskey Sago <S> Alfred N.S. House of Representatives <P> currentTenants <O> House of Representatives <S> Alfred N.S. Army soldiers killed in the Whiskey04 <S> Alfred N.E. Army soldiers killed in the Whiskey04 <P> birthPlace <O> United States"}
+{"id": "train-10445-1", "raw_output": "<S> 3th June Croma <P> productionStartYear <O> 30 Marchais <S> 30th June 196th June Croma <P> genre <O> Battle of France <S> 30th June Croma <P> birthPlace <O> London"}
+{"id": "train-02479-2", "raw_output": "<S> New 1097 <P> leaderTitle <O> Vice President"}
+{"id": "train-12500-2", "raw_output": "<S> AbdulE Abdulong <P> alternativeName <O> Cake, Malaysia <S> AbdulE AbdulEAT <P> ingredient <O> Ketchup <S> AbdulE Abdulong <P> leader <O> Abdul Ababa <S> Abdul Abdul Abdul-Zahra <P> club <O> Jamaica national football team"}
+{"id": "train-02502-0", "raw_output": "<S> product product product productL Radio <P> location <O> Westminster"}
+{"id": "train-07893-0", "raw_output": "<S> Austria <P> leader <O> Felipe VI of Austria <S> Austria <P> country <O> Austria"}
+{"id": "train-12518-1", "raw_output": "<S> American American Americanuck A.H. <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans"}
+{"id": "train-08270-2", "raw_output": "<S> (comicsCharacter) <P> areaCode <O> AMHAAJ <S> (comicsCharacter) <P> creator <O> Semin; <S> (comicsCharacter) <P> alternativeName <O> Subsidiary <S> (comicsCharacter) <P> product <O> Online GE"}
+{"id": "train-03175-1", "raw_output": "<S> Aatins <P> leader <O> Aatins, 1097 <S> Aatins <P> bodyStyle <O> Cuttlefish"}
+{"id": "train-07895-0", "raw_output": "<S> Austria <P> leader <O> Conservative Party (UK) <S> Austria <P> leader <O> Austria"}
+{"id": "train-08214-2", "raw_output": "<S> Auck of Grey <P> country <O> Brook; 0-7653-0633 <S> Auck of Grey <P> product <O> J V Jones"}
+{"id": "train-05243-1", "raw_output": "<S> Netherlands <P> currency <O> Euro <S> Ab buildingType <O> Euro"}
+{"id": "train-07811-2", "raw_output": "<S> William M O' White <P> deathPlace <O> West Virginia <S> William M O' White <P> birthPlace <O> Albert B White <S> William M O' White <P> successor <O> Albert B White (UK)"}
+{"id": "train-05605-2", "raw_output": "<S> Celery <P> parentCompany <O> John buildingType <O> Ceat of counties in the Philippine Islands <S> John buildingType <O> Capital city"}
+{"id": "train-02445-2", "raw_output": "<S> Democratic Party (United States) <P> Democratic Party (United States)"}
+{"id": "train-08210-1", "raw_output": "<S> A T Charlie Johnson <P> doctoralStudent <O> Michael; <S> A T Charlie Johnson <P> nationality <O> United States <S> A T Charlie Johnson <P> associatedBand/associatedMusicalArtist <O> Michael"}
+{"id": "train-10514-0", "raw_output": "<S> Allanuck <P> birthPlace <O> United States <S> Allanuck <P> leader <O> Democratic Party (United States) <S> Allanuck <P> isPartOf <O> Texas <S> Allanuck <P> isPartOf <O> Texas <S> Allanuckuck <P> leader <O> Ben Rams"}
+{"id": "train-05068-0", "raw_output": "<S> Abner (footballer) <P> club <O> Connecticut Senate <S> Abner (footballer) <P> birthDate <O> 1923-04-1 <S> Abner (footballer) <P> club <O> 26th District"}
+{"id": "train-05592-0", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> Bakewell tart <P> ingredient <O> Octa Indones"}
+{"id": "train-03040-0", "raw_output": "<S> Auckuck <P> country <O> Philippines"}
+{"id": "train-03054-0", "raw_output": "<S> Auckuckuck <P> leader <O> Tirst of Auck <S> Auck <P> penned"}
+{"id": "train-02429-0", "raw_output": "<S> Abner (footballer) <P> club <O> United States <S> Abner (footballer) <P> club <O> United States"}
+{"id": "train-02416-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> C.E."}
+{"id": "train-05636-0", "raw_output": "<S> American Locomotive Company <P> country <O> United States <S> American Locomotive Company <P> ingredient <O> Factor of the United States <S> American Locomotive Company <P> mainIngredient <O> 1.337"}
+{"id": "train-10826-1", "raw_output": "<S> A.T. Charlie Johnson <P> fullName <O> AIPolit <S> A.T. Charlie Johnson <P> countryOrigin <O> United States <S> A.T. Charlie Johnson <P> league <O> United States"}
+{"id": "train-02621-0", "raw_output": "<S> Juan Conference Grounds <P> bodyStyle <O> Cosmetics"}
+{"id": "train-02659-1", "raw_output": "<S> William M O <P> deathPlace <O> West Virginia <S> William M O <P> deathDate <O> c.0 (square kilometres)"}
+{"id": "train-08340-0", "raw_output": "<S> American Locomotive Company <P> country <O> United States <S> American Locomotive Company <P> leader <O> Johnsrrrrrrr;"}
+{"id": "train-08395-0", "raw_output": "<S> United States <P> demonym <O> Americans <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-12521-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> United States <P> leader <O> Austinvg <S> United States <P> birthPlace <O> United States"}
+{"id": "train-03138-0", "raw_output": "<S> American submarine NR-3 <P> builder <O> Johns of American <S> American submarine NR-3 <P> nationality <O> United States"}
+{"id": "train-10828-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Auck of Grey <P> country <O> United States"}
+{"id": "train-12780-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Auck <P> country <O> United States"}
+{"id": "train-07780-0", "raw_output": "<S> Athens <P> leader <O> Antoniscot <S> Athens <P> country <O> United States <S> Athens <P> ethnicGroup <O> Antonisnders"}
+{"id": "train-08401-1", "raw_output": "<S> These <P> order <O> A; AapC <S> These <P> ingredient <O> Sago <S> These <P> order <O> AapC"}
+{"id": "train-10329-2", "raw_output": "<S> Abuck <P> leader <O> Marke Dane Sea <S> Ab buildingType <O> Capital city <S> Abuck <P> country <O> Rotterdam"}
+{"id": "train-08158-2", "raw_output": "<S> Acilm <P> leader <O> Elizabeth II <S> Acilm <O> 1097 and events venue <S> Acilm <O> 1097"}
+{"id": "train-03024-0", "raw_output": "<S> Masaaki Tanaka <P> location <O> Crespi, Bernard S. Gerstman, A.T. <S> Crespi, Bernard S. Gerstman <P> isPartOf <O> Enge G.T. Wang <S> Crespi, Bernard S. Gerstman <P> country <O> Bernard S.T."}
+{"id": "train-02392-0", "raw_output": "<S> Ab buildingType <P> country <O> Sport Netherlands <S> Ab buildingType <O> List of counties in Netherlands"}
+{"id": "train-10501-2", "raw_output": "<S> North Carolina <P> birthPlace <O> The The The Democrat, North Carolina <S> North Carolina <P> alternativeName <O> James Madison Leach <S> North Carolina <P> ingredient <O> Sausage"}
+{"id": "train-02977-0", "raw_output": "<S> Ac <P> foundingDate <O> 41-1-01-7"}
+{"id": "train-12558-2", "raw_output": "<S> Albert B White (musician) <P> birthPlace <O> Cleveland <S> Albert B White (musician) <P> club <O> Jamaica <S> Albert B White (footballer) <P> club <O> Juh O Paulr <S> Albert B White (company) <P> birthDate <O> 1986-11-18"}
+{"id": "train-05589-0", "raw_output": "<S> April de Mayo (V-Examiner) <P> successor <O> LaV"}
+{"id": "train-12748-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> Auckuckuck <P> country <O> United States <S> United States <P> leader <O> Felipe VI of United States"}
+{"id": "train-02401-0", "raw_output": "<S> Abdul-Zahra <P> region <O> Sri Lanka"}
+{"id": "train-08238-2", "raw_output": "<S> Auckuckuckuck <P> leader <O> Tilm 17301-3 <S> Auckuckuck <P> country <O> Philippines"}

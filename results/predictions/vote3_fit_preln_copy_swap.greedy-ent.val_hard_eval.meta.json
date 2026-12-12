@@ -1,0 +1,19 @@
+{
+  "predictions": "results\\predictions\\vote3_fit_preln_copy_swap.greedy-ent.val_hard_eval.jsonl",
+  "date": "2026-12-12T21:42:32+07:00",
+  "min_votes": 2,
+  "inputs": [
+    {
+      "file": "results\\predictions\\fit_preln_copy_swap.greedy-ent.val_hard_eval.jsonl",
+      "sha256": "758366480e9846a4dfcca513be3958fae7e67e3a2587ea01b3191e3b3d9a0dff"
+    },
+    {
+      "file": "results\\predictions\\fit_preln_copy_swap-s2.greedy-ent.val_hard_eval.jsonl",
+      "sha256": "bc388e18305407065c1ba3d73d33c6933ca8b89ddaa73130de28a2f1de9d9546"
+    },
+    {
+      "file": "results\\predictions\\fit_preln_copy_swap-s3.greedy-ent.val_hard_eval.jsonl",
+      "sha256": "532f0ca5f3880cce43514b02d82da9f70320f924b57b18092300c4c216990b0d"
+    }
+  ]
+}

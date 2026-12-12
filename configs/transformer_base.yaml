@@ -11,6 +11,7 @@ data:
   tokenizer: data/tokenizer/bpe_8000.json
   max_src_len: 256   # longest train source: 91 tokens, so nothing is cut
   max_tgt_len: 256   # target + <eos>; longest train target: 109 tokens
+  entity_swap: 0.0   # EntitySwap: chance to rename each entity written verbatim in a text, fresh every epoch
 
 model:
   d_model: 512
@@ -23,6 +24,7 @@ model:
   max_len: 512        # positions covered by the sinusoidal encoding
   norm_first: false   # Post-LN as in the paper; true = Pre-LN
   ln_eps: 1.0e-5
+  copy: false         # true = copy mechanism (pointer-generator output layer)
 
 training:
   max_tokens: 4096    # per batch: n_texts * max(source length, target length + 1)

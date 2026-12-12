@@ -1,0 +1,19 @@
+{
+  "predictions": "results\\predictions\\vote3_transformer_preln.beam4-lp1-ent.val.jsonl",
+  "date": "2026-12-12T22:02:37+07:00",
+  "min_votes": 2,
+  "inputs": [
+    {
+      "file": "results\\predictions\\transformer_preln.beam4-lp1-ent.val.jsonl",
+      "sha256": "a888c1260a6b107e1cde4c7d3c33ef2036cd4970214bae76ea33199b0e74d50a"
+    },
+    {
+      "file": "results\\predictions\\transformer_preln-s2.beam4-lp1-ent.val.jsonl",
+      "sha256": "b93250914fbde1f05f15f8d7165dd4c0b8ef520fd73f2d30cc584ea3079e3757"
+    },
+    {
+      "file": "results\\predictions\\transformer_preln-s3.beam4-lp1-ent.val.jsonl",
+      "sha256": "4cad460e752aae797c5c4a4e2cd80c8811d40268007061c1a42cffbc112f751d"
+    }
+  ]
+}

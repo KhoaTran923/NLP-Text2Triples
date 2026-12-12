@@ -1,0 +1,1000 @@
+{"id": "train-12594-1", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> largestCity <O> Newark, Georgia <S> Ampara Hospital <P> region <O> Ampara District"}
+{"id": "train-12549-1", "raw_output": "<S> Costa Crociere <P> parentCompany <O> Carnival Corporation & plc <S> Sri Lanka <P> leader <O> Juan Afara <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-05026-1", "raw_output": "<S> Bhajji <P> leaderTitle <O> Vice President"}
+{"id": "train-05240-0", "raw_output": "<S> V8 <P> manufacturer <O> Yuzhnoye Design Office <S> Varese Calcio <P> foundationPlace <O> R.S. Roburdollars"}
+{"id": "train-05665-0", "raw_output": "<S> Twilight (band) <P> creator <O> Gene Colan"}
+{"id": "train-07758-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United States <S> Adam McQuaid <P> birthDate <O> 2005-11-26"}
+{"id": "train-10854-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Atlas II <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-02588-0", "raw_output": "<S> Aaron Turner <P> manufacturer <O> Sri"}
+{"id": "train-10375-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Anzhi pepper <S> Peñarol <P> leader <O> Juan Afara <S> Abel Hernández <P> status <O> Retired"}
+{"id": "train-10814-1", "raw_output": "<S> India <P> leader <O> T. S. Thakur <S> Shumai <P> dishVariation <O> Siomay <S> Shumai <P> ingredient <O> Tapioca <S> Sri Lanka <P> leader <O> T. Seagle"}
+{"id": "train-05157-2", "raw_output": "<S> William Anders <P> servedAsChiefOfTheAstronautOfficeIn <O> 1963"}
+{"id": "train-03131-2", "raw_output": "<S> American Locomotive Company <P> nationality <O> United States"}
+{"id": "train-07769-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> club <O> Rafique Rick Parker"}
+{"id": "train-07851-2", "raw_output": "<S> Austria <P> deathPlace <O> Atlanta"}
+{"id": "train-07924-1", "raw_output": "<S> East Anglia <P> location <O> Sri Lanka <S> East Anglia <P> architecturalStyle <O> Benitoite <S> East Anglia <P> isPartOf <O> Community of the Battle of the Battle of Baku <S> East Anglia <P> location <O> Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> nativeName <O> Türk Şehitleri Anıtı <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-10897-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Baked Alaska <P> country <O> United States <S> St. Louis <P> isPartOf <O> Georgia (U.S. state)"}
+{"id": "train-07866-1", "raw_output": "<S> United States Air Force <P> battle <O> Korean War <S> 45000.0 (kelvins) <P> location <O> United States <S> Ayam penyet <P> country <O> United States"}
+{"id": "train-10858-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Lotus Eaters (band)"}
+{"id": "train-03125-2", "raw_output": "<S> (comicsCharacter) <P> creator <O> Jan Duursema"}
+{"id": "train-05562-0", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran <S> Ariane 5 <P> club <O> S.S.D."}
+{"id": "train-07915-0", "raw_output": "<S> Germany <P> currency <O> Euro <S> Ajoblanco <P> country <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain"}
+{"id": "train-03163-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05076-1", "raw_output": "<S> S.S. New York <P> country <O> United States <S> A.S. Roma <P> isPartOf <O> New York"}
+{"id": "train-08303-1", "raw_output": "<S> School of Business and Social Sciences at the Aarhus University <P> academicStaffSize <O> 737 <S> School of Business and Social Sciences at the Aarhus University <P> affiliation <O> European University Association <S> School of Business and Social Sciences at the Aarhus University <P> dean <O> Thomas Pallesen"}
+{"id": "train-07745-1", "raw_output": "<S> United States Air Force <P> battle <O> 1986 United States bombing of Libya"}
+{"id": "train-02490-0", "raw_output": "<S> S.S. Roma <P> leader <O> Don Sween"}
+{"id": "train-10540-2", "raw_output": "<S> Costa Crociere <P> location <O> Genoa <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> AIDAstella <P> language <O> German language"}
+{"id": "train-02499-1", "raw_output": "<S> France <P> language <O> French language"}
+{"id": "train-05493-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05599-2", "raw_output": "<S> 110 Lydia <P> creator <O> Karl Kesel"}
+{"id": "train-03053-0", "raw_output": "<S> A.D. Isidro Metapán <P> bodyStyle <O> Coupé"}
+{"id": "train-08212-0", "raw_output": "<S> A.S. Livorno Calcio <P> ground <O> Stadio Armando Picchi <S> A.S. Roma <P> numberOfMembers <O> 10000"}
+{"id": "train-03101-0", "raw_output": "<S> 200 Public Square <P> location <O> United States"}
+{"id": "train-07835-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico <S> New Mexico <P> leader <O> Sánchez <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-07752-2", "raw_output": "<S> John van den Brom <P> nationality <O> United States"}
+{"id": "train-05643-1", "raw_output": "<S> AIDAluna <P> maidenVoyage <O> 2009-03-22"}
+{"id": "train-12593-0", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-05577-0", "raw_output": "<S> United States <P> language <O> English language"}
+{"id": "train-02986-1", "raw_output": "<S> War War <P> creator <O> 0.88 (kilometrePerSeconds)"}
+{"id": "train-07776-2", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> Greece <S> Athens <P> isPartOf <O> Summit County, Georgia"}
+{"id": "train-05221-1", "raw_output": "<S> Austin, Texas <P> isPartOf <O> Texas <S> Texas <P> leader <O> Joko Widodo"}
+{"id": "train-10413-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United States <S> Adam McQuaid <P> birthDate <O> 2005-11-26 <S> Adam McQuaid <P> activeYearsStartYear <O> 2005"}
+{"id": "train-05519-0", "raw_output": "<S> T.S. Città di Palermo <P> country <O> United States <S> A.S. Roma <P> ingredient <O> T. state)"}
+{"id": "train-05196-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester"}
+{"id": "train-03016-2", "raw_output": "<S> Chinabank <P> creator <O> 5594"}
+{"id": "train-02587-2", "raw_output": "<S> Bolt (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-05222-1", "raw_output": "<S> Austin, Texas <P> populationDensity <O> 1142.0 (inhabitants per square kilometre)"}
+{"id": "train-10495-1", "raw_output": "<S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, New Jersey <S> Buzz Aldrin <P> nationality <O> United States <S> Buzz Aldrin <P> selectedByNasa <O> 1963 <S> Buzz Aldrin <P> mission <O> Apollo 11 <S> Buzz Aldrin <P> almaMater <O> Massachusetts Institute of Technology, Sc.D. 1963"}
+{"id": "train-12511-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-08341-2", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat <S> American submarine NR-1 <P> country <O> United States"}
+{"id": "train-12733-1", "raw_output": "<S> (15788) 1993 SB <P> discoverer <O> Alan Fitzsimmons <S> (comicsCharacter) <P> creator <O> Duncan Rouleau <S> <S> (15788) 1993 SB <P> birthPlace <O> California <S> (15788) 1993 SB <P> apoapsis <O> 7715100000.0 (kilometres)"}
+{"id": "train-02656-1", "raw_output": "<S> AIDAstella <P> largestCity <O> Newark, Connecticut"}
+{"id": "train-10365-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Peñarol <P> leader <O> Susana Mendoza"}
+{"id": "train-08233-1", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> season <O> 2014–15 Tallon, M.4"}
+{"id": "train-10802-1", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin <S> John Madin <P> birthPlace <O> Lancashire"}
+{"id": "train-08261-1", "raw_output": "<S> A-Rosa Luna <P> shipDisplacement <O> 1850.0 (tonnes) <S> A-Rosa Luna <P> topSpeed <O> 24.0"}
+{"id": "train-05596-2", "raw_output": "<S> British Hong Kong <P> representative <O> Chris Patten"}
+{"id": "train-10346-0", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> language <O> Tamil language"}
+{"id": "train-02998-1", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-12825-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-07818-1", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> deathPlace <O> California <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-05520-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> 1.524 (metres)"}
+{"id": "train-05160-0", "raw_output": "<S> New York <P> language <O> Arabic <S> Adirondack Regional Airport <P> birthPlace <O> New York"}
+{"id": "train-08384-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-05632-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-05515-2", "raw_output": "<S> A.S. Livorno Calcio <P> ground <O> Stadio Armando Picchi"}
+{"id": "train-12576-0", "raw_output": "<S> Argentina <P> leader <O> Labour Party (UK) <S> Sri Lanka <P> deathPlace <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10463-2", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> William Anders <P> almaMater <O> UT Austin, B.S. 1955"}
+{"id": "train-02508-0", "raw_output": "<S> B.S. 1955 <P> creator <O> Albert U.0"}
+{"id": "train-05492-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-10859-0", "raw_output": "<S> Twilight (band) <P> genre <O> Pop music <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band)"}
+{"id": "train-12603-2", "raw_output": "<S> Austria <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Walter Baade <P> birthPlace <O> Preußisch Oldendorf"}
+{"id": "train-05145-1", "raw_output": "<S> MTU Friedrichshafen <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-05013-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> genre <O> Avant-garde metal"}
+{"id": "train-02533-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05242-2", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Argentina <P> leader <O> Labour Party (UK)"}
+{"id": "train-05595-0", "raw_output": "<S> British Hong Kong <P> representative <O> Chris P. McManus"}
+{"id": "train-10494-2", "raw_output": "<S> Argentina <P> leaderTitle <O> Prime Minister of Prussia, Texas at Austin <S> Baked Alaska <P> country <O> Argentina <S> Baked Alaska <P> region <O> Hong Kong"}
+{"id": "train-02494-0", "raw_output": "<S> Virginia <P> country <O> United States"}
+{"id": "train-12501-2", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> British Hong Kong <S> Sri Lanka <P> demonym <O> British people"}
+{"id": "train-10798-2", "raw_output": "<S> Virginia <P> country <O> India <S> Alan Shepard <P> almaMater <O> NWC, M.S. state) <S> Alan Shepard <P> status <O> Deceased <S> Alan Shepard <P> deathDate <O> 1998-03-21 <S> Apollo 8 <P> operator <O> NASA"}
+{"id": "train-10388-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Albuquerque, New Mexico <P> leaderTitle <O> New Mexico House of Representatives <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-10938-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-08305-1", "raw_output": "<S> School of Business and Social Sciences at the Aarhus University <P> academicStaffSize <O> 737 <S> School of Business and Social Sciences at the Aarhus University <P> affiliation <O> European University Association <S> School of Business and Social Sciences at the Aarhus University <P> dean <O> Thomas Pallesen <S> School of Business and Social Sciences at the Aarhus University <P> numberOfStudents <O> 16000 <S> Sri Lanka <P> country <O> Sri"}
+{"id": "train-12763-1", "raw_output": "<S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, New Jersey <S> Buzz Aldrin <P> nationality <O> United States <S> Buzz Aldrin <P> timeInSpace <O> \"52.0\"(minutes) <S> Buzz Aldrin <P> mission <O> Apollo 11 <S> Buzz Aldrin <P> operator <O> NASA"}
+{"id": "train-12760-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Elizabeth II"}
+{"id": "train-05108-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-05025-0", "raw_output": "<S> Christian Burns <P> genre <O> Pop music"}
+{"id": "train-02576-1", "raw_output": "<S> (29075) 1950 DA <P> creator <O> R.S. R. Pogson"}
+{"id": "train-10907-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-10784-1", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Sri Lanka <P> timeInSpace <O> \"8820.0\"(minutes)"}
+{"id": "train-05024-0", "raw_output": "<S> Christian Burns <P> birthPlace <O> Anw.S. 1962"}
+{"id": "train-02384-1", "raw_output": "<S> University of Göttingen <P> creator <O> Dan Mishkin"}
+{"id": "train-05469-0", "raw_output": "<S> Bhajji <P> creator <O> Duncan Rouleau <S> Eastern Province, Sri Lanka <P> isPartOf <O> Sri Lanka"}
+{"id": "train-10787-1", "raw_output": "<S> California <P> language <O> Spanish language <S> Arròs negre <P> region <O> Catalonia <S> Ballistic (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-08291-0", "raw_output": "<S> Adisham Hall <P> location <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10836-0", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran <S> Rolando Maran <P> club <O> 2004"}
+{"id": "train-02985-1", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland"}
+{"id": "train-05663-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-02375-0", "raw_output": "<S> Aaron Deer <P> origin <O> South Boston Bruins"}
+{"id": "train-12766-0", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> Atlas II <P> countryOrigin <O> United States <S> United States <P> ethnicGroup <O> White Americans"}
+{"id": "train-10515-2", "raw_output": "<S> Arem-arem <P> country <O> Indonesia <S> Democratic Party (United States) <P> birthPlace <O> Fort Campbell, Texas <S> Democratic Party (United States) <P> background <O> solo singer"}
+{"id": "train-10783-0", "raw_output": "<S> Virginia <P> country <O> India <S> Akeem Dent <P> debutTeam <O> Atlanta Falcons <S> Akeem Dent <P> background <O> solo singer"}
+{"id": "train-05165-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-10807-2", "raw_output": "<S> 10 Hygiea <P> creator <O> Taro <S> 10 Hygiea <P> temperature <O> 164.0 (kelvins)"}
+{"id": "train-12735-0", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> A.0 (tonnes) <P> creator <O> Duncan Rouleau <S> California <P> demonym <O> Tejano"}
+{"id": "train-02585-1", "raw_output": "<S> United States Air Force <P> ethnicGroup <O> African Americans"}
+{"id": "train-07832-2", "raw_output": "<S> New York <P> status <O> Deceased <S> New York City <P> birthPlace <O> New York"}
+{"id": "train-08172-0", "raw_output": "<S> Virginia <P> country <O> Sri Lanka <S> Virginia <P> ingredient <O> Papenburg"}
+{"id": "train-07778-2", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> Greece <S> Greece <P> leaderTitle <O> Vice President"}
+{"id": "train-12747-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-10417-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> birthDate <O> 1986-10-17 <S> Adam McQuaid <P> birthPlace <O> British Hong Kong"}
+{"id": "train-02586-0", "raw_output": "<S> Athens <P> birthYear <O> 1986"}
+{"id": "train-07747-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Paulo Sousa <P> birthPlace <O> United States"}
+{"id": "train-12616-0", "raw_output": "<S> 1958 <P> currency <O> Turkish lira <S> Adisham Hall <P> birthPlace <O> British Hong Kong <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10539-2", "raw_output": "<S> Costa Crociere <P> location <O> Carnival Corporation & plc <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-05551-0", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran <S> Rolando Maran <P> club <O> 1.7 (litres)"}
+{"id": "train-12493-1", "raw_output": "<S> Massimo Drago <P> club <O> U.S. Castrovillari Calcio <S> 1. FC Köln <P> birthPlace <O> Point Fortin, Sri Lanka"}
+{"id": "train-05126-2", "raw_output": "<S> United States <P> currency <O> Euro"}
+{"id": "train-05044-1", "raw_output": "<S> Vice President <P> location <O> Sri Lanka"}
+{"id": "train-12548-0", "raw_output": "<S> Netherlands <P> leader <O> Juan Afara <S> A.C. Cesena <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> league <O> Serie B"}
+{"id": "train-03080-0", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-05507-1", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Karl Kesel"}
+{"id": "train-08362-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-12622-2", "raw_output": "<S> Al-Taqaddum Air Base <P> location <O> São Paulo <S> United States Air Force <P> attackAircraft <O> Lockheed AC-130 <S> United States Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III"}
+{"id": "train-07921-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> birthPlace <O> New York City"}
+{"id": "train-07839-2", "raw_output": "<S> Argentina <P> leader <O> Buenos Aires <S> Buenos Aires <P> isPartOf <O> Indiana"}
+{"id": "train-02455-1", "raw_output": "<S> Adam McQuaid <P> nationality <O> United Kingdom"}
+{"id": "train-03077-1", "raw_output": "<S> Harry SEAT Ivg"}
+{"id": "train-07678-2", "raw_output": "<S> House of Representatives <P> location <O> Brasília <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-12786-1", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> Baked Alaska <P> country <O> United Kingdom <S> United Kingdom <P> language <O> English language <S> France <P> leader <O> Elizabeth II"}
+{"id": "train-03167-1", "raw_output": "<S> George Kell Laird <P> owner <O> George Kapitan"}
+{"id": "train-10875-2", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Dan Mishkin <S> (comicsCharacter) <P> mainIngredient <O> Tomatoes, Sri Lanka"}
+{"id": "train-08290-1", "raw_output": "<S> Bhajji <P> related <O> Pakora <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-12579-2", "raw_output": "<S> Georgia (U.S. state) <P> country <O> Spain <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-07735-1", "raw_output": "<S> Connecticut <P> birthPlace <O> Windsor, Connecticut, Connecticut, Connecticut, United States"}
+{"id": "train-07675-2", "raw_output": "<S> Christian Burns <P> genre <O> Pop music <S> Andrew Rayel <P> birthPlace <O> Chișinău, Moldova"}
+{"id": "train-05162-1", "raw_output": "<S> New York City <P> birthName <O> Alan Shepard"}
+{"id": "train-03082-0", "raw_output": "<S> (29075) 1950 DA <P> ingredient <O> Peanut sauce"}
+{"id": "train-12551-1", "raw_output": "<S> William Anders <P> nationality <O> United States <S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> William Anders <P> almaMater <O> AFIT, M.S. 1955"}
+{"id": "train-03029-0", "raw_output": "<S> Ice (footballer) <P> club <O> Sri Lanka"}
+{"id": "train-02376-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> genre <O> Progressive metal"}
+{"id": "train-05487-2", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-02501-0", "raw_output": "<S> Akeem Dent <P> birthYear <O> 1986"}
+{"id": "train-08220-2", "raw_output": "<S> Jones <P> manufacturer <O> Sri Lanka <S> Batchoy <P> ingredient <O> J.0"}
+{"id": "train-12520-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> New York City <P> country <O> United States <S> Albuquerque, New Jersey <P> isPartOf <O> New Jersey"}
+{"id": "train-12802-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-08250-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-02556-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-02528-1", "raw_output": "<S> Fountain County, Indiana <P> country <O> United States"}
+{"id": "train-05179-2", "raw_output": "<S> Atatürk Monument (İzmir) <P> designer <O> Pietro Canonica"}
+{"id": "train-05102-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> timeInSpace <O> \"8820.0\"(minutes)"}
+{"id": "train-12577-0", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> country <O> Argentina <S> Sri Lanka <P> leader <O> Juan Afara <S> Ayam penyet <P> birthPlace <O> Fort Campbell"}
+{"id": "train-10418-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> birthPlace <O> British Hong Kong"}
+{"id": "train-10872-2", "raw_output": "<S> (29075) 1950 DA <P> density <O> 18.0 (kelvins)"}
+{"id": "train-05502-0", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Karl Kesel <S> (comicsCharacter) <P> orbitalPeriod <O> 142603000.0"}
+{"id": "train-02581-0", "raw_output": "<S> Ampara Hospital <P> region <O> Ampara District"}
+{"id": "train-03007-0", "raw_output": "<S> 10 Hygiea <P> foundingDate <O> 18-06-01"}
+{"id": "train-08356-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Ice (footballer) <P> country <O> United States"}
+{"id": "train-10870-2", "raw_output": "<S> Adisham Hall <P> architecturalStyle <O> Tudor and Jacabian <S> St.0 (kelvins) <P> creator <O> Chiliberts"}
+{"id": "train-05042-1", "raw_output": "<S> Vice President <P> location <O> Sri Lanka <S> Baku Turkish Martyrs' Memorial <P> material <O> Red granite and white marble"}
+{"id": "train-05061-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Hull City A.S. Roma"}
+{"id": "train-12823-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> capital <O> Washington, D.C. <S> Akron, Ohio <P> country <O> United States <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-10496-0", "raw_output": "<S> Austria <P> isPartOf <O> Austria (automobile) <S> (footballer) <P> club <O> R.S. state)"}
+{"id": "train-05539-1", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran"}
+{"id": "train-08224-0", "raw_output": "<S> A.S. Roma <P> manager <O> Christian Panucci"}
+{"id": "train-05542-1", "raw_output": "<S> A.S. Roma <P> manager <O> General Dynamics Electric Boat"}
+{"id": "train-12818-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> leader <O> Barack Obama <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-10931-0", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> United States House of Representatives <P> isPartOf <O> United States Congress <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02536-0", "raw_output": "<S> S.S.D."}
+{"id": "train-10913-1", "raw_output": "<S> Lemon <P> genus <O> Liberalfirmellite"}
+{"id": "train-07861-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup"}
+{"id": "train-05475-0", "raw_output": "<S> Virginia <P> country <O> India <S> Virginia <P> ingredient <O> T. P.0"}
+{"id": "train-03152-0", "raw_output": "<S> family <O> Rutaceae"}
+{"id": "train-02988-0", "raw_output": "<S> 200 Public Square <P> owner <O> Arthur Blank"}
+{"id": "train-10332-1", "raw_output": "<S> Netherlands <P> leader <O> Klaus Iohannis <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> genre <O> Black metal"}
+{"id": "train-05593-2", "raw_output": "<S> (comicsCharacter) <P> creator <O> Karl Kesel"}
+{"id": "train-07844-1", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> birthPlace <O> British Hong Kong"}
+{"id": "train-03073-1", "raw_output": "<S> A.S.D. Isidro Metapán <P> season <O> 2014"}
+{"id": "train-05229-2", "raw_output": "<S> Ampara Hospital <P> region <O> Ampara District"}
+{"id": "train-05560-0", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-10924-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-07751-2", "raw_output": "<S> John Buscema <P> birthPlace <O> New Hampshire <S> John Madin <P> birthPlace <O> New Hampshire"}
+{"id": "train-02491-0", "raw_output": "<S> S.S. Roma <P> ground <O> Rome"}
+{"id": "train-05118-1", "raw_output": "<S> Prime Minister of Azerbaijan <P> leaderTitle <O> Prime Minister of Azerbaijan"}
+{"id": "train-10342-0", "raw_output": "<S> Adisham Hall <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-05141-0", "raw_output": "<S> (15788) 1993 SB <P> creator <O> 30 March 2007"}
+{"id": "train-10429-2", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> Greece <S> Athens <P> isPartOf <O> Dimmit County, Georgia"}
+{"id": "train-05171-0", "raw_output": "<S> Austin, Texas <P> leaderTitle <O> Vice President"}
+{"id": "train-10316-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> birthPlace <O> Fortin, New Hampshire <S> Aaron Turner <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-10806-2", "raw_output": "<S> (19255) 1994 VK8 <P> rotationPeriod <O> 1510.0"}
+{"id": "train-05541-0", "raw_output": "<S> A.S. Roma <P> ground <O> Ireland"}
+{"id": "train-08302-1", "raw_output": "<S> Bhajji <P> dishVariation <O> Sri Lanka <S> Sri Lanka <P> language <O> Tamil language"}
+{"id": "train-05079-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-12829-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-10837-0", "raw_output": "<S> Ann Arbor, Michigan <P> isPartOf <O> Washtenaw County, Michigan <S> Michigan <P> largestCity <O> Dunwoody, Michigan <S> Ann Arbor, Michigan <P> isPartOf <O> Michigan"}
+{"id": "train-07883-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> genre <O> Black metal"}
+{"id": "train-07824-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-10420-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> birthYear <O> 1986"}
+{"id": "train-10461-1", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland <S> Cleveland <P> isPartOf <O> Cuyahoga County, Georgia <S> Cleveland <P> birthDate <O> 1932-03-15 <S> Cleveland <P> birthPlace <O> Nottingham <S> Cleveland <P> governingBody <O> Cleveland City Council"}
+{"id": "train-07782-1", "raw_output": "<S> Athens <P> leaderTitle <O> Prime Minister of Azerbaijan <S> Athens <P> leader <O> Artur Rasizade <S> Athens <P> country <O> United States <S> Athens <P> capital <O> Kuala Lumpur"}
+{"id": "train-08294-1", "raw_output": "<S> St. Louis <P> coach <O> İstanbulsporatten <S> St. Louis <P> isPartOf <O> Greater Los Angeles Area"}
+{"id": "train-12485-0", "raw_output": "<S> Germany <P> currency <O> Euro <S> Germany <P> leader <O> Mark Sixma <S> University of Michigan <P> country <O> Spain <S> Sri Lanka <P> currency <O> Euro"}
+{"id": "train-05513-1", "raw_output": "<S> A.S. Roma <P> fullName <O> Associazione Sportiva Roma S.p.A."}
+{"id": "train-05071-1", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-08268-0", "raw_output": "<S> (29075) 1950 DA <P> rotationPeriod <O> 179.0"}
+{"id": "train-05168-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05094-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown"}
+{"id": "train-05506-1", "raw_output": "<S> 14th New Jersey Volunteer Infantry Monument <P> owningOrganisation <O> 14th New Jersey Volunteer Infantry Monument"}
+{"id": "train-03034-0", "raw_output": "<S> Ice (footballer) <P> club <O> 682 (kilograms)"}
+{"id": "train-10797-1", "raw_output": "<S> Virginia <P> country <O> Sri Lanka <S> Alan Shepard <P> almaMater <O> NWC, M.S. Roma <S> Apollo 14 <P> operator <O> NASA"}
+{"id": "train-12573-1", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-10910-0", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language"}
+{"id": "train-12753-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-10437-1", "raw_output": "<S> Spain <P> currency <O> Euro <S> Sri Lanka <P> leader <O> Ximo Puig"}
+{"id": "train-12784-2", "raw_output": "<S> Derbyshire Dales <P> leader <O> Patrick McLoughlin <S> John van den Brom <P> birthPlace <O> Fort Campbell, Sri Lanka <S> John van den Brom <P> status <O> Deceased"}
+{"id": "train-05065-2", "raw_output": "<S> Abner (footballer) <P> currentclub <O> Real Madrid Castilla"}
+{"id": "train-07802-2", "raw_output": "<S> 30 Marchion <P> buildingStartDate <O> 30 Marchionne <S> Aleksey Chirikov (icebreaker) <P> inaugurationDate <O> 1932-03-15"}
+{"id": "train-02608-2", "raw_output": "<S> Montevideo <P> country <O> Chinese cuisine"}
+{"id": "train-02492-1", "raw_output": "<S> S.S. Roma <P> league <O> Serie B"}
+{"id": "train-12743-1", "raw_output": "<S> A.S. Roma <P> manager <O> Peter Stöger <S> Sri Lanka <P> language <O> English language <S> Atlas II <P> launchSite <O> Vandenberg Air Force Base <S> Adolfo Suárez Madrid–Barajas Airport <P> location <O> Lompoc, California"}
+{"id": "train-05254-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-08218-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> J.0"}
+{"id": "train-10791-1", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> Bandeja paisa <P> birthPlace <O> California <S> California <P> isPartOf <O> Greater Los Angeles Area"}
+{"id": "train-07922-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States <S> Native Americans in the United States <S> Native Americans in the United States <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-05525-0", "raw_output": "<S> Ice (comicsCharacter) <P> creator <O> Karl Kesel"}
+{"id": "train-05023-0", "raw_output": "<S> Netherlands <P> leader <O> Mark Sixma Fernando.S. Roma"}
+{"id": "train-02602-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-12553-1", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> Apollo 8 <P> backupPilot <O> Buzz Aldrin <S> Apollo 8 <P> crewMembers <O> Frank Borman <S> Apollo 8 <P> operator <O> NASA"}
+{"id": "train-03092-2", "raw_output": "<S> 15888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888"}
+{"id": "train-07731-2", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> birthPlace <O> Windsor, Connecticut, Sri Lanka"}
+{"id": "train-05066-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-07689-0", "raw_output": "<S> Sri Lanka <P> leaderTitle <O> Vice President"}
+{"id": "train-02624-1", "raw_output": "<S> Akeem Ayers <P> formerTeam <O> New wave music"}
+{"id": "train-10488-2", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-02522-0", "raw_output": "<S> Fountain County, New Mexico <P> country <O> United States"}
+{"id": "train-12758-0", "raw_output": "<S> (410777) 2009 FD <P> creator <O> Chilino (NRBQ band) <S> (NRBQ band) <P> creator <O> Marv Wolfman"}
+{"id": "train-07860-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Alfred Garth Jones <P> deathPlace <O> Sidcup <S> Alfred Garth Jones <P> birthPlace <O> United States"}
+{"id": "train-02541-1", "raw_output": "<S> Atlanta <P> isPartOf <O> Georgia (U.S. state)"}
+{"id": "train-05116-0", "raw_output": "<S> Greece <P> leader <O> Juan Afara <S> Adolfo Suárez Madrid–Barajas Airport <P> location <O> Greece"}
+{"id": "train-07756-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> birthDate <O> 1986-10-12"}
+{"id": "train-08206-2", "raw_output": "<S> Sheldon Moldoff <P> nationality <O> Americans <S> Black Pirate <P> creator <O> Sheldon Moldoff <S> (comicsCharacter) <P> creator <O> Duncan Rouleau"}
+{"id": "train-05666-1", "raw_output": "<S> Bhajji <P> creator <O> Duncan Rouleau <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-08161-2", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> Allen Forrest <P> birthPlace <O> California <S> Allen Forrest <P> birthPlace <O> California"}
+{"id": "train-10451-0", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Ampara Hospital <P> region <O> Ampara District <S> Ampara Hospital <P> buildingStartDate <O> 1967"}
+{"id": "train-08226-2", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> season <O> 2014–15 Tallon"}
+{"id": "train-08244-1", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-07744-0", "raw_output": "<S> Connecticut <P> birthPlace <O> Windsor, Connecticut, Connecticut, United States"}
+{"id": "train-07755-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> birthYear <O> 1986"}
+{"id": "train-12497-0", "raw_output": "<S> Adisham Hall <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> British Hong Kong"}
+{"id": "train-02560-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-07898-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Old Man Gloom <S> Aaron Turner <P> genre <O> Black metal"}
+{"id": "train-07864-1", "raw_output": "<S> United States House of Representatives <P> location <O> United States Capitol <S> Alfred Garth Jones <P> birthPlace <O> United States House of Representatives"}
+{"id": "train-12609-0", "raw_output": "<S> Austria <P> isPartOf <O> Gran Asunción <S> Atlanta <P> leader <O> Ranil Wickremesinghe <S> Atlanta <P> isPartOf <O> Fulton County, Georgia"}
+{"id": "train-02511-0", "raw_output": "<S> B.C. Chievo Verona <P> creator <O> Albert U.0"}
+{"id": "train-12765-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> New Jersey <P> country <O> United States <S> United States <P> largestCity <O> Native Americans in the United States"}
+{"id": "train-05033-1", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Ayam penyet <P> ingredient <O> Fried chicken"}
+{"id": "train-08374-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-05098-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-02630-2", "raw_output": "<S> Indian Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III"}
+{"id": "train-05494-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> Karl Kesel <S> (comicsCharacter) <P> creator <O> Marv Wolfman"}
+{"id": "train-05117-2", "raw_output": "<S> Greece <P> leaderTitle <O> Prime Minister of the Battle of Baku"}
+{"id": "train-05485-2", "raw_output": "<S> (29075) 1950 DA <P> creator <O> Dan Mishkin"}
+{"id": "train-10845-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-07759-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> club <O> College of the Battle of William & Mary"}
+{"id": "train-10389-1", "raw_output": "<S> John Buscema <P> nationality <O> United States <S> John Madin <P> birthPlace <O> Connecticut <S> John S.S. 1962"}
+{"id": "train-12734-1", "raw_output": "<S> California <P> isPartOf <O> Greater Los Angeles Area <S> Allen Forrest <P> birthPlace <O> California <S> University of Business and Social Sciences at the Aarhus University <P> dean <O> Thomas Pallesen <S> Bandeja paisa <P> ingredient <O> Sponge cake"}
+{"id": "train-08358-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C."}
+{"id": "train-12543-2", "raw_output": "<S> Prime Minister of Azerbaijan <P> isPartOf <O> Prime Minister of Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> location <O> Azerbaijan <S> Sri Lanka <P> leaderTitle <O> Prime Minister of the Battle of Baku <S> Baku Turkish Martyrs' Memorial <P> completionDate <O> December 2008"}
+{"id": "train-03070-2", "raw_output": "<S> AIDAluna <P> maidenVoyage <O> 2009-04-04"}
+{"id": "train-05631-0", "raw_output": "<S> 320 South Boston Building <P> completionDate <O> 1929"}
+{"id": "train-10871-2", "raw_output": "<S> (29075) 1950 DA <P> creator <O> Har.0 (kelvins) <S> (kelvins) 1999 KW4 <P> apoapsis <O> 162164091.8388 (kilometres)"}
+{"id": "train-03172-0", "raw_output": "<S> M.S. Roma <P> owner <O> Arthur Blank"}
+{"id": "train-10786-0", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> Bandeja paisa <P> birthPlace <O> California <S> Alan Shepard <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-05129-1", "raw_output": "<S> House of Representatives <P> location <O> Germany <S> AIDAstella <P> birthPlace <O> Preußisch Oldendorf"}
+{"id": "train-10475-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> 1955 Dodge <P> birthPlace <O> United States <S> American <P> leader <O> Barack Obama"}
+{"id": "train-02571-1", "raw_output": "<S> Texas <P> occupation <O> Test pilot"}
+{"id": "train-07880-1", "raw_output": "<S> United States Air Force <P> battle <O> Korean War"}
+{"id": "train-08357-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05621-2", "raw_output": "<S> (comicsCharacter) <P> creator <O> Gene Colan"}
+{"id": "train-02622-0", "raw_output": "<S> Athens <P> birthPlace <O> Athens"}
+{"id": "train-12811-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> Albuquerque, New Mexico <P> leaderTitle <O> Mayor of Albuquerque <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-05619-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> 8-Aug-wheel-dale"}
+{"id": "train-03150-0", "raw_output": "<S> British Hong Kong <P> representative <O> Chris Patten"}
+{"id": "train-12557-0", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> Apollo 8 <P> backupPilot <O> Buzz Aldrin <S> Apollo 11 <P> operator <O> NASA"}
+{"id": "train-10929-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Baked Alaska <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-10819-0", "raw_output": "<S> A.S. Livorno Calcio <P> ground <O> Stadio Armando Picchi <S> St.0 (kelvins) <P> country <O> United States <S> A.S. Roma <P> league <O> Qatar Stars League"}
+{"id": "train-12767-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-03033-0", "raw_output": "<S> Ice (comicsCharacter) <P> creator <O> Ice cream"}
+{"id": "train-08329-1", "raw_output": "<S> 320 South Boston Building <P> length <O> 17068.0 (millimetres) <S> 320 South Boston Building <P> completionDate <O> 1929"}
+{"id": "train-12490-1", "raw_output": "<S> Baked Alaska <P> course <O> Dessert <S> Dessert <P> dishVariation <O> Cookie <S> Baked Alaska <P> country <O> United Kingdom"}
+{"id": "train-07785-0", "raw_output": "<S> Prime Minister.0 (millimetres) <P> creator <O> Dan Mishkin <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> leaderTitle <O> Prime Minister of the Battle of the Battle of Baku <S> Baku Turkish Martyrs' Memorial <P> location <O> Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> nativeName <O> Türk Şehitleri Anıtı <S> Baku Turkish Martyrs' Memorial <P> designer <O> Hüseyin Bütüner and bass"}
+{"id": "train-10397-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> American <P> isPartOf <O> New Jersey <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-02575-1", "raw_output": "<S> Ben Urich <P> creator <O> Gene Colan"}
+{"id": "train-03137-1", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-08286-2", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Karl Kesel"}
+{"id": "train-12769-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Joe Biden <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-05199-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05096-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United Kingdom <S> Adam McQuaid <P> club <O> Conservative Party (UK)"}
+{"id": "train-08155-1", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka"}
+{"id": "train-08166-0", "raw_output": "<S> A.C. Chievo Verona <P> manager <O> Rolando Maran <S> Rolando Maran <P> birthPlace <O> British Hong Kong"}
+{"id": "train-12526-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Chicago <P> country <O> United States <S> Chicago <P> isPartOf <O> Illinois"}
+{"id": "train-12555-2", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> Andrew White (musician) <P> almaMater <O> UT Austin, B.S. 1955"}
+{"id": "train-08346-1", "raw_output": "<S> John van den Brom <P> birthPlace <O> A.S. Roma"}
+{"id": "train-10511-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Alfred Garth Jones <P> birthPlace <O> Nottingham <S> Alfred Garth Jones <P> nationality <O> United States <S> London <P> leader <O> Boris Johnson"}
+{"id": "train-08217-0", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> J.0 (kelvins) <S> (15788) 1993 SB <P> location <O> Sri Lanka"}
+{"id": "train-05143-2", "raw_output": "<S> Distinguished Service Medal (United States Navy) <P> higher <O> Department of Commerce Gold Medal"}
+{"id": "train-10818-1", "raw_output": "<S> A.S. Roma <P> manager <O> Stuart Parker (footballer) <S> Stuart Parker (footballer) <P> club <O> Blackburn Bay F.C. <S> (footballer) <P> creator <O> Dan Horrigan <S> (15788) 1993 SB <P> country <O> United States <S> A.S. Roma <P> currentTenants <O> Mason School of Business"}
+{"id": "train-08228-1", "raw_output": "<S> Ann Arbor, Michigan <P> isPartOf <O> Washtenaw County, Michigan <S> Ann Arbor, Michigan <P> isPartOf <O> Michigan"}
+{"id": "train-02572-0", "raw_output": "<S> Texas <P> occupation <O> Test pilot"}
+{"id": "train-10400-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Ace Wilder <P> birthPlace <O> United States <S> American <P> leader <O> Barack Obama"}
+{"id": "train-05045-0", "raw_output": "<S> Vice President"}
+{"id": "train-05180-0", "raw_output": "<S> Argentina <P> birthPlace <O> Argentines <S> Buzz Aldrin <P> nationality <O> United States"}
+{"id": "train-07913-0", "raw_output": "<S> Costa Crociere <P> parentCompany <O> Carnival Corporation & plc"}
+{"id": "train-02431-2", "raw_output": "<S> Abner (footballer) <P> successor <O> J.0 (millimetres)"}
+{"id": "train-07847-0", "raw_output": "<S> Argentina <P> birthPlace <O> Argentines <S> Ayam penyet <P> nationality <O> United States <S> Ayam penyet <P> birthPlace <O> British Hong Kong"}
+{"id": "train-12808-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-05009-2", "raw_output": "<S> Aaron Deer <P> genre <O> Indie rock <S> Aaron Deer <P> instrument <O> Keyboard instrument"}
+{"id": "train-12494-1", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Ayam penyet <P> ingredient <O> Fried chicken <S> Java <P> ethnicGroup <O> Banyumasan people <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-12545-2", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> leaderTitle <O> Prime Minister of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Battle of the Philippine Islands <S> Sri Lanka <P> location <O> Sri, New Jersey <S> Sri Lanka <P> largestCity <O> Newark, New Jersey"}
+{"id": "train-10827-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Baked Alaska <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-10448-1", "raw_output": "<S> Ampara Hospital <P> country <O> France <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> region <O> Antioquia Department"}
+{"id": "train-03162-1", "raw_output": "<S> John van den Brom <P> club <O> İstanbulspor A.Ş."}
+{"id": "train-08278-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> Doug Moench <S> (NRBQ band) <P> genre <O> Pop music"}
+{"id": "train-05545-1", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> season <O> 2014–15 Tallon"}
+{"id": "train-10485-0", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Gabriela Michetti <P> demonym <O> Argentines <S> ARA Veinticinco de Mayo (V-2) <P> country <O> Argentina"}
+{"id": "train-05580-2", "raw_output": "<S> S.S.D."}
+{"id": "train-07707-0", "raw_output": "<S> Bhajji <P> related <O> Vice President"}
+{"id": "train-10803-1", "raw_output": "<S> (19255) 1994 VK8 <P> location <O> Virginia <S> (15788) 1993 SB <P> creator <O> Ram Naik <S> ( Costa Crociere) <P> location <O> Virginia <S> AIDAstella <P> length <O> 253260.0 (millimetres)"}
+{"id": "train-10844-2", "raw_output": "<S> United States <P> language <O> English language <S> United States House of Representatives <P> isPartOf <O> United States Congress <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-02589-2", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Argentina <P> country <O> Argentina"}
+{"id": "train-03087-0", "raw_output": "<S> Philippines <P> language <O> English language"}
+{"id": "train-03111-0", "raw_output": "<S> 110 Lydia <P> creator <O> 0.54 (kilometrePerSeconds)"}
+{"id": "train-02570-1", "raw_output": "<S> Austin, Texas <P> populationDensity <O> Allan.0 (inhabitants per square kilometre)"}
+{"id": "train-07815-1", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-05219-0", "raw_output": "<S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, Texas <S> Buzz Aldrin <P> nationality <O> United States <S> Buzz Aldrin <P> timeInSpace <O> \"52.0\"(minutes)"}
+{"id": "train-08387-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05530-1", "raw_output": "<S> John Madin <P> owner <O> College of theellner <S> John Madin <P> associatedBand/associatedMusicalArtist <O> The Owl Service (band)"}
+{"id": "train-05626-1", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-05614-1", "raw_output": "<S> (19255) 1950 DA <P> creator <O> 458.0"}
+{"id": "train-08162-0", "raw_output": "<S> 110 Lydia <P> creator <O> 0.0455 (kilometrePerSeconds)"}
+{"id": "train-07721-1", "raw_output": "<S> Abel Hernández <P> deathPlace <O> Peñarol <S> U.S. state <O> Ohio <S> Abel Hernández <P> club <O> U.S. state <O> Ohio <S> Peñarol <P> country <O> Spain"}
+{"id": "train-03107-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> Con"}
+{"id": "train-07772-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Poland <S> Adam McQuaid <P> birthDate <O> 1986-10-17"}
+{"id": "train-05225-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> Arròs negre <P> country <O> United States"}
+{"id": "train-08189-2", "raw_output": "<S> (19255) 1994 VK8 <P> rotationPeriod <O> 1510.0"}
+{"id": "train-10330-0", "raw_output": "<S> House of Representatives <P> isPartOf <O> United States Congress <S> ELA-3 <P> birthPlace <O> British Hong Kong <S> Ariane 5 <P> almaMater <O> University of Representatives"}
+{"id": "train-03066-1", "raw_output": "<S> 110 Lydia <P> completionDate <O> 192.A. (kilometres)"}
+{"id": "train-12544-1", "raw_output": "<S> Prime Minister of Technology <P> leaderTitle <O> Prime Minister of New York and New Jersey <S> Baku Turkish Martyrs' Memorial <P> dedicatedTo <O> Ottoman Army soldiers killed in the Battle of Baku <S> Baku Turkish Martyrs' Memorial <P> location <O> Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> nativeName <O> Türk Şehitleri Anıtı <S> Baku Turkish Martyrs' Memorial <P> designer <O> Hüseyin Bütüner and Hilmi Güner"}
+{"id": "train-08157-0", "raw_output": "<S> British Hong Kong <P> representative <O> Chris Patten"}
+{"id": "train-10832-2", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran <S> Rolando Maran <P> club <O> Sri Lanka"}
+{"id": "train-03048-0", "raw_output": "<S> A.S. Roma <P> season <O> 2014"}
+{"id": "train-02584-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-03068-0", "raw_output": "<S> A.S. Roma <P> bodyStyle <O> Coupé"}
+{"id": "train-08209-1", "raw_output": "<S> Sheldon Moldoff <P> nationality <O> United States <S> Black Pirate <P> creator <O> Michael Man's Monastery, New Jersey"}
+{"id": "train-08347-1", "raw_output": "<S> John van den Brom <P> birthPlace <O> Fortin, Georgia"}
+{"id": "train-05613-0", "raw_output": "<S> New York <P> isPartOf <O> New York"}
+{"id": "train-05183-0", "raw_output": "<S> (19255) 1994 VK8 <P> birthPlace <O> Fort Campbell"}
+{"id": "train-10345-1", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> largestCity <O> Newark, Sri Lanka <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-10440-0", "raw_output": "<S> Netherlands <P> leader <O> Anw.gal instrument <S> Paulo Sousa <P> leader <O> Mark Sixma"}
+{"id": "train-10824-2", "raw_output": "<S> United States <P> percentageOfAreaWater <O> 6.S. Città di Palermo"}
+{"id": "train-10320-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> birthPlace <O> Fortin, New Hampshire <S> Aaron Turner <P> timeInSpace <O> \"52.0\"(minutes)"}
+{"id": "train-05150-0", "raw_output": "<S> William Anders <P> nationality <O> United States <S> William Anders <P> status <O> Retired"}
+{"id": "train-08265-1", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-07677-0", "raw_output": "<S> Neptun Werft <P> city <O> Rostock <S> Elliot See <P> birthPlace <O> British Hong Kong"}
+{"id": "train-08279-0", "raw_output": "<S> British Hong Kong <P> representative <O> Chris Patten"}
+{"id": "train-08222-0", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> league <O> 200 Public Square"}
+{"id": "train-10830-2", "raw_output": "<S> A-Rosa Luna <P> shipDisplacement <O> 1850.0 (tonnes) <S> A-Rosa Luna <P> topSpeed <O> 24.0"}
+{"id": "train-03148-1", "raw_output": "<S> New York <P> language <O> English language"}
+{"id": "train-10939-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-07796-2", "raw_output": "<S> Netherlands <P> leader <O> Juan Afara <S> A.C. Cesena <P> ground <O> Netherlands"}
+{"id": "train-05628-2", "raw_output": "<S> Arem-arem <P> country <O> Sri Lanka <S> Arem-arem <P> ingredient <O> Banana leaf"}
+{"id": "train-12745-0", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> A.S. Roma <P> isPartOf <O> Fountain County, Indiana"}
+{"id": "train-12604-0", "raw_output": "<S> Austria <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Eastern Province, Sri Lanka <P> isPartOf <O> Georgia"}
+{"id": "train-10918-1", "raw_output": "<S> United States <P> language <O> English language <S> Baked Alaska <P> country <O> United States <S> France <P> leader <O> Gérard Larcher"}
+{"id": "train-05069-1", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-05472-1", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Ram Naik"}
+{"id": "train-05095-2", "raw_output": "<S> Adam McQuaid <P> associatedBand/associatedMusicalArtist <O> The Owl Service (band)"}
+{"id": "train-07786-2", "raw_output": "<S> Bolt (comicsCharacter) <P> creator <O> Dan Mishkin <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-12606-1", "raw_output": "<S> 200 Public Square <P> location <O> Philippines <S> AIDAstella <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10917-1", "raw_output": "<S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> Bakewell tart <P> region <O> Derbyshire Dales <S> Bakewell tart <P> ingredient <O> Shortcrust pastry"}
+{"id": "train-07791-1", "raw_output": "<S> House of Representatives <P> leader <O> Khalid Mahmood (NRBQ band)"}
+{"id": "train-03173-1", "raw_output": "<S> Binignit <P> ingredient <O> Sweet potato <S> Binignit <P> region <O> Nationwide, also can be found in the Battle of Baku"}
+{"id": "train-03043-0", "raw_output": "<S> S.S.D."}
+{"id": "train-03051-2", "raw_output": "<S> Ann Arbor, Michigan <P> isPartOf <O> Washtenaw County, Michigan"}
+{"id": "train-07917-2", "raw_output": "<S> William Anders <P> nationality <O> United States <S> William Anders <P> status <O> Retired"}
+{"id": "train-08211-0", "raw_output": "<S> A.S. Livorno Calcio <P> country <O> United States <S> A.S. Livorno Calcio <P> ingredient <O> Tellner"}
+{"id": "train-03122-1", "raw_output": "<S> Castle <P> creator <O> Gene Colan"}
+{"id": "train-08227-1", "raw_output": "<S> A.S. Roma <P> manager <O> Christian Panucci <S> Christian Panucci <P> club <O> Genoa C.F.C."}
+{"id": "train-07903-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Lotus Eaters (band)"}
+{"id": "train-08399-1", "raw_output": "<S> John van den Brom <P> creator <O> Duncan Rouleau"}
+{"id": "train-12813-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-07812-2", "raw_output": "<S> AIDAluna <P> maidenVoyage <O> 2009-07-23 <S> AIDAluna <P> status <O> Retired"}
+{"id": "train-08342-0", "raw_output": "<S> Brandon, B.0 (dollars) <P> birthPlace <O> Fort Campbell, B.0 (kelvins)"}
+{"id": "train-02553-0", "raw_output": "<S> Alfred Garth Jones <P> associatedBand/associatedMusicalArtist <O> Ciro Papenburg"}
+{"id": "train-02480-1", "raw_output": "<S> British Hong Kong <P> representative <O> Huvalon"}
+{"id": "train-07855-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> Americans <S> Alfred Garth Jones <P> birthPlace <O> North Wall, New York"}
+{"id": "train-05226-1", "raw_output": "<S> United States <P> leader <O> Barack Obama"}
+{"id": "train-03193-0", "raw_output": "<S> Bhajji <P> creator <O> Duncan Rouleau"}
+{"id": "train-05191-0", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland <S> 200 Public Square <P> birthPlace <O> Fort Campbell"}
+{"id": "train-08277-0", "raw_output": "<S> Australia <P> language <O> English language <S> Batchoy <P> country <O> Australia"}
+{"id": "train-10344-0", "raw_output": "<S> Asher and Mary Isabelle Richardson House <P> location <O> U.S. Route 83 <S> Asher and Mary Isabelle Richardson House <P> birthPlace <O> United States"}
+{"id": "train-10321-1", "raw_output": "<S> Aaron Boogaard <P> birthPlace <O> Sri Lanka <S> Aaron Boogaard <P> club <O> Wichita Thunder <S> Aaron Boogaard <P> birthPlace <O> Sah"}
+{"id": "train-02993-1", "raw_output": "<S> Virginia <P> ingredient <O> Banana"}
+{"id": "train-10401-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States <P> birthPlace <O> United States"}
+{"id": "train-10427-1", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> leaderTitle <O> Prime Minister of New York and New Jersey <S> Sri Lanka <P> largestCity <O> Newark, New Jersey <S> Sri Lanka <P> capital <O> Sri Jayawardenepura Kotte"}
+{"id": "train-12566-1", "raw_output": "<S> United States <P> ethnicGroup <O> African-American <S> Albuquerque, New Mexico <P> isPartOf <O> New York <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-05482-0", "raw_output": "<S> Virginia <P> country <O> India <S> Virginia <P> ingredient <O> T.0"}
+{"id": "train-07717-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Peñarol <P> demonym <O> Texan <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-08229-2", "raw_output": "<S> A.S. Roma <P> manager <O> General Dynamics Electric Boat <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-12483-1", "raw_output": "<S> Germany <P> currency <O> Euro <S> Sri Lanka <P> leader <O> Mark Sixma <S> Walter Baade <P> birthPlace <O> Preußisch Oldendorf <S> University <P> currency <O> Euro"}
+{"id": "train-07674-1", "raw_output": "<S> Aaron Deer <P> birthPlace <O> New Hampshire <S> Aaron Deer <P> nationality <O> Americans"}
+{"id": "train-07784-0", "raw_output": "<S> Prime Minister of Azerbaijan <P> leaderTitle <O> Prime Minister of Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> location <O> Sri Lanka <S> Sri Lanka <P> leader <O> Artur Rasizade"}
+{"id": "train-03094-2", "raw_output": "<S> Atlanta <P> areaOfLand <O> 344.9 (square kilometres)"}
+{"id": "train-05624-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat <S> American submarine NR-1 <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05484-1", "raw_output": "<S> Virginia <P> country <O> India <S> Alan Shepard <P> currentTenants <O> Mason School of Business"}
+{"id": "train-07726-1", "raw_output": "<S> Abner (footballer) <P> club <O> Franklin County, Pennsylvania <S> Abner (footballer) <P> club <O> C.D."}
+{"id": "train-10536-2", "raw_output": "<S> Austria <P> leader <O> Raúl Fernando Sendic Rodríguez <S> Ariane 5 <P> birthPlace <O> German language <S> Walter Baade <P> nationality <O> Germany"}
+{"id": "train-08338-0", "raw_output": "<S> 14th New Jersey Volunteer Infantry Monument <P> country <O> United States <S> 14th New Jersey Volunteer Infantry Monument <P> category <O> Historic districts in the United States"}
+{"id": "train-12793-0", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> Elizabeth II"}
+{"id": "train-10464-1", "raw_output": "<S> Antioquia Department <P> country <O> United States <S> Bandeja paisa <P> ingredient <O> White ( course <S> Bolt (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-08320-2", "raw_output": "<S> 110 Lydia <P> creator <O> Dan Mishkin"}
+{"id": "train-05028-2", "raw_output": "<S> (19255) 1994 VK8 <P> birthPlace <O> Fort Campbell"}
+{"id": "train-02368-1", "raw_output": "<S> Aaron Deer <P> genre <O> Psychedelia"}
+{"id": "train-12592-2", "raw_output": "<S> Ampara Hospital <P> country <O> United States <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-12537-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> birthDate <O> 1986-10-11 <S> Adam McQuaid <P> almaMater <O> AFIT, M.S. 1962"}
+{"id": "train-08361-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> African Americans <S> Al-Taqaddum Air Force <P> country <O> United States"}
+{"id": "train-10407-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> activeYearsStartYear <O> 2005"}
+{"id": "train-12771-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Akron, Ohio <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Joe Biden <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-07708-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Peñarol <P> leader <O> Felipe VI of Spain"}
+{"id": "train-02509-0", "raw_output": "<S> AIDAluna <P> maidenVoyage <O> 2009-03-22"}
+{"id": "train-12817-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-05072-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> club <O> C.D. FAS"}
+{"id": "train-08173-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> David David Cameron <P> creator <O> Apollo 12"}
+{"id": "train-02517-0", "raw_output": "<S> Fountain County, New York <P> country <O> United States"}
+{"id": "train-08267-1", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran"}
+{"id": "train-07730-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> birthPlace <O> Anzhny"}
+{"id": "train-12613-2", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> country <O> Argentina <S> Sri Lanka <P> leader <O> Labour Party (UK)"}
+{"id": "train-02552-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-05247-0", "raw_output": "<S> S. Thakur <P> coach <O> Sri Lanka"}
+{"id": "train-12584-2", "raw_output": "<S> Alfred Garth Jones <P> birthPlace <O> North Wall, North LaSalle <P> nationality <O> Sri Lanka <S> Alfred Garth Jones <P> birthPlace <O> North Wall, North LaSalle <P> background <O> solo singer <S> Sri Lanka <P> leader <O> Labour Party (UK)"}
+{"id": "train-05651-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> Aaron Turner <P> origin <O> United States"}
+{"id": "train-02512-0", "raw_output": "<S> B. Miller Hall <P> location <O> Virginia"}
+{"id": "train-07701-1", "raw_output": "<S> India <P> largestCity <O> Mumbai <S> Agra Airport <P> operatingOrganisation <O> Indian Air Force <S> Indian Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III"}
+{"id": "train-05018-0", "raw_output": "<S> University of Göttingen <P> affiliation <O> Visvesvaraya Technological University"}
+{"id": "train-02459-2", "raw_output": "<S> Adam McQuaid <P> club <O> Boston Bruins"}
+{"id": "train-05529-0", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-12503-0", "raw_output": "<S> Bhajji <P> country <O> India <S> India <P> currency <O> Indian rupee <S> Sri Lanka <P> leader <O> T. S. Thakur <S> Sri Lanka <P> leader <O> Don Guardian"}
+{"id": "train-03031-0", "raw_output": "<S> Ice (confectionery) <P> country <O> United States"}
+{"id": "train-05483-1", "raw_output": "<S> Virginia <P> owner <O> Costa Crociere"}
+{"id": "train-10793-2", "raw_output": "<S> California <P> language <O> Spanish language <S> Batchoy <P> birthPlace <O> California <S> Addis Ababa <P> isPartOf <O> California"}
+{"id": "train-05110-1", "raw_output": "<S> M.S. Roma <P> leaderTitle <O> President of the United States"}
+{"id": "train-08388-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-08252-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States"}
+{"id": "train-07714-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Wärtsiläinet"}
+{"id": "train-08215-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-10809-0", "raw_output": "<S> (19255) 1999 KW4 <P> rotationPeriod <O> 90.0999"}
+{"id": "train-08288-2", "raw_output": "<S> Adisham Hall <P> architecturalStyle <O> Tudor and Jacabian"}
+{"id": "train-12782-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-05073-1", "raw_output": "<S> A.S. Roma <P> birthPlace <O> Connecticut, Connecticut, United States"}
+{"id": "train-05216-2", "raw_output": "<S> United States Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III"}
+{"id": "train-05521-0", "raw_output": "<S> (19255) V8 <P> manufacturer <O> Alliance"}
+{"id": "train-05176-1", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> ARA Veinticinco de Mayo (V-2) <P> birthPlace <O> Argentina"}
+{"id": "train-10517-2", "raw_output": "<S> Democratic Party (United States) <P> headquarter <O> South Capitol Street <S> Ace Wilder <P> birthPlace <O> United States <S> University of Texas at Austin <P> established <O> 1996-06-23 <S> Ayam penyet <P> birthPlace <O> Nottingham <S> University of Texas at Austin <P> competeIn <O> Big 12 Conference <S> University of Texas at Austin <P> status <O> Deceased"}
+{"id": "train-02432-1", "raw_output": "<S> Abner (footballer) <P> successor <O> Brazil national football team"}
+{"id": "train-05210-1", "raw_output": "<S> United States Air Force <P> battle <O> Korean War"}
+{"id": "train-05053-2", "raw_output": "<S> Abel Hernández <P> club <O> Spain"}
+{"id": "train-07767-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> award <O> Poland"}
+{"id": "train-02514-0", "raw_output": "<S> William Anders <P> servedAsChiefOfTheAstronautOfficeIn <O> 1963"}
+{"id": "train-07783-1", "raw_output": "<S> Prime Minister.0 (millimetres) <P> creator <O> Dan Mishkin <S> (19255) <P> country <O> United States <S> A.S. Roma <P> isPartOf <O> Summit County, Ohio"}
+{"id": "train-05578-0", "raw_output": "<S> New York <P> language <O> English language <S> Batchoy <P> country <O> Philippines"}
+{"id": "train-02578-0", "raw_output": "<S> Georgia (U.S. state) <P> birthPlace <O> Georgia"}
+{"id": "train-02458-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-12789-0", "raw_output": "<S> United States <P> language <O> English language <S> David Cameron <P> dishVariation <O> Siomay <S> Shumai <P> leader <O> David Cameron <S> Sri Lanka <P> language <O> English language <S> Apollo 14 <P> operator <O> NASA"}
+{"id": "train-08349-1", "raw_output": "<S> Derbyshire Dales <P> isPartOf <O> Derbyshire <S> John van den Brom <P> birthPlace <O> A.S. state <O> Ohio <S> John van den Brom <P> club <O> İstanbulspor A.Ş."}
+{"id": "train-10480-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico"}
+{"id": "train-02463-0", "raw_output": "<S> Adam McQuaid <P> club <O> Ricea B.S. Ricea"}
+{"id": "train-02554-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-12804-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05181-1", "raw_output": "<S> Austria <P> birthPlace <O> Atlanta, Georgia"}
+{"id": "train-05029-2", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Asher and Mary Isabelle Richardson House <P> birthPlace <O> Fort Campbell"}
+{"id": "train-10849-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> New Jersey <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-12790-1", "raw_output": "<S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> David Cameron <S> United Kingdom <P> language <O> English language <S> David Cameron <P> dishVariation <O> Club sandwich"}
+{"id": "train-02639-0", "raw_output": "<S> A.S.D. Isidro Metapán <P> fullName <O> Asociación Deportiva"}
+{"id": "train-05571-0", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-05565-1", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-10882-2", "raw_output": "<S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, New Jersey <S> Buzz Aldrin <P> nationality <O> United States <S> United States <P> almaMater <O> Massachusetts Institute of Technology, Sc.D. 1963"}
+{"id": "train-10395-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> American"}
+{"id": "train-02436-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-08318-2", "raw_output": "<S> Bhajji <P> related <O> Castle <S> Allen Forrest <P> associatedBand/associatedMusicalArtist <O> The Wildweeds"}
+{"id": "train-05046-0", "raw_output": "<S> Vice President <P> manufacturer <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-05246-0", "raw_output": "<S> New York <P> headquarter <O> New York"}
+{"id": "train-10843-2", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> A.S. Roma <P> isPartOf <O> Fulton County, Texas <S> Sri Lanka <P> largestCity <O> Newark, Sri Lanka"}
+{"id": "train-10927-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-07728-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> club <O> C.D. FAS"}
+{"id": "train-07854-2", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester"}
+{"id": "train-08190-1", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland <S> 200 Public Square <P> owner <O> Costa Crociere"}
+{"id": "train-12535-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> birthDate <O> 1932-10-12 <S> Adam McQuaid <P> status <O> Retired"}
+{"id": "train-05207-0", "raw_output": "<S> United States Air Force <P> battle <O> Operation Enduring Freedom"}
+{"id": "train-12796-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> New Jersey <P> country <O> United States <S> United States <P> largestCity <O> African Americans"}
+{"id": "train-10829-2", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> league <O> 200 Public Baths <P> season <O> 2014–15 Eagle"}
+{"id": "train-10404-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> birthDate <O> 1927-10-12 <S> Adam McQuaid <P> occupation <O> Test pilot <S> Adam McQuaid <P> activeYearsStartYear <O> 2005"}
+{"id": "train-05146-2", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland <S> Cleveland <P> isPartOf <O> Cuyahoga County, Ohio"}
+{"id": "train-08236-1", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico <S> A.S. Roma <P> season <O> 2014–15 Tallon, M.S. Roma"}
+{"id": "train-02599-1", "raw_output": "<S> American Locomotive Company <P> foundationPlace <O> Schenecton"}
+{"id": "train-10880-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> University <P> city <O> Kuttikkattoor"}
+{"id": "train-08295-2", "raw_output": "<S> (29075) 1950 DA <P> creator <O> 09R/associatedMusicalArtist <O> January, 2014–15 Eagle.0 (kelvins)"}
+{"id": "train-07819-1", "raw_output": "<S> United States Air Force <P> battle <O> Korean War"}
+{"id": "train-02991-1", "raw_output": "<S> Philippines <P> language <O> English language"}
+{"id": "train-05538-0", "raw_output": "<S> A.S. Roma <P> manager <O> B.D. Isidro Metapán"}
+{"id": "train-10363-2", "raw_output": "<S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-12583-0", "raw_output": "<S> Alfred Garth Jones <P> birthPlace <O> North LaSalle <P> status <O> Deceased <S> Alfred Garth Jones <P> birthPlace <O> North Wall, New Hampshire <S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> North Wall, North of Horn"}
+{"id": "train-07671-0", "raw_output": "<S> Aaron Deer <P> birthPlace <O> S. Thakur <S> Aaron Turner <P> birthYear <O> 1986"}
+{"id": "train-08188-1", "raw_output": "<S> Virginia <P> country <O> India <S> Adolfo Suárez Madrid–Barajas Airport <P> location <O> Virginia <S> Virginia <P> isPartOf <O> Virginia"}
+{"id": "train-08254-0", "raw_output": "<S> A.S. Roma <P> manager <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka"}
+{"id": "train-12798-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> Batchoy <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-12805-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> Albuquerque, New Mexico <P> leaderTitle <O> United States House of Representatives"}
+{"id": "train-05097-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England"}
+{"id": "train-05612-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-08245-2", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Batchoy <P> country <O> United States"}
+{"id": "train-12762-0", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Elizabeth II <S> Baked Alaska <P> location <O> New York <S> New York <P> isPartOf <O> New York"}
+{"id": "train-05576-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States"}
+{"id": "train-10935-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02976-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05106-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-02550-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-12498-1", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> largestCity <O> Newark, also can be found in Malaysia and Singapore <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-10946-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> leaderTitle <O> President of the United States <S> 250 Delaware Avenue <P> location <O> United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02577-1", "raw_output": "<S> AIDAluna <P> birthDate <O> 1932-10-17"}
+{"id": "train-03156-0", "raw_output": "<S> United States <P> ethnicGroup <O> White South African Americans"}
+{"id": "train-03105-1", "raw_output": "<S> Aaron Deer <P> genre <O> Indie rock"}
+{"id": "train-05642-1", "raw_output": "<S> John van den Brom <P> club <O> İstanbulspor A.Ş."}
+{"id": "train-10459-1", "raw_output": "<S> Alan B. Miller Hall <P> location <O> Virginia <S> Alan B. Miller Hall <P> owner <O> College of William & Mary"}
+{"id": "train-08350-0", "raw_output": "<S> John van den Brom <P> birthPlace <O> Fortin, Georgia"}
+{"id": "train-03120-1", "raw_output": "<S> AIDAstella <P> operator <O> AIDA Cruises"}
+{"id": "train-12532-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United States Air Force <S> Adam McQuaid <P> capital <O> London <S> Adam McQuaid <P> timeInSpace <O> \"13017.0\"(minutes)"}
+{"id": "train-03078-1", "raw_output": "<S> Amatriciana sauce <P> areaCode <O> İstanbulsporatten"}
+{"id": "train-10891-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> Atlas II <P> countryOrigin <O> United States"}
+{"id": "train-05209-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Korean War"}
+{"id": "train-05511-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-08370-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language"}
+{"id": "train-10523-1", "raw_output": "<S> 110 Lydia <P> discoverer <O> Alp.0 (kilometres) <S> (comicsCharacter) <P> creator <O> 1973"}
+{"id": "train-05136-1", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-08354-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> Atlas II <P> countryOrigin <O> United States <S> United States <P> largestCity <O> Asian Americans"}
+{"id": "train-12581-0", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Sri Lanka <P> deathPlace <O> Sri Lanka"}
+{"id": "train-10317-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> birthPlace <O> Fortin, New York"}
+{"id": "train-07739-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Andrew Rayel <P> birthPlace <O> New York and New Jersey <S> Andrew Rayel <P> nationality <O> United States"}
+{"id": "train-07741-1", "raw_output": "<S> John Buscema <P> birthPlace <O> New York City <S> John Madin <P> nationality <O> United States <S> John S.S. R. Pogson <P> birthPlace <O> New Hampshire"}
+{"id": "train-05490-0", "raw_output": "<S> Virginia <P> owner <O> Costa Crociere"}
+{"id": "train-12517-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-05099-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-10484-0", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Argentina <P> demonym <O> Argentines <S> ARA Veinticinco de Mayo (V-2) <P> country <O> Argentina"}
+{"id": "train-12522-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-05527-1", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> demonym <O> Americans"}
+{"id": "train-02646-2", "raw_output": "<S> Illinois <P> isPartOf <O> DuProacan, Illinois"}
+{"id": "train-03038-0", "raw_output": "<S> John van den Brom <P> club <O> İstanbulspor A.Ş."}
+{"id": "train-03164-0", "raw_output": "<S> University of Texas at Austin <P> affiliation <O> University of Texas System"}
+{"id": "train-03083-1", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band)"}
+{"id": "train-03019-0", "raw_output": "<S> S.S.D."}
+{"id": "train-08271-1", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Sri Lanka <P> governingBody <O> Eastern Provincial Council"}
+{"id": "train-02453-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Adam McQuaid"}
+{"id": "train-03050-0", "raw_output": "<S> A.S. Roma <P> bodyStyle <O> Coupé"}
+{"id": "train-05585-1", "raw_output": "<S> (15788) 1993 SB <P> creator <O> Dan Mishkin"}
+{"id": "train-08334-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat <S> American submarine NR-1 <P> creator <O> J.2"}
+{"id": "train-07680-0", "raw_output": "<S> House of Representatives <P> location <O> United States Capitol <S> Black metal <P> musicFusionGenre <O> Bhangra (music)"}
+{"id": "train-07875-0", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-10521-0", "raw_output": "<S> Georgia (U.S. state) <P> discoverer <O> Nikolai Chernykh <S> Sri Lanka <P> birthPlace <O> Georgia <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> demonym <O> Tejano"}
+{"id": "train-12754-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C. <S> New Jersey <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-05476-2", "raw_output": "<S> Virginia <P> country <O> India <S> Alan Shepard <P> owner <O> Costa Crociere"}
+{"id": "train-12530-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United States <S> Adam McQuaid <P> capital <O> London <S> Adam McQuaid <P> timeInSpace <O> \"Squeezed\" or \"smashed\" fried chicken served with sambal"}
+{"id": "train-07799-0", "raw_output": "<S> 20 Fenchurch Street <P> location <O> France <S> Alan Shepard <P> timeInSpace <O> \"100305.0\"(minutes)"}
+{"id": "train-12588-2", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Eastern Province, Sri Lanka <P> status <O> Retired"}
+{"id": "train-03155-2", "raw_output": "<S> 200 Public Square <P> location <O> England"}
+{"id": "train-05112-1", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> New York"}
+{"id": "train-10899-1", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat <S> American submarine NR-1 <P> creator <O> J.0 (kelvins)"}
+{"id": "train-03112-1", "raw_output": "<S> School of Business and Social Sciences at the Aarhus University <P> academicStaffSize <O> 737"}
+{"id": "train-12826-0", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-02450-0", "raw_output": "<S> Adam McQuaid <P> club <O> College of William & Mary"}
+{"id": "train-05091-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> birthYear <O> 1986"}
+{"id": "train-02422-1", "raw_output": "<S> Abel Hernández <P> club <O> leaderTitle <O> Prime Minister of the Battle of the"}
+{"id": "train-05204-0", "raw_output": "<S> Alfred Garth Jones <P> birthPlace <O> England <S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-10800-0", "raw_output": "<S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> language <O> Standard Chinese <S> Ampara Hospital <P> region <O> Nationwide in the Battle of Baku <S> 1.0 (millimetres) <P> ingredient <O> Banana-arem"}
+{"id": "train-12607-1", "raw_output": "<S> Georgia (U.S. state) <P> country <O> India <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10866-2", "raw_output": "<S> Adisham Hall <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> demonym <O> British Hong Kong"}
+{"id": "train-05635-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> J.0"}
+{"id": "train-03081-0", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka"}
+{"id": "train-10841-2", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-03104-2", "raw_output": "<S> (29075) 1950 DA <P> creator <O> 13-04"}
+{"id": "train-08253-0", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-10351-0", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> ethnicGroup <O> Malaysian Malay <S> Ayam penyet <P> birthPlace <O> Java"}
+{"id": "train-12768-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> Al-Taqaddum Air Force <P> country <O> United States"}
+{"id": "train-12619-0", "raw_output": "<S> Indian Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III <S> United States Air Force <P> battle <O> 1986 United States bombing of Libya"}
+{"id": "train-10513-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Bandeja paisa <P> country <O> United States <S> 250 Delaware Avenue <P> buildingStartDate <O> January, M.0"}
+{"id": "train-10943-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-08202-1", "raw_output": "<S> India <P> leader <O> T. S. Thakur <S> AIDAstella <P> owner <O> Costa Crociere"}
+{"id": "train-07823-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Adirondack Regional Airport <P> location <O> New York"}
+{"id": "train-05486-1", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-05014-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Eenho the Wetlands All-Stars"}
+{"id": "train-02439-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05255-0", "raw_output": "<S> AIDAstella <P> largestCity <O> Newark, Connecticut"}
+{"id": "train-02619-1", "raw_output": "<S> Max Huiberts <P> creator <O> Dan Quattro GmbH"}
+{"id": "train-05230-2", "raw_output": "<S> (15788) 1993 SB <P> creator <O> 3.0 (kelvins)"}
+{"id": "train-02460-0", "raw_output": "<S> Adam McQuaid <P> creator <O> Adam McQuaid"}
+{"id": "train-02506-2", "raw_output": "<S> Alternative rock <P> musicFusionGenre <O> Nu metal"}
+{"id": "train-07904-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Old Man Gloom"}
+{"id": "train-05114-1", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> Greece <S> Athens <P> isPartOf <O> Athens"}
+{"id": "train-10469-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico <S> New York City <P> isPartOf <O> Essex County, New York <S> Adirondack Regional Airport <P> cityServed <O> Saranac Lake, New York"}
+{"id": "train-03008-0", "raw_output": "<S> 200 Public Square <P> deathDate <O> 15-10-28"}
+{"id": "train-12582-2", "raw_output": "<S> Costa County, Texas <P> isPartOf <O> Texas <S> Adisham Hall <P> country <O> United States <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10789-0", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> Elliot See <P> birthPlace <O> California <S> University of California <P> headquarter <O> Washington, D.C. <S> Chinabank <P> status <O> Deceased"}
+{"id": "train-08282-2", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Karl Kesel"}
+{"id": "train-12778-2", "raw_output": "<S> United States <P> ethnicGroup <O> White Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> Baked Alaska <P> country <O> United States <S> United States <P> largestCity <O> Houston"}
+{"id": "train-05496-0", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland <S> 200 Public Square <P> addedToTheNationalRegisterOfHistoricPlaces <O> 1980-04-23"}
+{"id": "train-10358-1", "raw_output": "<S> Bhajji <P> related <O> Pakora <S> Pakora <P> status <O> Retired <S> Bhajji <P> birthPlace <O> British Hong Kong <S> Bakso <P> almaMater <O> UT Austin, B.S. 1955"}
+{"id": "train-08372-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-07794-2", "raw_output": "<S> Netherlands <P> leader <O> Mark Sixma <S> Adam McQuaid <P> birthPlace <O> British Hong Kong"}
+{"id": "train-05498-1", "raw_output": "<S> (comicsCharacter) <P> creator <O> Duncan Rouleau <S> Baymax <P> genus <O> Citrus"}
+{"id": "train-02415-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-10481-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-08247-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States"}
+{"id": "train-05186-2", "raw_output": "<S> (comicsCharacter) <P> birthPlace <O> Rick <O> Austria"}
+{"id": "train-05488-1", "raw_output": "<S> California <P> birthPlace <O> California"}
+{"id": "train-08352-0", "raw_output": "<S> United Kingdom <P> language <O> English language"}
+{"id": "train-12612-1", "raw_output": "<S> William Anders <P> nationality <O> United States <S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong <S> William Anders <P> almaMater <O> University of William Anders <P> location <O> Virginia <S> Alan B.S. 1955"}
+{"id": "train-08274-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Lotus Eaters (band)"}
+{"id": "train-05060-0", "raw_output": "<S> Abel Hernández <P> deathPlace <O> Spain <S> U.S. state <O> Spain"}
+{"id": "train-05558-2", "raw_output": "<S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02997-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> Ram Naik"}
+{"id": "train-08298-0", "raw_output": "<S> John Buscema <P> award <O> Inkpot Award"}
+{"id": "train-05547-2", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-05231-1", "raw_output": "<S> Illinois <P> country <O> United States"}
+{"id": "train-02471-0", "raw_output": "<S> Vice President"}
+{"id": "train-07779-0", "raw_output": "<S> Athens <P> country <O> India <S> Athens <P> creator <O> Paulellite"}
+{"id": "train-02515-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05020-2", "raw_output": "<S> Akeem Dent <P> birthYear <O> 1986"}
+{"id": "train-10537-1", "raw_output": "<S> Costa County, Texas <P> isPartOf <O> Texas <S> Texas <P> largestCity <O> German language <S> Amatriciana sauce <P> country <O> United States <S> AIDAstella <P> isPartOf <O> Madison County, Georgia"}
+{"id": "train-10428-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-07825-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque City Council <P> birthPlace <O> New York City <S> New York <P> isPartOf <O> New Jersey"}
+{"id": "train-07725-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> leaderTitle <O> Prime Minister of Spain"}
+{"id": "train-10474-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque City Council <P> isPartOf <O> New York <S> New York City <P> country <O> United States <S> Adirondack Regional Airport <P> cityServed <O> Saranac Lake, New York"}
+{"id": "train-03045-0", "raw_output": "<S> A.S. Roma <P> bodyStyle <O> Coupé"}
+{"id": "train-10412-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> club <O> C.F.C. <S> Adam McQuaid <P> birthPlace <O> England"}
+{"id": "train-10558-1", "raw_output": "<S> Illinois <P> largestCity <O> Houston <S> Chicago <P> isPartOf <O> Illinois"}
+{"id": "train-03189-0", "raw_output": "<S> House of Representatives <P> parentCompany <O> Con"}
+{"id": "train-12591-1", "raw_output": "<S> Paulo Sousa <P> birthPlace <O> Sri Lanka <S> Paulo Sousa <P> club <O> Sri Lanka"}
+{"id": "train-02543-0", "raw_output": "<S> S.S. Roma <P> deathPlace <O> Stadio Olimpico"}
+{"id": "train-10856-1", "raw_output": "<S> (29075) 1950 DA <P> rotationPeriod <O> 32.9 <S> (kilograms) 1998 RO1 <P> apoapsis <O> 254989570.60815 (kilometres)"}
+{"id": "train-07896-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup"}
+{"id": "train-07679-1", "raw_output": "<S> Abner (footballer) <P> club <O> Sri Lanka <S> Black metal <P> musicFusionGenre <O> Bhangra (music)"}
+{"id": "train-10386-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-12812-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-10324-2", "raw_output": "<S> Christian Burns <P> genre <O> Pop music <S> Andrew Rayel <P> birthPlace <O> Chișinău, Georgia"}
+{"id": "train-12759-0", "raw_output": "<S> Adisham Hall <P> manufacturer <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> language <O> Tamil language"}
+{"id": "train-07695-0", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> ethnicGroup <O> Malaysian Malay <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-02605-0", "raw_output": "<S> Argentina <P> leader <O> Buenos Aires"}
+{"id": "train-10343-1", "raw_output": "<S> Asher and Mary Isabelle Richardson House <P> location <O> U.S. Route 83 <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> United Kingdom"}
+{"id": "train-05250-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Poland"}
+{"id": "train-07683-1", "raw_output": "<S> Christian Burns <P> genre <O> Pop music <S> Pop music <P> musicFusionGenre <O> Disco"}
+{"id": "train-07804-0", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> deathPlace <O> California <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-05647-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> country <O> United States"}
+{"id": "train-05536-1", "raw_output": "<S> John van den Brom <P> club <O> İstanbulspor A.Ş."}
+{"id": "train-02377-0", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band)"}
+{"id": "train-05228-1", "raw_output": "<S> Illinois <P> country <O> Indonesia <S> Chicago <P> ingredient <O> 18.D (company)"}
+{"id": "train-02629-0", "raw_output": "<S> Aaron Deer <P> genre <O> Psychedelia"}
+{"id": "train-03075-1", "raw_output": "<S> Appoc, New Jersey <P> isPartOf <O> New wave music"}
+{"id": "train-05153-2", "raw_output": "<S> William Anders <P> dateOfRetirement <O> 1969-09-01 <S> William Anders <P> status <O> Retired"}
+{"id": "train-10472-0", "raw_output": "<S> United States <P> language <O> Arabic <S> New York <P> isPartOf <O> New York <S> New York City <P> leader <O> Susana Díaz <S> Batchoy <P> birthPlace <O> New York"}
+{"id": "train-08256-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> American"}
+{"id": "train-05086-2", "raw_output": "<S> United States Air Force <P> battle <O> 1986 United States bombing of Libya"}
+{"id": "train-03020-0", "raw_output": "<S> A.S. Livorno Calcio <P> bodyStyle <O> Coupé"}
+{"id": "train-05569-2", "raw_output": "<S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-05148-2", "raw_output": "<S> Alan B. Miller Hall <P> location <O> Virginia <S> Alan B. Miller Hall <P> owner <O> College of William & Mary"}
+{"id": "train-08273-1", "raw_output": "<S> (15788) 1993 SB <P> creator <O> 7729430000.0"}
+{"id": "train-12799-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-10510-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup"}
+{"id": "train-10453-0", "raw_output": "<S> Bhajji <P> country <O> India <S> India <P> demonym <O> Indian people <S> India <P> currency <O> Indian rupee"}
+{"id": "train-07853-1", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-02623-1", "raw_output": "<S> S. Thakur <P> coach <O> Mike Mularkey"}
+{"id": "train-10360-2", "raw_output": "<S> Bhajji <P> country <O> India <S> India <P> currency <O> Indian rupee"}
+{"id": "train-10916-2", "raw_output": "<S> Derbyshire Dales <P> leader <O> Patrick McLoughlin <S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> Bakewell tart <P> birthPlace <O> Fort Campbell, Sri,rojectect <O> Hearst Castle"}
+{"id": "train-08203-0", "raw_output": "<S> India <P> leader <O> T. S. Thakur <S> 1.S. state <O> Karnataka <S> MTU Friedrichshafen <P> country <O> United States <S> A.S. state <O> Karnataka"}
+{"id": "train-05211-2", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> United States"}
+{"id": "train-08216-1", "raw_output": "<S> United States <P> language <O> English language <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-12620-1", "raw_output": "<S> Al-Taqaddum Air Base <P> location <O> Lemper <S> Sri Lanka <P> leader <O> T. S. Thakur <S> Sri Lanka <P> leaderTitle <O> Vice President"}
+{"id": "train-07902-1", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Lotus Eaters (band) <S> Aaron Turner <P> genre <O> Pop music"}
+{"id": "train-12803-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-12821-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> Albuquerque, New Jersey <P> country <O> United States"}
+{"id": "train-02417-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-10405-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> England <S> Adam McQuaid <P> birthDate <O> 1927-10-12 <S> Adam McQuaid <P> birthPlace <O> British Hong Kong"}
+{"id": "train-08179-0", "raw_output": "<S> California <P> language <O> English language <S> Arlington, Texas <P> isPartOf <O> Texas <S> Texas <P> leader <O> Ram Naik"}
+{"id": "train-07867-1", "raw_output": "<S> Ben Urich <P> creator <O> Gene Colan <S> Elliot See <P> almaMater <O> University of Texas at Austin <S> Ben Urich <P> creator <O> Gene Colan"}
+{"id": "train-10810-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> Karl Kesel <S> (29075) 1999 KW4 <P> birthYear <O> 1981"}
+{"id": "train-10442-1", "raw_output": "<S> Netherlands <P> leader <O> Mark Sixma"}
+{"id": "train-10541-1", "raw_output": "<S> Austria <P> leader <O> Raúl Fernando.0 (kelvins) <S> (comicsCharacter) <P> birthPlace <O> German language"}
+{"id": "train-10507-2", "raw_output": "<S> United States House of Representatives <P> isPartOf <O> United States Congress <S> Alfred Garth Jones <P> birthPlace <O> United States House of Representatives"}
+{"id": "train-07709-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Spanish language"}
+{"id": "train-07676-2", "raw_output": "<S> Netherlands <P> leader <O> Klaus Iohannis <S> Aaron Turner <P> birthPlace <O> Netherlands <S> University of Business and Social Sciences at the Aarhus University <P> city <O> Aarhus"}
+{"id": "train-05570-0", "raw_output": "<S> (19255) 1994 VK8 <P> temperature <O> p.0 (kelvins)"}
+{"id": "train-08259-2", "raw_output": "<S> A.D. Isidro Metapán <P> manager <O> Jorge Orosmán da Silva"}
+{"id": "train-08186-2", "raw_output": "<S> Virginia <P> country <O> India <S> Alan Shepard <P> almaMater <O> NWC, M.S. state) <S> Virginia <P> isPartOf <O> Bundelkhand"}
+{"id": "train-03166-1", "raw_output": "<S> S. Thakur <P> parentCompany <O> Con"}
+{"id": "train-03036-1", "raw_output": "<S> A-Rosa Luna <P> shipClass <O> Cruise ship"}
+{"id": "train-10466-2", "raw_output": "<S> William Anders <P> dateOfRetirement <O> 1969-09-01 <S> William Anders <P> status <O> Retired <S> William Anders <P> birthDate <O> 1923-10-03 <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-10450-1", "raw_output": "<S> Ariane 5 <P> launchSite <O> ELA-3 <S> Ariane 5 <P> birthPlace <O> Fort Campbell, KY, raised in the Wetlands All-03-15 <S> Ariane 5 <P> maidenFlight <O> 1996-06-04"}
+{"id": "train-07740-2", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat <S> American submarine NR-1 <P> creator <O> J.0 (kelvins)"}
+{"id": "train-02402-2", "raw_output": "<S> Bandeja paisa <P> region <O> Antioquia Department"}
+{"id": "train-07826-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Akron, Indiana <P> country <O> United States"}
+{"id": "train-08243-0", "raw_output": "<S> (19255) 1994 VK8 <P> location <O> Ticino"}
+{"id": "train-12783-2", "raw_output": "<S> Derbyshire Dales <P> isPartOf <O> Derbyshire <S> Bakewell pudding <P> dishVariation <O> Bakewell tart <S> John van den Brom <P> birthPlace <O> Fort Campbell, M.S. Città di Palermo"}
+{"id": "train-10333-0", "raw_output": "<S> Abner (footballer) <P> club <O> Sri Lanka <S> Black metal <P> musicFusionGenre <O> Bhangra (music)"}
+{"id": "train-10825-2", "raw_output": "<S> A.S. Livorno Calcio <P> manager <O> Christian Panucci <S> Christian Panucci <P> club <O> Genoa C.F.C. <S> Christian Panucci <P> club <O> Charlie McDonnell <S> A.S. Roma <P> league <O> Charlie McDonnell"}
+{"id": "train-10486-0", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Argentina <P> leader <O> Gabriela Michetti <S> Ayam penyet <P> country <O> Argentina"}
+{"id": "train-07781-1", "raw_output": "<S> Paulo Sousa <P> manufacturer <O> Sri <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Paulo <P> location <O> Shuvalal"}
+{"id": "train-10546-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup <S> Alfred Garth Jones <P> deathDate <O> 18.0 (kelvins)"}
+{"id": "train-05650-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> Asian Americans <P> country <O> United States"}
+{"id": "train-05063-0", "raw_output": "<S> Abel Hernández <P> club <O> Peñarol"}
+{"id": "train-10548-2", "raw_output": "<S> Aaron Boogaard <P> country <O> United States <S> Aaron Deer <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> instrument <O> Singing <S> Aaron Turner <P> genre <O> Black metal"}
+{"id": "train-10884-2", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Duncan Rouleau <S> (19255) 1994 VK8 <P> nationality <O> Americans <S> (19255) <P> creator <O> 8.0"}
+{"id": "train-10873-1", "raw_output": "<S> (29075) 1950 DA <P> density <O> 18.0 (kelvins) <S> (kelvins) 1999 KW4 <P> apoapsis <O> 162164091.8388 (kilometres)"}
+{"id": "train-07816-2", "raw_output": "<S> William Anders <P> recordLabel <O> Polydor Records <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-08276-0", "raw_output": "<S> Garth Jones <P> nationality <O> Americans <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band)"}
+{"id": "train-12505-1", "raw_output": "<S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-08159-0", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-03147-0", "raw_output": "<S> New York City <P> isPartOf <O> New York"}
+{"id": "train-10822-1", "raw_output": "<S> India <P> largestCity <O> Mumbai <S> Ayam penyet <P> country <O> United States <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-07803-2", "raw_output": "<S> Asterix (comicsCharacter) <P> creator <O> Albert U.0"}
+{"id": "train-02478-2", "raw_output": "<S> Pop music <P> musicFusionGenre <O> Disco"}
+{"id": "train-10799-1", "raw_output": "<S> (15788) 1993 SB <P> areaCode <O> 5120 <S> (kelvins) <P> occupation <O> Test pilot <S> (15788) 1993 SB <P> birthDate <O> 1932-03-22"}
+{"id": "train-03064-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-07715-1", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Peñarol <P> leader <O> Juan Afara <S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-03102-1", "raw_output": "<S> (EE Dimitra Efxeinoupolis <P> club <O> M.S.D."}
+{"id": "train-02557-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-05568-2", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05101-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-02389-0", "raw_output": "<S> House of Representatives <P> location <O> United States Capitol"}
+{"id": "train-08368-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C."}
+{"id": "train-05657-2", "raw_output": "<S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-12599-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Alfred Garth Jones <P> nationality <O> United States <S> United States <P> demonym <O> Americans"}
+{"id": "train-02531-0", "raw_output": "<S> Buenos Aires <P> buildingStartDate <O> Buenos Aires"}
+{"id": "train-05533-2", "raw_output": "<S> S.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-02546-0", "raw_output": "<S> Montevideo <P> genus <O> Johnny San Sebastián de los Reyes"}
+{"id": "train-05151-2", "raw_output": "<S> Polydor Records <P> location <O> London <S> Andrew White (musician) <P> creator <O> Dan Mishkin"}
+{"id": "train-07761-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> United Kingdom"}
+{"id": "train-07841-1", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-02620-0", "raw_output": "<S> C.C. <P> voice <O> Scott Adsit"}
+{"id": "train-08386-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-08348-0", "raw_output": "<S> John van den Brom <P> birthPlace <O> Fortin, M.S. 1962"}
+{"id": "train-07876-2", "raw_output": "<S> Brazil <P> leader <O> Sumitra Mahajan"}
+{"id": "train-05655-1", "raw_output": "<S> United States <P> language <O> English language"}
+{"id": "train-02399-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> Marv Wolfman"}
+{"id": "train-10944-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-05217-1", "raw_output": "<S> Korean War <P> country <O> United States"}
+{"id": "train-08177-2", "raw_output": "<S> Virginia <P> country <O> India <S> India <P> leader <O> T. S. Thakur"}
+{"id": "train-10936-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> Albuquerque, New Mexico <P> leaderTitle <O> United States House of Representatives"}
+{"id": "train-05470-0", "raw_output": "<S> 110 Lydia <P> creator <O> 0.0455 (kilometrePerSeconds)"}
+{"id": "train-12742-0", "raw_output": "<S> Bandeja paisa <P> ingredient <O> Lemon <S> Lemon <P> genus <O> Citrus <S> location <O> Ireland <P> country <O> Colombian cuisine"}
+{"id": "train-07889-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Lotus Eaters (band) <S> Aaron Turner <P> instrument <O> Singing <S> Aaron Turner <P> genre <O> Pop music"}
+{"id": "train-08324-1", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-05173-0", "raw_output": "<S> Hip hop music <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10920-0", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> United States <P> language <O> English language <S> David Cameron <P> country <O> United States"}
+{"id": "train-08312-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> 200 Public Square <P> location <O> Philippines"}
+{"id": "train-05074-0", "raw_output": "<S> A.S. Roma <P> birthPlace <O> New Hampshire"}
+{"id": "train-12739-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Baked Alaska <P> country <O> United States <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-10468-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albany, Indiana <P> isPartOf <O> Indiana <S> United States <P> demonym <O> Americans"}
+{"id": "train-02614-1", "raw_output": "<S> John van den Brom <P> operator <O> NASA"}
+{"id": "train-07770-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> club <O> U.0 (kelvins)"}
+{"id": "train-02604-1", "raw_output": "<S> Buenos Aires <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-10879-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-05082-0", "raw_output": "<S> John van den Brom <P> height <O> 178.0 (centimetres) <S> John van den Brom <P> club <O> D.C. <S> John van den Brom <P> birthPlace <O> D.D."}
+{"id": "train-05202-2", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Northbro Cantù"}
+{"id": "train-10922-2", "raw_output": "<S> United Kingdom <P> capital <O> London <S> London <P> leaderTitle <O> European Parliament <S> United Kingdom <P> leader <O> David Cameron <S> Ayam penyet <P> country <O> United States"}
+{"id": "train-07856-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup"}
+{"id": "train-08367-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> capital <O> Washington, D.C. <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-05664-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-05524-0", "raw_output": "<S> Baked Alaska <P> country <O> France <S> France <P> language <O> English language"}
+{"id": "train-08199-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Baked Alaska <P> country <O> United States"}
+{"id": "train-02561-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-10921-2", "raw_output": "<S> United Kingdom <P> leader <O> David Cameron <S> David Cameron <P> dishVariation <O> Club sandwich <S> Baked Alaska <P> country <O> United Kingdom"}
+{"id": "train-08181-0", "raw_output": "<S> (29075) 1950 DA <P> creator <O> E.0"}
+{"id": "train-07743-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albany, Georgia <P> isPartOf <O> United States"}
+{"id": "train-07858-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> deathPlace <O> Sidcup <S> Alfred Garth Jones <P> birthPlace <O> England"}
+{"id": "train-10493-1", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Ayam penyet <P> birthPlace <O> British Hong Kong <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ayam penyet <P> birthYear <O> 1986"}
+{"id": "train-07865-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> deathPlace <O> Sidcup"}
+{"id": "train-10382-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> birthPlace <O> Windsor, Connecticut, Sri Lanka <S> Abner <P> status <O> Retired"}
+{"id": "train-12528-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Chicago <P> isPartOf <O> New Jersey <S> Chicago <P> country <O> United States <S> United States <P> largestCity <O> Native Americans in the United States"}
+{"id": "train-05518-2", "raw_output": "<S> United States <P> percentageOfAreaWater <O> Charlie McDonnell"}
+{"id": "train-07830-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico <S> New Mexico <P> leaderTitle <O> City Manager <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-12563-1", "raw_output": "<S> William Anders <P> dateOfRetirement <O> 1969-09-01 <S> William Anders <P> nationality <O> United States <S> William Anders <P> birthPlace <O> British Hong Kong <S> William Anders <P> almaMater <O> AFIT, M.S. 1955"}
+{"id": "train-10426-1", "raw_output": "<S> Prime Minister of Azerbaijan <P> leaderTitle <O> Prime Minister of Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> location <O> Sri Lanka <S> Baku Turkish Martyrs' Memorial <P> completionDate <O> 1988"}
+{"id": "train-03116-0", "raw_output": "<S> (15788) 1993 SB <P> creator <O> Argentines"}
+{"id": "train-05625-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-12523-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> Albuquerque, New Jersey <P> country <O> United States"}
+{"id": "train-02592-0", "raw_output": "<S> United States Air Force <P> battle <O> Korean War"}
+{"id": "train-07925-0", "raw_output": "<S> South Africa <P> leader <O> Cyril Ramaphosa <S> South Africa <P> leader <O> Jacob Zuma"}
+{"id": "train-05089-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-08185-1", "raw_output": "<S> California <P> gemstone <O> Benitoite <S> Allen Forrest <P> birthPlace <O> California"}
+{"id": "train-12605-2", "raw_output": "<S> Austria <P> country <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ariane 5 <P> birthPlace <O> Fort Campbell"}
+{"id": "train-05147-1", "raw_output": "<S> (29075) 1950 DA <P> birthDate <O> 1932-03-22 <S> (29075) 1950 DA <P> birthPlace <O> Nottingham"}
+{"id": "train-08322-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language"}
+{"id": "train-05031-1", "raw_output": "<S> Ariane 5 <P> birthPlace <O> Fortin, Illinois"}
+{"id": "train-02523-1", "raw_output": "<S> New Mexico House of Representatives <P> location <O> New Mexico"}
+{"id": "train-07840-2", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Argentines <P> country <O> Sri Lanka <S> Sri Lanka <P> governingBody <O> Gabriela Michetti"}
+{"id": "train-08178-0", "raw_output": "<S> Virginia <P> country <O> India <S> India <P> leader <O> T. S. Thakur"}
+{"id": "train-12509-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla <S> Abner (footballer) <P> birthPlace <O> Fortin, Connecticut, United States <S> Abner <P> status <O> Wärtsiläinet <S> Abner (footballer) <P> birthDate <O> 1996-05-30"}
+{"id": "train-02519-0", "raw_output": "<S> Fountain County, Indiana <P> largestCity <O> Albertdrodon"}
+{"id": "train-10533-1", "raw_output": "<S> Athens <P> leaderTitle <O> Prime Minister of Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> location <O> Azerbaijan <S> Baku Turkish Martyrs' Memorial <P> nativeName <O> Türk Şehitleri Anıtı <S> AIDAluna <P> status <O> In service"}
+{"id": "train-03146-0", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States"}
+{"id": "train-03136-0", "raw_output": "<S> American Locomotive Company <P> foundationPlace <O> 1800000000"}
+{"id": "train-08299-1", "raw_output": "<S> John van den Brom <P> completionDate <O> 1988-10-22"}
+{"id": "train-05034-0", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Ayam penyet <P> ingredient <O> Fried chicken"}
+{"id": "train-08365-2", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-05130-1", "raw_output": "<S> SEAT Ibiza <P> leader <O> Khalidedict's basketball"}
+{"id": "train-02457-0", "raw_output": "<S> Adam McQuaid <P> club <O> Boston Bruins"}
+{"id": "train-07797-2", "raw_output": "<S> S.p. Thakur <P> birthPlace <O> Germany <S> Walter Baade <P> almaMater <O> University of Göttingen"}
+{"id": "train-08382-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-02989-0", "raw_output": "<S> Indian Air Force <P> transportAircraft <O> Boeing C-17 Globemaster III"}
+{"id": "train-10347-2", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> ethnicGroup <O> Malaysian Malay <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-02394-0", "raw_output": "<S> Christian Burns <P> genre <O> Pop music"}
+{"id": "train-10385-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-08231-0", "raw_output": "<S> S. Thakur <P> numberOfEmployees <O> 29000 <S> A.S. Roma <P> location <O> Ireland"}
+{"id": "train-05633-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-10919-0", "raw_output": "<S> United Kingdom <P> leader <O> Elizabeth II <S> United Kingdom <P> language <O> English language <S> Baked Alaska <P> country <O> United Kingdom"}
+{"id": "train-03037-1", "raw_output": "<S> A.F.C. Fylde <P> season <O> 2014–15 North West Counties Football League"}
+{"id": "train-02566-1", "raw_output": "<S> United States House of Representatives <P> location <O> United States Capitol"}
+{"id": "train-07885-1", "raw_output": "<S> United States Air Force <P> battle <O> Korean War"}
+{"id": "train-02520-0", "raw_output": "<S> Attica, Indiana <P> country <O> United States"}
+{"id": "train-12568-2", "raw_output": "<S> United States <P> ethnicGroup <O> African-American <S> Albuquerque, New Mexico <P> isPartOf <O> New York <S> Adirondack Regional Airport <P> cityServed <O> Saranac Lake, New York"}
+{"id": "train-08344-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-02551-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-07766-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island <S> Adam McQuaid <P> club <O> Huiberts <S> Adam McQuaid <P> club <O> Huiberts"}
+{"id": "train-12502-1", "raw_output": "<S> (29075) 1950 DA <P> birthPlace <O> British Hong Kong <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> demonym <O> British people <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> language <O> Tamil language"}
+{"id": "train-05051-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain"}
+{"id": "train-10477-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque, New Mexico <P> isPartOf <O> New Mexico <S> New York City <P> country <O> United States"}
+{"id": "train-02595-1", "raw_output": "<S> Baked Alaska <P> country <O> France"}
+{"id": "train-05128-2", "raw_output": "<S> House of Representatives <P> birthPlace <O> Preußisch Oldendorf"}
+{"id": "train-05644-1", "raw_output": "<S> Bhajji <P> creator <O> Duncan Rouleau <S> Chinabank <P> nationality <O> Americans"}
+{"id": "train-05591-1", "raw_output": "<S> 888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888888"}
+{"id": "train-03145-2", "raw_output": "<S> New York <P> isPartOf <O> New York"}
+{"id": "train-05582-0", "raw_output": "<S> AIDAluna <P> maidenVoyage <O> 2009-03-22"}
+{"id": "train-07699-1", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> Sri Lanka"}
+{"id": "train-02567-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States"}
+{"id": "train-10549-0", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Argentina <P> leader <O> Juan Afara <S> Ayam penyet <P> country <O> Java"}
+{"id": "train-07681-2", "raw_output": "<S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, New Jersey <S> Buzz Aldrin <P> nationality <O> United States <S> Bolt (comicsCharacter) <P> creator <O> Dan Mishkin"}
+{"id": "train-05175-0", "raw_output": "<S> Argentina <P> officialLanguage <O> Spanish language"}
+{"id": "train-05161-0", "raw_output": "<S> New York <P> language <O> French language <S> Adirondack Regional Airport <P> birthPlace <O> New York"}
+{"id": "train-03143-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-07775-1", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> Greece"}
+{"id": "train-02424-1", "raw_output": "<S> Abel Hernández <P> club <O> Peñarol"}
+{"id": "train-02601-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-05522-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-02542-0", "raw_output": "<S> S.S.D."}
+{"id": "train-05248-0", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Poland"}
+{"id": "train-10925-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-10947-1", "raw_output": "<S> United States House of Representatives <P> location <O> United States <S> AIDAstella <P> operator <O> NASA"}
+{"id": "train-07836-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> 1955 Dodge <P> relatedMeanOfTransportation <O> Plymouth Plaza <S> Bandeja paisa <P> country <O> United States"}
+{"id": "train-02449-0", "raw_output": "<S> Adam McQuaid <P> birthDate <O> 2005-11-26"}
+{"id": "train-02498-0", "raw_output": "<S> British Hong Kong <P> representative <O> British Hong Kong"}
+{"id": "train-12559-0", "raw_output": "<S> Aleksey Chirikov (icebreaker) <P> status <O> Deceased <S> Aleksey Chirikov (icebreaker) <P> birthDate <O> 1932-03-15 <S> Aleksey Chirikov (icebreaker) <P> birthPlace <O> United States <S> Cleveland <P> almaMater <O> UT Austin, B.S. 1955"}
+{"id": "train-02396-0", "raw_output": "<S> Amatriciana sauce <P> birthDate <O> 1932-05-30"}
+{"id": "train-10867-2", "raw_output": "<S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> state <O> Eastern Province, Sri Lanka <S> Sri Lanka <P> areaTotal <O> 17.54 (square kilometres)"}
+{"id": "train-02612-1", "raw_output": "<S> Water (NRBQ band) <P> genre <O> Wärtsiläinet"}
+{"id": "train-12824-1", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-02444-2", "raw_output": "<S> United States Air Force <P> battle <O> 1986 United States bombing of Libya"}
+{"id": "train-03140-0", "raw_output": "<S> New York City <P> headquarter <O> New York"}
+{"id": "train-03027-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-02651-1", "raw_output": "<S> United States Air Force <P> battle <O> Operation Enduring Freedom"}
+{"id": "train-10370-1", "raw_output": "<S> Peñarol <P> country <O> Spain <S> Spain <P> leader <O> Felipe VI of Spain <S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> leaderTitle <O> Prime Minister of Spain"}
+{"id": "train-03060-0", "raw_output": "<S> A.S.D. Isidro Metapán <P> creator <O> Rutland Arms, Sri Lanka"}
+{"id": "train-05581-2", "raw_output": "<S> (29075) 1950 DA <P> rotationPeriod <O> 9.0 (kelvins)"}
+{"id": "train-02461-1", "raw_output": "<S> Adam McQuaid <P> award <O> Adam McQuaid"}
+{"id": "train-12738-0", "raw_output": "<S> United Kingdom <P> capital <O> London <S> United Kingdom <P> leader <O> Elizabeth II <S> Baked Alaska <P> country <O> United Kingdom"}
+{"id": "train-05138-0", "raw_output": "<S> London <P> leaderTitle <O> Parliament of the United States"}
+{"id": "train-05194-1", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> almaMater <O> UT Austin, B.S. 1955"}
+{"id": "train-12806-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-10411-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Charlottetown <S> Adam McQuaid <P> birthDate <O> 2005-11-26 <S> Adam McQuaid <P> birthYear <O> 2005"}
+{"id": "train-12499-0", "raw_output": "<S> almaMater <O> University of Texas at Austin <S> University of Texas at Austin <P> affiliation <O> University of Texas System <S> Ben Urich <P> creator <O> Dan Mishkin"}
+{"id": "train-02418-0", "raw_output": "<S> Abel Hernández <P> club <O> Peñarol"}
+{"id": "train-10323-1", "raw_output": "<S> Christian Burns <P> genre <O> House music <S> Andrew Rayel <P> birthPlace <O> Fort Campbell, M.S. 1955"}
+{"id": "train-05514-1", "raw_output": "<S> S.p.D. P. McManhattan) <P> location <O> São Paulo"}
+{"id": "train-05509-2", "raw_output": "<S> United States Air Force <P> battle <O> 1986 United States bombing of Libya"}
+{"id": "train-10911-0", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> capital <O> Washington, D.C."}
+{"id": "train-07788-1", "raw_output": "<S> Paulo Sousa <P> birthPlace <O> Preußisch Oldendorf <S> Walter Baade <P> nationality <O> Sri Lanka"}
+{"id": "train-05119-2", "raw_output": "<S> Athens <P> isPartOf <O> Summit County, Georgia"}
+{"id": "train-02661-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-10815-2", "raw_output": "<S> Sheldon Moldoff <P> nationality <O> Americans <S> Black Pirate <P> creator <O> Sheldon Moldoff <S> Sheldon Moldoff <P> award <O> Inkpot Award"}
+{"id": "train-03015-0", "raw_output": "<S> (29075) 1950 DA <P> density <O> 94.0 (kelvins)"}
+{"id": "train-10898-0", "raw_output": "<S> 14th New Jersey Volunteer Infantry Monument <P> country <O> United States <S> 14th New Jersey Volunteer Infantry Monument <P> category <O> Historic districts in the United States <S> 14th New Jersey Volunteer Infantry Monument <P> district <O> Monocacy National Battlefield <S> 14th New Jersey Volunteer Infantry Monument <P> owningOrganisation <O> National Park Service"}
+{"id": "train-05622-2", "raw_output": "<S> Brandon, B.S. Roma <P> manager <O> Bozefine Properties in the Battle of the Netherlands"}
+{"id": "train-12614-1", "raw_output": "<S> Argentina <P> language <O> Spanish language <S> Buzz Aldrin <P> birthPlace <O> Glen Ridge, New Jersey <S> Argentina <P> isPartOf <O> Essex County, Indiana"}
+{"id": "train-10876-0", "raw_output": "<S> School of Business and Social Sciences at the Aarhus University <P> city <O> Aarhus <S> European University Association <P> headquarter <O> Brussels <S> School of Business and Social Sciences at the Aarhus University <P> academicStaffSize <O> 737 <S> School of Business and Social Sciences at the Aarhus University <P> affiliation <O> European University Association <S> School of Business and Social Sciences at the Aarhus University <P> latinName <O> Universitas Aarhusiensis <S> School of Business and Social Sciences at the Aarhus University <P> country <O> Sri"}
+{"id": "train-02516-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans"}
+{"id": "train-10447-0", "raw_output": "<S> 110 Lydia <P> buildingStartDate <O> 30.0 (kelvins) <S> Aleksey Chirikov (icebreaker) <P> birthDate <O> 1996-03-15"}
+{"id": "train-07687-2", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> birthPlace <O> Sri Lanka"}
+{"id": "train-03071-0", "raw_output": "<S> S.S. Routefine, New Jersey <P> isPartOf <O> New wave music"}
+{"id": "train-10492-0", "raw_output": "<S> Argentina <P> leaderTitle <O> President of the United States <S> Baked Alaska <P> country <O> Argentina"}
+{"id": "train-05109-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Poland"}
+{"id": "train-10483-1", "raw_output": "<S> Argentina <P> leader <O> Gabriela Michetti <S> Argentina <P> demonym <O> Argentines <S> ARA Veinticinco de Mayo (V-2) <P> country <O> Argentina"}
+{"id": "train-10361-1", "raw_output": "<S> United States Air Force <P> leaderTitle <O> Vice President <S> Buzz Aldrin <P> location <O> United States <S> United States Air Force <P> leader <O> Joe Biden <S> Sri Lanka <P> ethnicGroup <O> Coloured"}
+{"id": "train-07901-2", "raw_output": "<S> Aaron Boogaard <P> manufacturer <O> American Locomotive Company <S> Aaron Boogaard <P> headquarter <O> General Dynamics F-16"}
+{"id": "train-07733-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Akron, Ohio <P> country <O> United States"}
+{"id": "train-10325-0", "raw_output": "<S> Christian Burns <P> genre <O> Pop music <S> Andrew Rayel <P> birthPlace <O> British Hong Kong"}
+{"id": "train-03041-0", "raw_output": "<S> A.S. Roma <P> bodyStyle <O> Coupé"}
+{"id": "train-10478-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Albuquerque City Council <P> isPartOf <O> New Mexico <S> New York City <P> isPartOf <O> Essex County, New Mexico <S> Adirondack Regional Airport <P> cityServed <O> Saranac Lake, New York"}
+{"id": "train-08308-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Adisham Hall <P> location <O> New York <S> Sri Lanka <P> largestCity <O> Newark, New York City"}
+{"id": "train-07879-2", "raw_output": "<S> Illinois <P> largestCity <O> Atlanta"}
+{"id": "train-12751-2", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-10449-2", "raw_output": "<S> London <P> leaderTitle <O> Parliament of the United States <S> Aleksey Chirikov (icebreaker) <P> status <O> Deceased <S> Aleksey Chirikov (icebreaker) <P> birthDate <O> 1932-03-15 <S> Aleksey Chirikov (icebreaker) <P> builder <O> Arctech Helsinki Shipyard"}
+{"id": "train-08309-1", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Elizabeth II"}
+{"id": "train-08235-2", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-12785-0", "raw_output": "<S> John van den Brom <P> birthPlace <O> Fortin, B.0 (millimetres) <S> John Madin <P> birthPlace <O> Tampere, Finland"}
+{"id": "train-10364-2", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Spain <P> language <O> Spanish language <S> Abel Hernández <P> club <O> Spanish language"}
+{"id": "train-12736-0", "raw_output": "<S> Virginia <P> country <O> Sri Lanka <S> Alan Shepard <P> almaMater <O> University of William Anders <P> timeInSpace <O> \"8820.0\"(minutes)"}
+{"id": "train-03005-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans"}
+{"id": "train-05556-0", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Native Americans in the United States"}
+{"id": "train-10334-2", "raw_output": "<S> Christian Burns <P> genre <O> Pop music <S> Andrew Rayel <P> birthPlace <O> Fort Campbell"}
+{"id": "train-12611-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> Alfred Garth Jones <P> nationality <O> United States <S> United States <P> demonym <O> Americans <S> United States <P> capital <O> Washington, D.C. <S> Adolfo Suárez Madrid–Barajas Airport <P> location <O> Lett"}
+{"id": "train-02591-0", "raw_output": "<S> Austria <P> leader <O> Susana Díaz"}
+{"id": "train-08281-0", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> 2.0 (kelvins)"}
+{"id": "train-02434-1", "raw_output": "<S> Akeem Dent <P> birthPlace <O> New York"}
+{"id": "train-10542-0", "raw_output": "<S> Austria <P> leader <O> Fuad Masum <S> (comicsCharacter) <P> creator <O> German language"}
+{"id": "train-10877-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> Dan Mishkin <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Ampara Hospital <P> dishVariation <O> Lemper"}
+{"id": "train-05189-1", "raw_output": "<S> Atlanta <P> isPartOf <O> Fulton County, Georgia <S> Atlanta <P> country <O> United States <S> Atlanta <P> isPartOf <O> Georgia (U.S. state)"}
+{"id": "train-10497-0", "raw_output": "<S> (19255) 1994 VK8 <P> deathPlace <O> California <S> (comicsCharacter) <P> birthPlace <O> Fortin, M.S. 1962"}
+{"id": "train-10794-0", "raw_output": "<S> (19255) 1994 VK8 <P> creator <O> Duncan Rouleau <S> Eastern Province, Sri Lanka <P> leader <O> Ranil Wickremesinghe <S> Sri Lanka <P> demonym <O> British Hong Kong"}
+{"id": "train-02540-0", "raw_output": "<S> Akeem Dent <P> birthYear <O> 1986"}
+{"id": "train-05543-2", "raw_output": "<S> Ireland <P> country <O> Republic of Ireland"}
+{"id": "train-07809-0", "raw_output": "<S> Alan B. Miller Hall <P> location <O> Virginia <S> Alan B. Miller Hall <P> owner <O> College of William & Mary"}
+{"id": "train-05588-2", "raw_output": "<S> 200 Public Square <P> location <O> Cleveland"}
+{"id": "train-12774-2", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-02419-2", "raw_output": "<S> Abel Hernández <P> country <O> Spain"}
+{"id": "train-02437-1", "raw_output": "<S> New York <P> isPartOf <O> New York"}
+{"id": "train-02395-2", "raw_output": "<S> Bhajji <P> related <O> T.D. FAS"}
+{"id": "train-12541-1", "raw_output": "<S> Athens <P> leaderTitle <O> Prime Minister of Azerbaijan <S> 250 Delaware Avenue <P> location <O> Sri Lanka <S> Sri Lanka <P> leader <O> Artur Rasizade <S> Sri Lanka <P> ethnicGroup <O> Native Americans in the Battle of Technology <S> Sri Lanka <P> capital <O> Sri Jayawardenepura Kotte"}
+{"id": "train-12514-0", "raw_output": "<S> Democratic Party (United States) <P> status <O> Deceased <S> Anderson (NRBQ band) <P> birthPlace <O> New York <S> New York <P> award <O> Eision, New York"}
+{"id": "train-03047-1", "raw_output": "<S> A.S. Roma <P> owner <O> AIDA Cruises"}
+{"id": "train-07694-0", "raw_output": "<S> Bhajji <P> country <O> Sri Lanka <S> Sri Lanka <P> currency <O> Sri Lankan rupee"}
+{"id": "train-12800-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States <S> United States <P> leader <O> Barack Obama"}
+{"id": "train-07918-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Poland <S> Adam McQuaid <P> ethnicGroup <O> British Arabs"}
+{"id": "train-12575-1", "raw_output": "<S> Costa Crociere <P> location <O> Sri Lanka <S> Sri Lanka <P> leader <O> Juan Afara <S> Sri Lanka <P> birthPlace <O> Fort Campbell"}
+{"id": "train-08275-0", "raw_output": "<S> (15788) 1993 SB <P> discoverer <O> Roque de los Muchachos Observatory"}
+{"id": "train-07837-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> 1955 Dodge <P> relatedMeanOfTransportation <O> MTU Friedrichshafen"}
+{"id": "train-05623-1", "raw_output": "<S> Brandon, New York <P> isPartOf <O> New wave music"}
+{"id": "train-02430-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-02994-1", "raw_output": "<S> (410777) 2009 FD <P> country <O> United States"}
+{"id": "train-02456-2", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-10848-1", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> ethnicGroup <O> Native Americans in the United States <S> Albuquerque, New Jersey <P> country <O> United States"}
+{"id": "train-07905-2", "raw_output": "<S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Twilight (band) <S> Aaron Turner <P> associatedBand/associatedMusicalArtist <O> Old Man Gloom <S> Aaron Turner <P> genre <O> Ambient music"}
+{"id": "train-05105-1", "raw_output": "<S> Adam McQuaid <P> birthPlace <O> Prince Edward Island"}
+{"id": "train-10934-2", "raw_output": "<S> United States <P> language <O> English language <S> United States <P> leaderTitle <O> President of the United States <S> United States <P> leader <O> Barack Obama <S> 250 Delaware Avenue <P> location <O> United States"}
+{"id": "train-10846-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-05059-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> Spain <S> Abel Hernández <P> club <O> Hull City A.S. Roma"}
+{"id": "train-10396-0", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans"}
+{"id": "train-08307-1", "raw_output": "<S> (15788) 1993 SB <P> creator <O> Dan Mishkin"}
+{"id": "train-05517-0", "raw_output": "<S> (66391) 1999 KW4 <P> creator <O> T. Seagle"}
+{"id": "train-10506-0", "raw_output": "<S> Alfred Garth Jones <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> Manchester <S> Alfred Garth Jones <P> birthPlace <O> United States"}
+{"id": "train-10445-1", "raw_output": "<S> Aleksey Chirikov (icebreaker) <P> builder <O> Finland <S> Aleksey Chirikov (icebreaker) <P> birthDate <O> 1932-03-15 <S> Aleksey Chirikov (icebreaker) <P> birthPlace <O> Windsor, Connecticut"}
+{"id": "train-02479-2", "raw_output": "<S> New Jersey <P> leaderTitle <O> Vice President"}
+{"id": "train-12500-2", "raw_output": "<S> Ayam penyet <P> region <O> Malaysia <S> Malaysia <P> largestCity <O> Chorizo <S> Ayam penyet <P> birthPlace <O> British Hong Kong"}
+{"id": "train-02502-0", "raw_output": "<S> Ampara Hospital <P> region <O> London"}
+{"id": "train-07893-0", "raw_output": "<S> Austria <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-12518-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> United States <P> demonym <O> Americans <S> Albuquerque, New Jersey <P> country <O> United States"}
+{"id": "train-08270-2", "raw_output": "<S> (29075) 1950 DA <P> rotationPeriod <O> 32.9"}
+{"id": "train-03175-1", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran"}
+{"id": "train-07895-0", "raw_output": "<S> Austria <P> leader <O> Boris Johnson"}
+{"id": "train-08214-2", "raw_output": "<S> (29075) 1950 DA <P> creator <O> J.0"}
+{"id": "train-05243-1", "raw_output": "<S> Netherlands <P> currency <O> Euro <S> Arròs negre <P> country <O> Spain"}
+{"id": "train-07811-2", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> birthPlace <O> British Hong Kong"}
+{"id": "train-05605-2", "raw_output": "<S> John Buscema <P> award <O> Inkpot Award"}
+{"id": "train-02445-2", "raw_output": "<S> Democratic Party (United States) <P> headquarter <O> South Capitol Street"}
+{"id": "train-08210-1", "raw_output": "<S> India <P> largestCity <O> T.0 (comicsCharacter) <S> AIDAstella <P> country <O> United States <S> A.S. Roma <P> numberOfEmployees <O> 8500"}
+{"id": "train-10514-0", "raw_output": "<S> Ben Urich <P> creator <O> Roger McKenzie (comic book writer) <S> University <P> birthYear <O> 1981 <S> Ben Urich <P> birthPlace <O> Anne, Texas <S> University of Texas at Austin <P> affiliation <O> European University Association <S> Ben Urich <P> headquarter <O> Kellite"}
+{"id": "train-05068-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-05592-0", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka"}
+{"id": "train-03040-0", "raw_output": "<S> A.S. Roma <P> ground <O> Stadio Olimpico"}
+{"id": "train-03054-0", "raw_output": "<S> A.S. Livorno Calcio <P> creator <O> Steve Davis (confectionery)"}
+{"id": "train-02429-0", "raw_output": "<S> Abner (footballer) <P> club <O> Real Madrid Castilla"}
+{"id": "train-02416-0", "raw_output": "<S> Abel Hernández <P> birthPlace <O> S.S. 1962"}
+{"id": "train-05636-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-10826-1", "raw_output": "<S> United States <P> ethnicGroup <O> Native Americans in the United States <S> A.S. Roma <P> leaderTitle <O> President of the United States <S> A.S. Roma <P> location <O> United States <S> AIDAluna <P> owner <O> Costa Crociere"}
+{"id": "train-02621-0", "raw_output": "<S> Juan Afara <P> award <O> Distinguished Service Medal (United States Navy)"}
+{"id": "train-02659-1", "raw_output": "<S> William Anders <P> location <O> Virginia <S> William Anders <P> deathPlace <O> California"}
+{"id": "train-08340-0", "raw_output": "<S> American Locomotive Company <P> country <O> United States <S> American Locomotive Company <P> isPartOf <O> Georgia (U.S. state)"}
+{"id": "train-08395-0", "raw_output": "<S> United States <P> leaderTitle <O> President of the United States <S> United States <P> ethnicGroup <O> Native Americans in the United States"}
+{"id": "train-12521-1", "raw_output": "<S> United States <P> ethnicGroup <O> African Americans <S> United States <P> demonym <O> Americans <S> Albuquerque, New Mexico <P> country <O> United States"}
+{"id": "train-03138-0", "raw_output": "<S> American submarine NR-1 <P> builder <O> General Dynamics Electric Boat"}
+{"id": "train-10828-2", "raw_output": "<S> United States <P> capital <O> Washington, D.C. <S> New Jersey <P> country <O> United States <S> United States <P> language <O> English language"}
+{"id": "train-12780-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> United States <P> capital <O> Washington, D.C. <S> United States <P> anthem <O> The Star-Spangled Banner"}
+{"id": "train-07780-0", "raw_output": "<S> Athens International Airport <P> cityServed <O> Athens <S> Athens <P> country <O> India <S> Athens <P> isPartOf <O> Georgia (U.S. state)"}
+{"id": "train-08401-1", "raw_output": "<S> John van den Brom <P> club <O> AFC Ajax <S> John Digweed <P> owner <O> Costa Crociere"}
+{"id": "train-10329-2", "raw_output": "<S> Netherlands <P> leader <O> Mark Sixma <S> University <P> country <O> India <S> Sri Lanka <P> leader <O> Mark Sixma"}
+{"id": "train-08158-2", "raw_output": "<S> Bhajji <P> related <O> Sri Lanka <S> Sri Lanka <P> leader <O> Ranil Wickremesinghe"}
+{"id": "train-03024-0", "raw_output": "<S> S. Thakur <P> keyPerson <O> CEO <S> (footballer) <P> club <O> C.D. FAS"}
+{"id": "train-02392-0", "raw_output": "<S> S.S. Roma <P> manager <O> Oliver Wyss <S> Rolando Maran <P> club <O> Netherlands national football team"}
+{"id": "train-10501-2", "raw_output": "<S> Alfred Garth Jones <P> birthPlace <O> North LaSalle <P> nationality <O> United States <S> Alfred Garth Jones <P> birthPlace <O> North Wall, Indiana"}
+{"id": "train-02977-0", "raw_output": "<S> (comicsCharacter) <P> creator <O> Karl Kesel"}
+{"id": "train-12558-2", "raw_output": "<S> William Anders <P> status <O> Retired <S> William Anders <P> deathPlace <O> California <S> William Anders <P> birthPlace <O> British Hong Kong <S> Apollo 8 <P> backupPilot <O> Buzz Aldrin <S> Apollo 11 <P> operator <O> NASA"}
+{"id": "train-05589-0", "raw_output": "<S> British Hong Kong <P> representative <O> Chris Patten"}
+{"id": "train-12748-0", "raw_output": "<S> United States <P> ethnicGroup <O> Asian Americans <S> United States <P> language <O> English language <S> Batchoy <P> country <O> United States"}
+{"id": "train-02401-0", "raw_output": "<S> (comicsCharacter) <P> region <O> Antioquia Department"}
+{"id": "train-08238-2", "raw_output": "<S> A.S. Roma <P> manager <O> Rolando Maran <S> Rolando Maran <P> club <O> 1.7 (litres)"}

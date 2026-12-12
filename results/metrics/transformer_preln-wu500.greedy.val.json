@@ -1,0 +1,455 @@
+{
+  "run": "transformer_preln-wu500.greedy",
+  "split": "val",
+  "evaluator": {
+    "version": "1.0",
+    "fingerprint": "73496addd0b52634"
+  },
+  "inputs": {
+    "pred": "transformer_preln-wu500.greedy.val.jsonl",
+    "pred_sha256": "c46cddaecf810d4cdd0d7e72277e4bbd2ca0d3975026d38ae11cc3eb51cf2d7f",
+    "gold": "val.jsonl",
+    "gold_sha256": "716a9a50950c857265a6399b1b8818d006c7464ccb1e35711a85150dcf29b22f",
+    "train": "train.jsonl",
+    "train_sha256": "4d0535dbc0cdb01ab06e30378349d40c5121e316be1fe42a2de1ec3ad9e2e679"
+  },
+  "missing_predictions": 0,
+  "n_texts": 4464,
+  "strict": {
+    "n_texts": 4464,
+    "micro_precision": 0.8981,
+    "micro_recall": 0.8776,
+    "micro_f1": 0.8877,
+    "macro_f1": 0.8755,
+    "exact_set_accuracy": 0.6138,
+    "unparseable_rate": 0.0011,
+    "tp": 11612,
+    "n_pred": 12929,
+    "n_gold": 13232,
+    "pred_triples_per_text": 2.8963,
+    "gold_triples_per_text": 2.9642,
+    "duplicate_pred_triples": 108
+  },
+  "lenient": {
+    "n_texts": 4464,
+    "micro_precision": 0.8984,
+    "micro_recall": 0.8778,
+    "micro_f1": 0.888,
+    "macro_f1": 0.8757,
+    "exact_set_accuracy": 0.6138,
+    "unparseable_rate": 0.0011,
+    "tp": 11615,
+    "n_pred": 12929,
+    "n_gold": 13232
+  },
+  "by_n_triples": {
+    "1": {
+      "n_texts": 961,
+      "micro_precision": 0.8223,
+      "micro_recall": 0.8522,
+      "micro_f1": 0.837,
+      "macro_f1": 0.8406,
+      "exact_set_accuracy": 0.8179,
+      "unparseable_rate": 0.0031,
+      "tp": 819,
+      "n_pred": 996,
+      "n_gold": 961
+    },
+    "2": {
+      "n_texts": 875,
+      "micro_precision": 0.8624,
+      "micro_recall": 0.8771,
+      "micro_f1": 0.8697,
+      "macro_f1": 0.8683,
+      "exact_set_accuracy": 0.6869,
+      "unparseable_rate": 0.0,
+      "tp": 1535,
+      "n_pred": 1780,
+      "n_gold": 1750
+    },
+    ">=3": {
+      "n_texts": 2628,
+      "micro_precision": 0.9118,
+      "micro_recall": 0.88,
+      "micro_f1": 0.8956,
+      "macro_f1": 0.8906,
+      "exact_set_accuracy": 0.5148,
+      "unparseable_rate": 0.0008,
+      "tp": 9258,
+      "n_pred": 10153,
+      "n_gold": 10521
+    }
+  },
+  "by_n_triples_fine": {
+    "1": {
+      "n_texts": 961,
+      "micro_precision": 0.8223,
+      "micro_recall": 0.8522,
+      "micro_f1": 0.837,
+      "macro_f1": 0.8406,
+      "exact_set_accuracy": 0.8179,
+      "unparseable_rate": 0.0031,
+      "tp": 819,
+      "n_pred": 996,
+      "n_gold": 961
+    },
+    "2": {
+      "n_texts": 875,
+      "micro_precision": 0.8624,
+      "micro_recall": 0.8771,
+      "micro_f1": 0.8697,
+      "macro_f1": 0.8683,
+      "exact_set_accuracy": 0.6869,
+      "unparseable_rate": 0.0,
+      "tp": 1535,
+      "n_pred": 1780,
+      "n_gold": 1750
+    },
+    "3": {
+      "n_texts": 952,
+      "micro_precision": 0.8921,
+      "micro_recall": 0.8687,
+      "micro_f1": 0.8803,
+      "macro_f1": 0.8775,
+      "exact_set_accuracy": 0.5788,
+      "unparseable_rate": 0.0011,
+      "tp": 2481,
+      "n_pred": 2781,
+      "n_gold": 2856
+    },
+    "4": {
+      "n_texts": 901,
+      "micro_precision": 0.9053,
+      "micro_recall": 0.886,
+      "micro_f1": 0.8955,
+      "macro_f1": 0.8934,
+      "exact_set_accuracy": 0.5105,
+      "unparseable_rate": 0.0011,
+      "tp": 3193,
+      "n_pred": 3527,
+      "n_gold": 3604
+    },
+    "5": {
+      "n_texts": 647,
+      "micro_precision": 0.9251,
+      "micro_recall": 0.8748,
+      "micro_f1": 0.8993,
+      "macro_f1": 0.8976,
+      "exact_set_accuracy": 0.4359,
+      "unparseable_rate": 0.0,
+      "tp": 2830,
+      "n_pred": 3059,
+      "n_gold": 3235
+    },
+    "6": {
+      "n_texts": 70,
+      "micro_precision": 0.9454,
+      "micro_recall": 0.9071,
+      "micro_f1": 0.9259,
+      "macro_f1": 0.9251,
+      "exact_set_accuracy": 0.4143,
+      "unparseable_rate": 0.0,
+      "tp": 381,
+      "n_pred": 403,
+      "n_gold": 420
+    },
+    "7": {
+      "n_texts": 58,
+      "micro_precision": 0.9739,
+      "micro_recall": 0.9187,
+      "micro_f1": 0.9455,
+      "macro_f1": 0.9427,
+      "exact_set_accuracy": 0.5345,
+      "unparseable_rate": 0.0,
+      "tp": 373,
+      "n_pred": 383,
+      "n_gold": 406
+    }
+  },
+  "by_seen_category": {
+    "seen": {
+      "n_texts": 4464,
+      "micro_precision": 0.8981,
+      "micro_recall": 0.8776,
+      "micro_f1": 0.8877,
+      "macro_f1": 0.8755,
+      "exact_set_accuracy": 0.6138,
+      "unparseable_rate": 0.0011,
+      "tp": 11612,
+      "n_pred": 12929,
+      "n_gold": 13232
+    }
+  },
+  "by_category": {
+    "Food": {
+      "n_texts": 455,
+      "micro_precision": 0.8782,
+      "micro_recall": 0.8577,
+      "micro_f1": 0.8678,
+      "macro_f1": 0.8592,
+      "exact_set_accuracy": 0.5934,
+      "unparseable_rate": 0.0,
+      "tp": 1175,
+      "n_pred": 1338,
+      "n_gold": 1370
+    },
+    "Artist": {
+      "n_texts": 433,
+      "micro_precision": 0.9263,
+      "micro_recall": 0.8921,
+      "micro_f1": 0.9089,
+      "macro_f1": 0.9101,
+      "exact_set_accuracy": 0.6744,
+      "unparseable_rate": 0.0,
+      "tp": 1182,
+      "n_pred": 1276,
+      "n_gold": 1325
+    },
+    "Politician": {
+      "n_texts": 412,
+      "micro_precision": 0.9135,
+      "micro_recall": 0.8886,
+      "micro_f1": 0.9009,
+      "macro_f1": 0.8947,
+      "exact_set_accuracy": 0.682,
+      "unparseable_rate": 0.0,
+      "tp": 1045,
+      "n_pred": 1144,
+      "n_gold": 1176
+    },
+    "MeanOfTransportation": {
+      "n_texts": 389,
+      "micro_precision": 0.8966,
+      "micro_recall": 0.8701,
+      "micro_f1": 0.8831,
+      "macro_f1": 0.8761,
+      "exact_set_accuracy": 0.5861,
+      "unparseable_rate": 0.0,
+      "tp": 971,
+      "n_pred": 1083,
+      "n_gold": 1116
+    },
+    "City": {
+      "n_texts": 367,
+      "micro_precision": 0.8418,
+      "micro_recall": 0.8161,
+      "micro_f1": 0.8288,
+      "macro_f1": 0.8042,
+      "exact_set_accuracy": 0.4632,
+      "unparseable_rate": 0.0,
+      "tp": 910,
+      "n_pred": 1081,
+      "n_gold": 1115
+    },
+    "Airport": {
+      "n_texts": 338,
+      "micro_precision": 0.9094,
+      "micro_recall": 0.8955,
+      "micro_f1": 0.9024,
+      "macro_f1": 0.8914,
+      "exact_set_accuracy": 0.6686,
+      "unparseable_rate": 0.0,
+      "tp": 883,
+      "n_pred": 971,
+      "n_gold": 986
+    },
+    "WrittenWork": {
+      "n_texts": 316,
+      "micro_precision": 0.9021,
+      "micro_recall": 0.8791,
+      "micro_f1": 0.8905,
+      "macro_f1": 0.8818,
+      "exact_set_accuracy": 0.6487,
+      "unparseable_rate": 0.0,
+      "tp": 756,
+      "n_pred": 838,
+      "n_gold": 860
+    },
+    "Athlete": {
+      "n_texts": 313,
+      "micro_precision": 0.8802,
+      "micro_recall": 0.8346,
+      "micro_f1": 0.8568,
+      "macro_f1": 0.8407,
+      "exact_set_accuracy": 0.5879,
+      "unparseable_rate": 0.016,
+      "tp": 676,
+      "n_pred": 768,
+      "n_gold": 810
+    },
+    "Building": {
+      "n_texts": 299,
+      "micro_precision": 0.8982,
+      "micro_recall": 0.8962,
+      "micro_f1": 0.8972,
+      "macro_f1": 0.9011,
+      "exact_set_accuracy": 0.6288,
+      "unparseable_rate": 0.0,
+      "tp": 812,
+      "n_pred": 904,
+      "n_gold": 906
+    },
+    "SportsTeam": {
+      "n_texts": 249,
+      "micro_precision": 0.8863,
+      "micro_recall": 0.8499,
+      "micro_f1": 0.8677,
+      "macro_f1": 0.8435,
+      "exact_set_accuracy": 0.5663,
+      "unparseable_rate": 0.0,
+      "tp": 538,
+      "n_pred": 607,
+      "n_gold": 633
+    },
+    "CelestialBody": {
+      "n_texts": 215,
+      "micro_precision": 0.9558,
+      "micro_recall": 0.9493,
+      "micro_f1": 0.9525,
+      "macro_f1": 0.9451,
+      "exact_set_accuracy": 0.8093,
+      "unparseable_rate": 0.0,
+      "tp": 562,
+      "n_pred": 588,
+      "n_gold": 592
+    },
+    "Astronaut": {
+      "n_texts": 187,
+      "micro_precision": 0.9227,
+      "micro_recall": 0.8964,
+      "micro_f1": 0.9093,
+      "macro_f1": 0.9042,
+      "exact_set_accuracy": 0.5134,
+      "unparseable_rate": 0.0,
+      "tp": 692,
+      "n_pred": 750,
+      "n_gold": 772
+    },
+    "Company": {
+      "n_texts": 155,
+      "micro_precision": 0.8032,
+      "micro_recall": 0.7995,
+      "micro_f1": 0.8014,
+      "macro_f1": 0.7672,
+      "exact_set_accuracy": 0.4129,
+      "unparseable_rate": 0.0,
+      "tp": 347,
+      "n_pred": 432,
+      "n_gold": 434
+    },
+    "University": {
+      "n_texts": 141,
+      "micro_precision": 0.9224,
+      "micro_recall": 0.9556,
+      "micro_f1": 0.9387,
+      "macro_f1": 0.9265,
+      "exact_set_accuracy": 0.5816,
+      "unparseable_rate": 0.0,
+      "tp": 559,
+      "n_pred": 606,
+      "n_gold": 585
+    },
+    "ComicsCharacter": {
+      "n_texts": 100,
+      "micro_precision": 0.8766,
+      "micro_recall": 0.8841,
+      "micro_f1": 0.8803,
+      "macro_f1": 0.8333,
+      "exact_set_accuracy": 0.67,
+      "unparseable_rate": 0.0,
+      "tp": 206,
+      "n_pred": 235,
+      "n_gold": 233
+    },
+    "Monument": {
+      "n_texts": 95,
+      "micro_precision": 0.9675,
+      "micro_recall": 0.9342,
+      "micro_f1": 0.9506,
+      "macro_f1": 0.9558,
+      "exact_set_accuracy": 0.7579,
+      "unparseable_rate": 0.0,
+      "tp": 298,
+      "n_pred": 308,
+      "n_gold": 319
+    }
+  },
+  "by_predicate_train_freq": {
+    "1-9": {
+      "precision": 0.9231,
+      "recall": 0.4286,
+      "f1": 0.5854,
+      "tp": 24,
+      "n_pred": 26,
+      "n_gold": 56
+    },
+    "10-99": {
+      "precision": 0.8795,
+      "recall": 0.8638,
+      "f1": 0.8716,
+      "tp": 774,
+      "n_pred": 880,
+      "n_gold": 896
+    },
+    "100-999": {
+      "precision": 0.9186,
+      "recall": 0.8944,
+      "f1": 0.9063,
+      "tp": 5301,
+      "n_pred": 5771,
+      "n_gold": 5927
+    },
+    ">=1000": {
+      "precision": 0.8818,
+      "recall": 0.8678,
+      "f1": 0.8747,
+      "tp": 5513,
+      "n_pred": 6252,
+      "n_gold": 6353
+    }
+  },
+  "by_triple_in_train": {
+    "seen": {
+      "precision": 0.913,
+      "recall": 0.8836,
+      "f1": 0.898,
+      "tp": 11603,
+      "n_pred": 12709,
+      "n_gold": 13132
+    },
+    "unseen": {
+      "precision": 0.0409,
+      "recall": 0.09,
+      "f1": 0.0562,
+      "tp": 9,
+      "n_pred": 220,
+      "n_gold": 100
+    }
+  },
+  "kg": {
+    "edges": {
+      "precision": 0.8768,
+      "recall": 0.9299,
+      "f1": 0.9025,
+      "tp": 2056,
+      "n_pred": 2345,
+      "n_gold": 2211
+    },
+    "nodes": {
+      "precision": 0.9431,
+      "recall": 0.9596,
+      "f1": 0.9513,
+      "tp": 1972,
+      "n_pred": 2091,
+      "n_gold": 2055
+    },
+    "predicates": {
+      "precision": 0.9791,
+      "recall": 0.969,
+      "f1": 0.974,
+      "tp": 281,
+      "n_pred": 287,
+      "n_gold": 290
+    }
+  }
+}

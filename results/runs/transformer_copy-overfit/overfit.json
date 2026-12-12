@@ -1,0 +1,105 @@
+{
+  "passed": false,
+  "n_examples": 64,
+  "steps": 300,
+  "lr": 0.0003,
+  "eval_nll": 0.08475,
+  "exact_string_matches": 48,
+  "no_eos": 0,
+  "micro_f1": 0.75,
+  "exact_set_accuracy": 0.75,
+  "time_s": 16.7,
+  "parameters": 48769345,
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "compute_capability": "12.0"
+  },
+  "date": "2026-12-12T00:30:28+07:00",
+  "curve": [
+    {
+      "step": 1,
+      "train_nll": 7.4189
+    },
+    {
+      "step": 25,
+      "train_nll": 2.9837
+    },
+    {
+      "step": 50,
+      "train_nll": 1.4407
+    },
+    {
+      "step": 75,
+      "train_nll": 0.7888
+    },
+    {
+      "step": 100,
+      "train_nll": 0.4992
+    },
+    {
+      "step": 125,
+      "train_nll": 0.2658
+    },
+    {
+      "step": 150,
+      "train_nll": 0.1426
+    },
+    {
+      "step": 175,
+      "train_nll": 0.2808
+    },
+    {
+      "step": 200,
+      "train_nll": 0.1278
+    },
+    {
+      "step": 225,
+      "train_nll": 0.1115
+    },
+    {
+      "step": 250,
+      "train_nll": 0.1337
+    },
+    {
+      "step": 275,
+      "train_nll": 0.0661
+    },
+    {
+      "step": 300,
+      "train_nll": 0.1377
+    }
+  ],
+  "failures": [
+    {
+      "id": "train-00004-0",
+      "target": "<S> Aarhus Airport <P> operatingOrganisation <O> Aarhus Lufthavn A/S",
+      "output": "<S> Aarhus Airport <P> operatingOrganisation <O> Aarhus Lufthavn Lufthavn AS"
+    },
+    {
+      "id": "train-00004-1",
+      "target": "<S> Aarhus Airport <P> operatingOrganisation <O> Aarhus Lufthavn A/S",
+      "output": "<S> Aarhus Airport <P> operatingOrganisation <O> Aarhus Lufthavn Lufthavn AS"
+    },
+    {
+      "id": "train-00008-0",
+      "target": "<S> Aarhus Airport <P> runwayName <O> 10L/28R",
+      "output": "<S> Aarhus Airport <P> runwayName <O> 10LL/R"
+    },
+    {
+      "id": "train-00008-1",
+      "target": "<S> Aarhus Airport <P> runwayName <O> 10L/28R",
+      "output": "<S> Aarhus Airport <P> runwayName <O> 10LL/R"
+    },
+    {
+      "id": "train-00008-2",
+      "target": "<S> Aarhus Airport <P> runwayName <O> 10L/28R",
+      "output": "<S> Aarhus Airport <P> runwayName <O> 10LL/R"
+    }
+  ]
+}
