@@ -1,0 +1,29 @@
+# Notebook C, safe run: does a bigger encoder-decoder help? Flan-T5-xl (2.85B parameters, < 6B) with LoRA.
+# Same data, format, epochs and eval ids as a2_flan_t5_large_full, so the two rows compare directly
+# (what changes: model size AND full -> LoRA; the A3 pair shows the effect of LoRA alone on Qwen3-1.7B).
+# Full fine-tuning of xl needs ~16 bytes/parameter = 46 GB before activations: LoRA keeps it simple.
+# LoRA on every attention AND feed-forward projection of T5 (q, k, v, o, wi_0, wi_1, wo), like the Qwen LoRA runs
+# (the default target list would only take q, k, v, o for T5).
+# lr 5e-4: LoRA on T5 is usually trained with a larger lr than on decoder LLMs (choice, not tuned here).
+exp: c_flan_t5_xl_lora
+model: google/flan-t5-xl
+method: lora
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_targets: [q, k, v, o, wi_0, wi_1, wo]
+format: gem
+sep: " || "
+train_split: fit
+epochs: 2
+eval_every_epoch: true
+batch_size: 16
+lr: 5.0e-4
+max_minutes: 45
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 96
+max_new_tokens: 288
+output_dir: outputs/c_flan_t5_xl_lora
+results_file: outputs/notebook_C_results.json
+save_model: true

@@ -1,0 +1,19 @@
+# A2 (ADR-003): Qwen2.5-1.5B. The Instruct checkpoint is used so that it is chat-tuned like
+# Qwen3-1.7B (same 1.54B parameters and license as the base checkpoint, HF API 2026-11-15).
+# Base checkpoint instead: --set model=Qwen/Qwen2.5-1.5B
+exp: a2_qwen2.5_1.5b_full
+model: Qwen/Qwen2.5-1.5B-Instruct
+method: full
+format: gem
+train_split: fit
+epochs: 2
+eval_every_epoch: true
+batch_size: 16
+lr: 2.0e-5
+max_minutes: 22                  # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 224
+output_dir: outputs/a2_qwen2.5_1.5b_full
+results_file: outputs/notebook_A_results.json

@@ -1,0 +1,19 @@
+# A2 (ADR-003) model choice, and the "full fine-tuning" arm of A3.
+# Trains on the fit part of train (val-hard categories removed), scores val and val-hard after each epoch.
+exp: a2_qwen3_1.7b_full
+model: Qwen/Qwen3-1.7B          # 2.03B parameters (HF API), apache-2.0
+method: full
+format: gem
+enable_thinking: false           # prompt ends with an empty <think></think> block; the answer follows
+train_split: fit
+epochs: 2
+eval_every_epoch: true           # val/val-hard after epoch 1 and 2: shows whether more epochs still help
+batch_size: 16
+lr: 2.0e-5
+max_minutes: 25                  # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 224
+output_dir: outputs/a2_qwen3_1.7b_full
+results_file: outputs/notebook_A_results.json

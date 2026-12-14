@@ -1,0 +1,15 @@
+# Data (WebNLG is cc-by-nc-sa-4.0: never commit it) and run artefacts
+/data/
+*.parquet
+checkpoints/
+outputs/
+runs/
+wandb/
+/dist/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/

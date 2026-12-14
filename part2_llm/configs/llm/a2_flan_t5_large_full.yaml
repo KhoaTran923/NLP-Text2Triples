@@ -1,0 +1,23 @@
+# A2 (ADR-003): Flan-T5-large, the encoder-decoder candidate.
+# The T5 vocabulary has no newline, "{", "}" or "<": only the gem format with the " || " separator works.
+# 4.6% of the train answers contain a character T5 cannot write at all, such as the a-tilde of
+# Sao_Jose_dos_Pinhais (measured on all 35,426 train samples, 2026-11-16). Those triples can never be
+# matched, which caps the F1 of T5.
+# Longest answer incl. EOS with the T5 tokenizer: 249 tokens (train+val), hence max_new_tokens=288.
+exp: a2_flan_t5_large_full
+model: google/flan-t5-large      # 0.78B parameters (HF API), apache-2.0
+method: full
+format: gem
+sep: " || "
+train_split: fit
+epochs: 2
+eval_every_epoch: true
+batch_size: 16
+lr: 1.0e-4
+max_minutes: 18                  # cap on the training time
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 288
+output_dir: outputs/a2_flan_t5_large_full
+results_file: outputs/notebook_A_results.json

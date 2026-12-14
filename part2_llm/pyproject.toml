@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kgt"
+version = "0.1.0"
+description = "Text-to-Triples on WebNLG (GEM/web_nlg), task 2: supervised fine-tuning of a pretrained LLM (< 6B)"
+requires-python = ">=3.10"
+# Core = data loading, metric, consensus voting, entity swap, KG merge: no torch needed.
+dependencies = ["pandas", "pyarrow"]
+
+[project.optional-dependencies]
+# torch comes preinstalled on Colab / GPU images; elsewhere install the build that matches your CUDA (or CPU).
+llm = ["torch>=2.3", "transformers>=4.51", "peft>=0.14", "accelerate", "pyyaml", "sentencepiece", "protobuf"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

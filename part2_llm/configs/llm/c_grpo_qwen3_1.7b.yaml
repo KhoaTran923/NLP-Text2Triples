@@ -1,0 +1,53 @@
+# C: GRPO (RL on the per-sample triple F1, no thinking) on top of the SFT LoRA adapter of Qwen3-1.7B.
+#   1. SFT first, into the folder named by init_adapter (same recipe as A3):
+#        python -m kgt.llm.sft --config configs/llm/a3_qwen3_1.7b_lora.yaml \
+#            --set exp=c_sft_qwen3_1.7b_lora output_dir=outputs/c_sft_qwen3_1.7b_lora results_file=outputs/notebook_C_results.json
+#   2. python -m kgt.llm.grpo --config configs/llm/c_grpo_qwen3_1.7b.yaml
+# Step 0 of the GRPO run re-scores the SFT adapter (same code, same 1000 + 1000 sample ids): its numbers must
+# equal the SFT run's, and it is the baseline every later step is compared with.
+exp: c_grpo_qwen3_1.7b
+model: Qwen/Qwen3-1.7B
+method: lora
+init_adapter: outputs/c_sft_qwen3_1.7b_lora/adapter   # trained further by RL (rank/alpha come from this folder)
+
+# Prompt = the SFT prompt (the policy must see the distribution it was trained on).
+format: gem
+enable_thinking: false
+train_split: fit                 # RL prompts come from fit only: the val-hard categories stay unseen
+
+# Rollouts: 16 prompts x 8 sampled answers = 128 sequences per step.
+steps: 300
+prompts_per_step: 16
+group_size: 8
+screen_samples: 4000             # greedy pass over 4000 fit prompts (~2 min) to find the ones not yet solved ...
+hard_fraction: 0.5               # ... and draw half of every step's prompts from them
+
+# Update.
+# Learning rate. SFT used 2e-4 for the same LoRA matrices, but with a clean target for every token.
+# A policy gradient is far noisier, and Adam turns even pure noise into steps of size lr per weight,
+# so RL uses a much smaller rate: the GRPO paper (Shao et al. 2024, section 4.2) trains all weights
+# with 1e-6. LoRA runs usually take ~10x the full fine-tuning rate (here: SFT 2e-4 LoRA vs 2e-5 full),
+# which gives 1e-5. Over 300 steps a weight can then move by at most 3e-3. Being wrong is cheap in one
+# direction only: the best step on val is kept and step 0 (the SFT model) is one of the candidates.
+# No movement at all (val flat, reward flat)  -> try lr=2e-5 or 3e-5.
+# val drops at step 50 already                -> try lr=5e-6 and/or kl_beta=0.02.
+lr: 1.0e-5
+warmup_steps: 10
+max_grad_norm: 1.0
+kl_beta: 0.0                     # > 0 (e.g. 0.02): KL penalty to the SFT policy; costs one more forward pass
+update_tokens: 4096              # padded tokens per backward micro-batch; estimated peak ~22 GB of GPU memory
+
+# Evaluation: greedy, identical to A3 (same ids), at step 0, every 50 steps and at the end.
+eval_every: 50
+eval_sets: [val, val_hard]       # the first one (val) selects the reported/saved step; val_hard is only read
+eval_samples: 1000
+gen_batch_size: 128
+max_new_tokens: 224
+
+# max_minutes counts rollouts + updates only (as in SFT); evaluations come on top.
+max_minutes: 45
+log_every: 10
+
+output_dir: outputs/c_grpo_qwen3_1.7b
+results_file: outputs/notebook_C_results.json
+save_model: true                 # adapter of the best step on val -> <output_dir>/adapter

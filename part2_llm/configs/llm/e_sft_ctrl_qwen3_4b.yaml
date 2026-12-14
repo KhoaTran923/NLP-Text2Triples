@@ -1,0 +1,34 @@
+# E control: continued SFT from the same Qwen3-4B LoRA adapter for the same number of
+# prompt updates as GRPO v2 (~4,800 samples = 300 steps x batch_size 16), to verify that
+# any gain of e_grpo_v2_qwen3_4b.yaml comes from RL rather than extra gradient steps.
+# Note: this matches the planned number of prompts, not GPU time (GRPO takes ~17x longer
+# and stopped at 158/300 steps), so it cannot rule out a benefit of extra compute in general.
+exp: e_sft_ctrl_qwen3_4b
+model: Qwen/Qwen3-4B
+method: lora
+adapter: outputs/a2_qwen3_4b_lora/adapter  # fit-trained SFT adapter (override via --set adapter=...)
+
+# Prompt and evaluation match a2_qwen3_4b_lora.yaml and e_grpo_v2_qwen3_4b.yaml.
+format: gem
+enable_thinking: false
+train_split: fit
+max_train_samples: 4800
+
+epochs: 1
+batch_size: 16
+grad_accum: 1
+lr: 1.0e-5
+warmup_ratio: 0.05
+max_grad_norm: 1.0
+eval_every_epoch: false
+
+eval_sets: [val, val_hard]
+eval_samples: 1000
+gen_batch_size: 96
+max_new_tokens: 224
+
+max_minutes: 30
+log_every: 20
+output_dir: outputs/e_sft_ctrl_qwen3_4b
+results_file: outputs/notebook_E_results.json
+save_model: true

@@ -1,0 +1,3 @@
+# Core (data loading, metric, consensus voting, entity swap, KG merge). No torch needed.
+pandas
+pyarrow
