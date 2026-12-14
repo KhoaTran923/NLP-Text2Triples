@@ -154,7 +154,7 @@ def _score_with_breakdown(
     train_categories: Sequence[str] | set[str] | None = None,
     quotes: str = "strip",
 ) -> dict[str, Any]:
-    """Compute corpus metrics and R-14 breakdowns via ``kgt.eval``."""
+    """Compute corpus metrics and breakdowns (by size, category, seen/unseen) via ``kgt.eval``."""
     metrics: dict[str, Any] = dict(score(golds, preds, quotes=quotes))
     metrics["micro_f1_strict_raw"] = score(golds, preds, quotes="keep")["micro_f1"]
     bd: dict[str, Any] = {
@@ -236,7 +236,7 @@ def evaluate_consensus_records(
     seed:
         Random seed for paired bootstrap.
     train_categories:
-        Optional set/sequence of training categories to enable ``by_seen_unseen`` R-14 breakdown.
+        Optional set/sequence of training categories to enable ``by_seen_unseen`` breakdown.
     quotes:
         Quote normalization policy forwarded to ``kgt.eval`` and ``kgt.consensus``.
     return_predictions:

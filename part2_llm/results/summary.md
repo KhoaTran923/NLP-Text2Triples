@@ -8,7 +8,7 @@ std là **độ lệch chuẩn mẫu** (ddof = 1) qua 3 seed `{13, 2, 3}`. Metri
 - Test: GEM `web_nlg` (en) test, `n = 5,150` văn bản (1,779 triple set, 16,440 triple vàng). `seen = 2,789`
   văn bản thuộc 16 category có trong train; `unseen = 2,361` văn bản thuộc 3 category không có trong train
   (MusicalWork 838, Film 779, Scientist 744).
-- Test chỉ chạy **một lần** (Notebook T, 2026-12-04), với ngưỡng vote `τ = 0.625` đã khoá trên val từ trước.
+- Test GEM chỉ chạy **một lần** (Notebook T, 2026-12-04), với ngưỡng vote `τ = 0.625` đã khoá trên val từ trước.
 - Val: toàn bộ validation chính thức, `n = 4,464`.
 - File số liệu đi kèm: [`metrics/`](metrics/) (JSON kết quả của các run) và [`predictions/`](predictions/) (dự đoán test của 6
   run Qwen3-4B).
@@ -124,7 +124,7 @@ chưa đo lại theo cụm.
   RL, chưa xác nhận tính cần thiết hoặc tương tác RL × EntitySwap (cả hai ablation chỉ có 1 seed).
 - **Consensus > greedy** cho cả hai backbone, 3/3 seed (GRPO p = 0.002, SFT p = 0.006). Đổi lại, Consensus tốn
   khoảng **8× suy luận** (K = 8 mẫu), macro-F1 chỉ tăng +0.0030 (GRPO) / +0.0026 (SFT), và **exact-set giảm** ở
-  3/3 seed với GRPO (−0.0039 / −0.0033 / −0.0029). Không thể viết "Consensus thắng trên mọi metric".
+  3/3 seed với GRPO (−0.0039 / −0.0033 / −0.0029). Vì vậy Consensus không tốt hơn trên mọi metric (xem thêm §9).
 - **GRPO × Consensus bổ trợ nhưng sub-additive**: Consensus tăng +0.0344 trên SFT nhưng chỉ +0.0265 trên GRPO;
   tương tác = −0.0079 (theo seed −0.0108 / −0.0064 / −0.0064). Phần lợi của hai kỹ thuật chồng lên nhau một phần.
 - Khoảng cách seen/unseen rất lớn (0.82 vs 0.36): mô hình chủ yếu mạnh ở category đã thấy; khó khăn chính còn lại
@@ -132,7 +132,7 @@ chưa đo lại theo cụm.
 
 ## 4. Thí nghiệm sau khi khoá test (†) — **chỉ val, không thay mô hình chính**
 
-Notebook I chạy **sau** lần test duy nhất, được đăng ký trước, chỉ chấm `val` (1,000 văn bản, `eval_seed 0`, **khác**
+Notebook I chạy **sau** lần test duy nhất, với quy tắc quyết định ghi trước khi chạy, chỉ chấm `val` (1,000 văn bản, `eval_seed 0`, **khác**
 tập 4,464 ở mục 2) và `val_hard`. Recipe a2 trên `fit` (LoRA r16 α32, lr 2e-4, batch 16, 2 epoch); so sánh bằng
 greedy đo cùng đường `eval_consensus` với i0 (adapter a2). Lần 1: seed 13; lần 2: seed 2 và 3 cho cả hai cánh của i1.
 
@@ -142,7 +142,7 @@ greedy đo cùng đường `eval_consensus` với i0 (adapter a2). Lần 1: seed
 | Qwen3-4B-Instruct-2507, cùng recipe | `i1_*`, `i1c_*` (lần 1); `i1b_*`, `i1bc_*` (lần 2) | val_hard +0.0231 / +0.0275 / +0.0421 → **+0.0309 ± 0.0100, 3/3 seed, p = 0.033**; val +0.0059 ± 0.0038, p = 0.117 |
 | 5-shot, không train (n = 300) | `i3_probe_qwen3_4b_5shot`, `i3_probe_qwen3_4b_instruct2507_5shot` | val 0.3062 / 0.2986, val_hard 0.2748 / 0.2731: không có dấu hiệu đã thuộc WebNLG |
 
-Theo quy tắc đăng ký trước, **Instruct-2507 tốt hơn trên val_hard**. Đây là bằng chứng val thu được sau khi khoá
+Theo quy tắc đặt trước, **Instruct-2507 tốt hơn trên val_hard**. Đây là bằng chứng val thu được sau khi khoá
 test; mô hình chính **không** đổi vì không còn test sạch để chấm lại. Số greedy cùng đường nằm ở
 `metrics/i*/consensus_summary.json` (khoá `splits.<split>.greedy`); số vote và SFT của từng run `i*` ở
 [`metrics/registry_part2.csv`](metrics/registry_part2.csv).
@@ -200,3 +200,37 @@ cho ra số trong bảng.
 - **Consensus trên val:** `best_tau` được chọn trên chính dữ liệu đang chấm, nên số Consensus trên val là giá trị tốt
   nhất trên lưới τ (lạc quan nhẹ). Test chỉ dùng τ = 0.625 khoá trước.
 - **Tái lập:** base model không ghim revision (xem README, mục Cài đặt).
+
+## 9. Test Text-to-RDF chính thức WebNLG+ 2020 (đánh giá bổ sung)
+
+Cùng 6 adapter ở mục 1, giữ nguyên K = 8, T, top-p, τ = 0.625 và prompt, chấm trên test Text-to-RDF chính thức
+WebNLG+ 2020 (2,155 văn bản; 606 Seen, 457 Unseen Entities, 1,092 Unseen Categories; gần như không trùng test GEM:
+27/745 triple set) bằng script đánh giá chính thức (`WebNLG/WebNLG-Text-to-triples`, commit `6a40950`). Chạy một
+lần trên A100-80GB (4.6 giờ cho 6 run × greedy/Consensus và phần chấm điểm). Số liệu đầy đủ (Strict / Partial /
+Ent_type, P / R, từng seed): [`metrics/official2020_test_summary.json`](metrics/official2020_test_summary.json).
+
+Exact F1 của script chính thức là metric **theo phần tử** (subject / predicate / object được ghép cặp và chấm riêng),
+không so trực tiếp với micro-F1 triple đầy đủ ở mục 1. Script xử lý dấu `"` không đối xứng giữa dự đoán và gold, nên
+báo hai cách xuất: bỏ dấu `"` khỏi output (cách chính; gold làm dự đoán đạt 0.9997) và giữ nguyên output (gold đạt
+0.9774).
+
+| Cấu hình (3 seed) | Exact F1, bỏ `"` | Seen | Unseen Ent. | Unseen Cat. | Exact F1, giữ `"` | Micro-F1 `kgt.eval` |
+|---|---:|---:|---:|---:|---:|---:|
+| **GRPO v2 + Consensus** (mô hình chính) | **0.7392 ± 0.0032** | 0.9297 ± 0.0036 | 0.7607 ± 0.0051 | 0.5821 ± 0.0073 | 0.7150 ± 0.0027 | **0.6296 ± 0.0070** |
+| GRPO v2 greedy (*) | **0.7583 ± 0.0043** | 0.9315 ± 0.0027 | 0.7924 ± 0.0075 | 0.6142 ± 0.0080 | 0.7337 ± 0.0038 | 0.6064 ± 0.0098 |
+| SFT + Consensus | 0.7113 ± 0.0091 | 0.9284 ± 0.0034 | 0.6948 ± 0.0202 | 0.5518 ± 0.0098 | 0.6870 ± 0.0093 | 0.5934 ± 0.0051 |
+| SFT greedy (*) | 0.7307 ± 0.0070 | 0.9248 ± 0.0068 | 0.7507 ± 0.0053 | 0.5813 ± 0.0123 | 0.7061 ± 0.0065 | 0.5631 ± 0.0089 |
+
+Cách đọc:
+- **GRPO v2 > SFT** cũng đúng trên test này: GRPO+Cons − SFT+Cons = +0.0307 / +0.0198 / +0.0332 (s2 / s3 / s13).
+- **Consensus thấp hơn greedy trên Exact F1** ở 3/3 seed cho cả hai mô hình (s2 / s3 / s13: GRPO −0.0214 / −0.0141 / −0.0218;
+  SFT −0.0263 / −0.0112 / −0.0209), trong khi micro-F1 triple đầy đủ vẫn tăng (+0.018 đến +0.034). Consensus sinh ít
+  triple hơn (6,181–6,488 so với 6,945 triple vàng; greedy 7,086–7,284). Giả thuyết: triple bị bỏ được 0 điểm,
+  còn triple gần đúng (đúng subject/object, sai predicate) vẫn được điểm một phần trên metric phần tử, nên bộ lọc
+  thiên về precision bị phạt. Kết luận về Consensus vì vậy phụ thuộc metric; mô hình chính không đổi.
+- Unseen Categories (0.58) vẫn là phần yếu nhất, cùng xu hướng với test GEM.
+
+(*) Ở greedy seed 2, script chính thức không chạy xong trên file full và Unseen Entities: một văn bản có 13 (GRPO) /
+19 (SFT) triple dự đoán làm bước duyệt mọi hoán vị bùng nổ. 8 file điểm này được chấm bằng cùng script, chỉ thay bước
+duyệt hoán vị bằng cách tìm tương đương (bỏ các hoán vị trùng nhau của phần đệm); cách này cho kết quả trùng khớp với
+script gốc trên 96 file điểm còn lại.

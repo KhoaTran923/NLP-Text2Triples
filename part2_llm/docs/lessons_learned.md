@@ -52,10 +52,10 @@ không sửa được loại lỗi này; chỉ đổi model/huấn luyện mới
 
 ## 4. Bài học về phương pháp
 
-- **Đăng ký trước (pre-registration).** Ngưỡng τ, quy tắc đổi τ, cổng GO của Notebook I và quy tắc "Instruct-2507
+- **Đăng ký trước (pre-registration).** Ngưỡng τ, quy tắc đổi τ, điều kiện để chạy Notebook I và quy tắc "Instruct-2507
   tốt hơn" đều được ghi **trước khi chạy**. Nhờ vậy kết quả âm (τ = 0.750 không đạt) và kết quả dương sau khoá test
   (Instruct-2507) đều được báo cáo đúng, không phải chọn lọc sau khi thấy số.
-- **Không nhìn test.** Test chạy đúng một lần với cấu hình đã khoá. Mọi ý tưởng nảy ra sau đó (sửa ngoặc DBpedia ở
+- **Không nhìn test.** Test GEM chạy đúng một lần với cấu hình đã khoá. Mọi ý tưởng nảy ra sau đó (sửa ngoặc DBpedia ở
   subject, đổi chuẩn hoá metric, model mới) đều không được chấm trên test; ý tưởng nào có động cơ từ việc đã thấy
   test (ví dụ subject có ngoặc chiếm 58% ở MusicalWork) thì bị loại vì không có dev sạch để kiểm.
 - **Đủ seed.** Một seed chỉ để thăm dò: các ablation 1 seed ở mục 1 chỉ được viết là "không có ý nghĩa"/"gợi ý",

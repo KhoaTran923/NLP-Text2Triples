@@ -170,8 +170,9 @@ mức từng triple, gần với góc nhìn MBR (Bertsch et al. 2023).
 
 ## 6. Protocol thực nghiệm
 
-1. **Chọn trên val, test chạy đúng một lần.** Backbone, checkpoint, recipe GRPO và τ đều chốt trên `val`/`val_hard`.
-   Notebook T chạy test một lần (2026-12-04) với `--taus 0.625` đơn trị, không quét τ trên test.
+1. **Chọn trên val, test GEM chạy đúng một lần.** Backbone, checkpoint, recipe GRPO và τ đều chốt trên `val`/`val_hard`.
+   Notebook T chạy test một lần (2026-12-04) với `--taus 0.625` đơn trị, không quét τ trên test. Đánh giá bổ sung trên test chính thức WebNLG+ 2020
+   (`results/summary.md` §9) dùng nguyên cấu hình đã khoá và không dùng để chọn lại mô hình.
 2. **3 seed** {13, 2, 3} cho mọi so sánh dùng để kết luận "tốt hơn"; báo cáo mean ± std (độ lệch chuẩn mẫu).
 3. **Kiểm định:** paired t theo seed (df = 2) cho kết luận cấp cấu hình; paired bootstrap theo văn bản (2,000 lần)
    cho CI 95% của từng seed. **`win` của bootstrap không phải p-value**: nó là tỉ lệ lần resample mà A > B.

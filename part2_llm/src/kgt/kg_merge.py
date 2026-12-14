@@ -1,4 +1,4 @@
-"""Knowledge Graph merging, canonicalization, statistics, and export (requirement R-15).
+"""Knowledge Graph merging, canonicalization, statistics, and export.
 
     python -m kgt.kg_merge --input results/predictions/t1_grpo_v2_full_s13_test.jsonl.gz --out outputs/kg
     python -m kgt.kg_merge --input outputs/exp/predictions_val.jsonl --field pred --out outputs/exp/kg
@@ -367,7 +367,7 @@ def export_all(kg: Mapping[str, Any], out_dir: str | Path) -> dict[str, Path]:
 # --------------------------------------------------------------------------- #
 def main(argv: Sequence[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="Merge predicted triples from multiple texts into a canonical Knowledge Graph (R-15)."
+        description="Merge predicted triples from multiple texts into a canonical Knowledge Graph."
     )
     parser.add_argument("--input", required=True, help="Input predictions JSONL file (plain or .gz)")
     parser.add_argument("--out", required=True, help="Output directory for kg.json, kg.graphml, kg.dot")

@@ -23,10 +23,15 @@ Micro-F1 full triple chấm bằng `kgt.eval` (`quotes="strip"`, chuẩn hoá ki
 (strict) của nhóm cho số thấp hơn khoảng 0.005 (val) / 0.012 (val_hard) trên cùng dự đoán; xem
 [`docs/scorer_crosscheck.md`](docs/scorer_crosscheck.md).
 
-Test chạy đúng **một lần** với cấu hình đã khoá trên val. GRPO v2 và Consensus đều tốt hơn ở 3/3 seed (paired t
+Test GEM chạy đúng **một lần** với cấu hình đã khoá trên val. GRPO v2 và Consensus đều tốt hơn ở 3/3 seed (paired t
 theo seed: GRPO > SFT (greedy) p = 0.025; Consensus > greedy p = 0.002 với GRPO, p = 0.006 với SFT), nhưng gộp
 lại thì **sub-additive**. Bảng đầy đủ (precision/recall, macro-F1, exact-set, theo số triple và category unseen, val,
 kiểm định, thời gian GPU, thí nghiệm sau khoá test †) ở [`results/summary.md`](results/summary.md).
+
+**Test Text-to-RDF chính thức WebNLG+ 2020** (2,155 văn bản, khác test GEM; script chấm chính thức, giữ nguyên
+adapter, K, τ và prompt): GRPO v2 + Consensus đạt Exact F1 (metric theo phần tử) **0.7392 ± 0.0032**, GRPO v2
+greedy 0.7583 ± 0.0043. Trên metric này Consensus thấp hơn greedy, ngược với micro-F1 ở bảng trên. Chi tiết và
+cách xử lý dấu `"` ở [`results/summary.md`](results/summary.md) §9.
 
 **Adapter đã huấn luyện** (LoRA trên `Qwen/Qwen3-4B`, 6 adapter: SFT và GRPO v2 × 3 seed) ở Hugging Face Hub:
 [`luongkien25/qwen3-4b-webnlg-text2triples-lora`](https://huggingface.co/luongkien25/qwen3-4b-webnlg-text2triples-lora)
@@ -38,7 +43,7 @@ kiểm định, thời gian GPU, thí nghiệm sau khoá test †) ở [`results
 part2_llm/
   src/kgt/
     data/          tải GEM/web_nlg (parquet), tạo mẫu (một văn bản = một mẫu), split fit / val_hard
-    eval/          chuẩn hoá + metric (cài đặt metric duy nhất của dự án), paired bootstrap, crosscheck
+    eval/          chuẩn hoá + metric (mọi số của Bài 2 chấm bằng module này), paired bootstrap, crosscheck
     llm/           prompt/định dạng, SFT (full hoặc LoRA), sinh + chấm, GRPO, eval_consensus
     augment.py     EntitySwapper: đổi tên entity nhất quán trong văn bản và triple (dùng cho prompt GRPO)
     consensus.py   self-consistency voting mức triple (Consensus) và Set-MBR (xấp xỉ)
@@ -69,9 +74,8 @@ python -m pytest -q             # test thuần CPU
 - Test tải tokenizer thật từ Hugging Face chỉ chạy khi đặt `KGT_NET_TESTS=1`.
 - Kết quả lần kiểm gần nhất (CPU, có train/validation, không có test.parquet): 254 passed, 12 skipped.
 - Phiên bản thư viện của các run cuối (theo `result.json` của Notebook E/F2 và `adapter_config.json`): torch 2.14.1
-  (CUDA 13.0), transformers 5.22.1, peft 0.21.2. Base model `Qwen/Qwen3-4B` được tải theo tên, không ghim revision;
-  nhánh `main` của repo này trên Hugging Face không đổi từ 2025-07-26 (commit `1cfa9a72`), trước mọi run của dự án,
-  nên nhiều khả năng mọi run đã dùng commit đó (suy từ lịch sử repo HF; run không ghi lại revision).
+  (CUDA 13.0), transformers 5.22.1, peft 0.21.2. Base model `Qwen/Qwen3-4B` được tải theo tên, không ghim revision
+  (nhánh `main` trên HF là commit `1cfa9a72` suốt thời gian chạy; lần chấm test chính thức ghim đúng commit này).
 
 Chạy thử đầu-cuối trên CPU trong vài giây (model tí hon ngẫu nhiên, chỉ để kiểm pipeline):
 
@@ -107,8 +111,8 @@ thông.
 
 ## Notebook
 
-Mọi thí nghiệm GPU chạy bằng notebook. Chữ cái là thứ tự các đợt thí nghiệm: B là phần cuối của Notebook A; Notebook D
-và block G1 thuộc Bài 1 nên không có ở đây; không có H2. Các config `configs/llm/e_*.yaml` (GRPO v2, SFT đối chứng)
+Mọi thí nghiệm GPU chạy bằng notebook. Chữ cái theo thứ tự các đợt chạy (không liên tục); B là phần cuối của
+Notebook A. Các config `configs/llm/e_*.yaml` (GRPO v2, SFT đối chứng)
 được chạy ở F1, F2 và G, không phải ở Notebook E.
 
 | Notebook | Nội dung | Ra số nào | GPU | Pipeline cuối? |
@@ -150,8 +154,9 @@ Dữ liệu là WebNLG+ 2020 bản GEM (`GEM/web_nlg`, cấu hình `en`) trên H
 `cc-by-nc-4.0`). Repo
 **không** chứa dữ liệu gốc; `results/predictions/` chỉ chứa id, category, triple vàng và triple dự đoán (không có
 văn bản nguồn). Chuẩn hoá metric được cài lại theo mô tả bước tiền xử lý của script đánh giá chính thức WebNLG 2020
-Text-to-RDF (chưa chạy đối chiếu trực tiếp với script đó); bản thân script (GPL-3.0) không được đưa vào repo, và
-`scripts/crosscheck_official.py` (chưa chạy) chỉ gọi nó nếu bạn tự clone.
+Text-to-RDF. Bản thân script (GPL-3.0) không được đưa vào repo; số trên test chính thức (`results/summary.md` §9)
+chấm bằng bản gốc của script (clone riêng, commit `6a40950`), và `scripts/crosscheck_official.py` chỉ gọi nó nếu
+bạn tự clone.
 
 ## Tài liệu
 
