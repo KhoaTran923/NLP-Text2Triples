@@ -4,10 +4,19 @@ Extract (subject, predicate, object) triples from English text and merge them
 into a knowledge graph. The project compares two methods on the same data and metric:
 
 1. an encoder–decoder Transformer implemented from scratch and trained from zero;
-2. supervised fine-tuning of a pretrained LLM with fewer than 3B parameters.
+2. supervised fine-tuning of a pretrained LLM with fewer than 6B parameters.
 
-This README covers method 1 and the code both methods share: data, evaluator,
-tables and figures. The technical document
+The two methods live in separate places:
+
+```
+src/ configs/ tests/ data/ results/   method 1: Transformer from scratch (this README)
+part2_llm/                            method 2: fine-tuned LLM, self-contained (code, tests, notebooks, results)
+```
+
+Method 2 (Qwen3-4B + LoRA, GRPO, test-time consensus) is documented in
+[part2_llm/README.md](part2_llm/README.md) (in Vietnamese).
+
+This README covers method 1: data, evaluator, tables and figures. The technical document
 [docs/tai_lieu_ky_thuat.pdf](docs/tai_lieu_ky_thuat.pdf) (in Vietnamese) gives
 the approach, the improvements and every experiment in detail.
 
@@ -48,8 +57,11 @@ A model writes one line per text, `results/predictions/<run>.<method>.<split>.js
 {"id": "test-00000-0", "raw_output": "<S> Trane <P> foundingDate <O> 1913-01-01 <S> Trane <P> location <O> Ireland"}
 ```
 
-Every reported number comes from one scorer, `src/eval/metrics.py`. Its code
-has not changed since the first commit.
+Every method-1 number comes from one scorer, `src/eval/metrics.py`. Its code
+has not changed since the first commit. Method 2 reports its numbers with its own
+evaluator (`part2_llm/src/kgt/eval`);
+[part2_llm/docs/scorer_crosscheck.md](part2_llm/docs/scorer_crosscheck.md)
+compares the two on the same predictions.
 
 ```bash
 python -m src.eval.metrics --pred results/predictions/RUN.test.jsonl --gold data/processed/test.jsonl \
