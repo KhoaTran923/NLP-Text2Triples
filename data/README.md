@@ -11,6 +11,7 @@ Python ≥ 3.10, standard library only. Run from the repository root:
 ```bash
 python -m src.data.download      # data/raw/*.json, checked against SHA-256
 python -m src.data.build_pairs   # data/processed/*.jsonl + data/stats.json
+python -m src.data.val_hard      # data/processed/{fit,val_hard_dev,val_hard_eval}.jsonl (optional)
 python -m unittest discover -s tests -t .
 ```
 
@@ -33,6 +34,9 @@ and `tests/test_processed_data.py` checks your copy against it.
 | `val.jsonl` | 4,464 | model selection, full run at the end |
 | `val_1k.jsonl` | 1,000 | fast checkpoint selection during training |
 | `test.jsonl` | 5,150 | final scores only, never for tuning |
+| `fit.jsonl` | 29,745 | train without the categories WrittenWork and Politician |
+| `val_hard_dev.jsonl` | 1,000 | checkpoint selection for runs trained on `fit` |
+| `val_hard_eval.jsonl` | 2,957 | comparing runs trained on `fit` on unseen categories |
 
 One line per (text, triple set) pair:
 
@@ -75,6 +79,15 @@ One line per (text, triple set) pair:
   not depend on the Python version or a random seed. Rows are in hash order,
   so any prefix is itself a random subset: when generation is slow (LLM), use
   the first 500 rows.
+- **`val_hard`** (`src/data/val_hard.py`). Val shares 99.2% of its triples
+  with train, so it cannot tell whether a model generalises to new entities.
+  `fit` holds out two train categories, the same as part 2 (LLM). Their texts,
+  minus those whose triple set also occurs in `fit`, are split by triple set:
+  `val_hard_dev` takes one text from each of 1,000 sets (SHA-256, salt
+  `webnlg-val-hard-dev`) and `val_hard_eval` every text of the other 1,110 sets.
+  In `val_hard_eval`, 81% of the gold entity mentions never occur in `fit`, 43%
+  of the triples have a predicate that never occurs there, and only 8.5% of the
+  triples occur there. Rows keep their fields; `seen_category` is false.
 - **Checks.** The build stops if a triple does not split into exactly three
   fields, a field is empty after canonicalisation, a field contains `<S>`,
   `<P>` or `<O>`, or the split sizes differ from the published ones. None of

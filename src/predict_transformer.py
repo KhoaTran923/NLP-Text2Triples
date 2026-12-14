@@ -1,6 +1,7 @@
 """Decode a split with a trained scratch Transformer (greedy or beam search; float32 unless --bf16). Writes
 results/predictions/<run>.<method>.<split>.jsonl and .meta.json; --score also runs the evaluator. <method> is
-greedy or beamK, plus beam settings other than the defaults, e.g. beam4-lp1-first_k."""
+greedy or beamK, plus beam settings other than the defaults, e.g. beam4-lp1-first_k, and -ent with
+--constrain-entities."""
 
 from __future__ import annotations
 
@@ -16,6 +17,7 @@ from src.data.download import sha256_of
 from src.data.jsonl import read_jsonl, write_jsonl
 from src.eval import metrics
 from src.tokenizer.bpe import TripleTokenizer
+from src.transformer.constrain import EntityConstraint
 from src.transformer.data import encode_rows
 from src.transformer.decode import STOPPING
 from src.transformer.runtime import (ROOT, environment, generate, git_state, load_checkpoint, now, rel, resolve,
@@ -34,6 +36,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--length-penalty", type=float, default=0.6, help="alpha of the GNMT length penalty (beam only)")
     ap.add_argument("--stopping", choices=STOPPING, default="bound",
                     help="when beam search stops a text (default: bound; first_k = fairseq's rule)")
+    ap.add_argument("--constrain-entities", action="store_true",
+                    help="subjects and objects only as spans of the text or entities of the run's training data")
     ap.add_argument("--max-len", type=int, help="generation cap (default: decoding.max_len of the run)")
     ap.add_argument("--batch-size", type=int, help="decoder rows per batch, i.e. texts x beams "
                                                     "(default: decoding.batch_size of the run)")
@@ -58,6 +62,8 @@ def main(argv: list[str] | None = None) -> int:
         method += f"-lp{args.length_penalty:g}"
     if args.beam_size > 1 and args.stopping != "bound":
         method += f"-{args.stopping}"
+    if args.constrain_entities:
+        method += "-ent"
     name = args.name or f"{run_dir.name}.{method}"
     out = resolve(args.out or Path("results/predictions") / f"{name}.{split}.jsonl")
     if out.exists() and not args.overwrite:
@@ -78,12 +84,17 @@ def main(argv: list[str] | None = None) -> int:
     examples, cut = encode_rows(rows, tk, cfg["data"]["max_src_len"], cfg["data"]["max_tgt_len"])
     max_len = args.max_len or cfg["decoding"]["max_len"]
     batch_size = args.batch_size or cfg["decoding"]["batch_size"]
+    constraint = None
+    if args.constrain_entities:
+        train_path = resolve(cfg["data"]["train"])
+        entities = {e for r in read_jsonl(train_path) for s, _, o in r["triples"] for e in (s, o)}
+        constraint = EntityConstraint(tk, entities, [r["text"] for r in rows])
 
     if device.type == "cuda":
         torch.cuda.reset_peak_memory_stats(device)
     start = time.perf_counter()
     outputs, no_eos = generate(model, examples, tk, device, args.bf16, max_len, batch_size, args.beam_size,
-                               args.length_penalty, args.stopping)
+                               args.length_penalty, args.stopping, constraint)
     elapsed = time.perf_counter() - start
     write_jsonl(out, [{"id": r["id"], "raw_output": o} for r, o in zip(rows, outputs)])
 
@@ -91,6 +102,9 @@ def main(argv: list[str] | None = None) -> int:
                 "precision": "bf16" if args.bf16 else "float32", "banned": ["<pad>", "<bos>", "<unk>"]}
     if args.beam_size > 1:
         decoding.update(length_penalty=args.length_penalty, stopping=args.stopping)
+    if constraint is not None:
+        decoding["constrain_entities"] = {"train": rel(train_path), "train_entities": len(entities),
+                                          "max_words": constraint.max_words}
     meta = {
         "predictions": rel(out), "date": now(), "command": " ".join(["python", "-m", "src.predict_transformer",
                                                                       *(argv or sys.argv[1:])]),
@@ -113,8 +127,9 @@ def main(argv: list[str] | None = None) -> int:
         metrics_out = ROOT / "results" / "metrics" / (out.name.removesuffix(".jsonl") + ".json")
         if args.out:  # predictions written elsewhere: keep their scores next to them
             metrics_out = out.with_name(out.name.removesuffix(".jsonl") + ".metrics.json")
+        # "seen in train" breakdowns refer to the data the model was trained on (fit.jsonl for val_hard runs)
         return metrics.main(["--pred", str(out), "--gold", str(data), "--out", str(metrics_out),
-                             "--train", str(ROOT / "data" / "processed" / "train.jsonl")])
+                             "--train", str(resolve(cfg["data"]["train"]))])
     return 0
 
 

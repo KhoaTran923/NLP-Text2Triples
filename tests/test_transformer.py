@@ -176,6 +176,9 @@ class TestModel(unittest.TestCase):
         self.assertEqual(Seq2SeqTransformer(TransformerConfig(vocab_size=8000)).num_parameters(), 48_242_496)
         pre_ln = Seq2SeqTransformer(TransformerConfig(vocab_size=8000, norm_first=True))
         self.assertEqual(pre_ln.num_parameters(), 48_242_496 + 2 * 1024)  # two final LayerNorms
+        # copy: W_q and W_K of the copy attention 2 * (512 * 512 + 512), gate 3 * 512 + 1
+        copy = Seq2SeqTransformer(TransformerConfig(vocab_size=8000, copy=True))
+        self.assertEqual(copy.num_parameters(), 48_242_496 + 526_849)
 
     def test_output_projection_is_the_embedding(self):
         model = tiny_model()
@@ -189,41 +192,49 @@ class TestModel(unittest.TestCase):
         self.assertEqual(tuple(logits.shape), (2, 5, 40))
 
     def test_decoder_cannot_see_future_tokens(self):
-        model = tiny_model()
-        src, tgt = random_ids(2, 6), random_ids(2, 8)
-        changed = tgt.clone()
-        changed[:, 5:] = random_ids(2, 3)
-        a, b = model(src, tgt), model(src, changed)
-        torch.testing.assert_close(a[:, :5], b[:, :5])
-        self.assertFalse(torch.allclose(a[:, 5:], b[:, 5:]))
+        for copy in (False, True):
+            model = tiny_model(copy=copy)
+            src, tgt = random_ids(2, 6), random_ids(2, 8)
+            changed = tgt.clone()
+            changed[:, 5:] = random_ids(2, 3)
+            a, b = model(src, tgt), model(src, changed)
+            torch.testing.assert_close(a[:, :5], b[:, :5])
+            self.assertFalse(torch.allclose(a[:, 5:], b[:, 5:]))
 
     def test_padding_does_not_change_outputs(self):
-        model = tiny_model()
-        src, tgt = random_ids(1, 5), random_ids(1, 4)
-        alone = model(src, tgt)
-        padded_src = torch.cat([src, torch.full((1, 4), PAD)], dim=1)
-        padded_tgt = torch.cat([tgt, torch.full((1, 3), PAD)], dim=1)
-        torch.testing.assert_close(model(padded_src, padded_tgt)[:, :4], alone, atol=1e-5, rtol=1e-5)
-        batch_src = torch.cat([padded_src, random_ids(1, 9)])
-        batch_tgt = torch.cat([padded_tgt, random_ids(1, 7)])
-        torch.testing.assert_close(model(batch_src, batch_tgt)[:1, :4], alone, atol=1e-5, rtol=1e-5)
+        for copy in (False, True):
+            model = tiny_model(copy=copy)
+            src, tgt = random_ids(1, 5), random_ids(1, 4)
+            alone = model(src, tgt)
+            padded_src = torch.cat([src, torch.full((1, 4), PAD)], dim=1)
+            padded_tgt = torch.cat([tgt, torch.full((1, 3), PAD)], dim=1)
+            torch.testing.assert_close(model(padded_src, padded_tgt)[:, :4], alone, atol=1e-5, rtol=1e-5)
+            batch_src = torch.cat([padded_src, random_ids(1, 9)])
+            batch_tgt = torch.cat([padded_tgt, random_ids(1, 7)])
+            torch.testing.assert_close(model(batch_src, batch_tgt)[:1, :4], alone, atol=1e-5, rtol=1e-5)
 
     def test_incremental_decoding_matches_forward(self):
         for norm_first in (False, True):
-            model = tiny_model(norm_first=norm_first)
-            src = random_ids(3, 6)
-            src[1, 4:] = PAD
-            tgt = random_ids(3, 7)
-            tgt[:, 0] = BOS
-            src_mask = padding_mask(src, PAD)
-            with torch.no_grad():
-                full = model(src, tgt)
-                caches = model.init_decoder_cache(model.encode(src, src_mask), max_len=tgt.size(1))
-                steps = [model.decode_step(tgt[:, t], t, caches, src_mask) for t in range(tgt.size(1))]
-            for t, step in enumerate(steps):
-                torch.testing.assert_close(step, full[:, t], atol=1e-5, rtol=1e-5, msg=f"norm_first={norm_first} t={t}")
-            with self.assertRaises(ValueError):
-                model.init_decoder_cache(model.encode(src, src_mask), max_len=65)  # beyond the positions
+            for copy in (False, True):
+                model = tiny_model(norm_first=norm_first, copy=copy)
+                src = random_ids(3, 6)
+                src[1, 4:] = PAD
+                tgt = random_ids(3, 7)
+                tgt[:, 0] = BOS
+                src_mask = padding_mask(src, PAD)
+                memory = model.encode(src, src_mask)
+                with torch.no_grad():
+                    full = model(src, tgt)
+                    caches = model.init_decoder_cache(memory, tgt.size(1), src)
+                    steps = [model.decode_step(tgt[:, t], t, caches, src_mask) for t in range(tgt.size(1))]
+                for t, step in enumerate(steps):
+                    torch.testing.assert_close(step, full[:, t], atol=1e-5, rtol=1e-5,
+                                               msg=f"norm_first={norm_first} copy={copy} t={t}")
+                with self.assertRaises(ValueError):
+                    model.init_decoder_cache(memory, max_len=65, src_ids=src)  # beyond the positions
+                if copy:
+                    with self.assertRaises(ValueError):  # the copy layer needs the source ids
+                        model.init_decoder_cache(memory, max_len=8)
 
     def test_dropout_only_in_training(self):
         model = tiny_model(dropout=0.3, attn_dropout=0.3)
@@ -277,19 +288,20 @@ class TestGreedyDecode(unittest.TestCase):
 
     def test_matches_argmax_of_the_full_forward(self):
         """Every generated token is the argmax of forward() on the prefix before it."""
-        model = tiny_model(seed=1)
-        src = random_ids(4, 6)
-        src[2, 3:] = PAD
-        out = greedy_decode(model, src, BOS, EOS, max_len=12, banned_ids=self.banned)
-        tgt_in = torch.cat([torch.full((4, 1), BOS), out[:, :-1]], dim=1)
-        with torch.no_grad():
-            logits = model(src, tgt_in)
-        logits[..., list(self.banned)] = float("-inf")
-        expected = logits.argmax(-1)
-        for row, ids in enumerate(out.tolist()):
-            n = ids.index(EOS) + 1 if EOS in ids else len(ids)
-            self.assertEqual(ids[:n], expected[row, :n].tolist())
-            self.assertTrue(all(t == PAD for t in ids[n:]))
+        for copy in (False, True):
+            model = tiny_model(seed=1, copy=copy)
+            src = random_ids(4, 6)
+            src[2, 3:] = PAD
+            out = greedy_decode(model, src, BOS, EOS, max_len=12, banned_ids=self.banned)
+            tgt_in = torch.cat([torch.full((4, 1), BOS), out[:, :-1]], dim=1)
+            with torch.no_grad():
+                logits = model(src, tgt_in)
+            logits[..., list(self.banned)] = float("-inf")
+            expected = logits.argmax(-1)
+            for row, ids in enumerate(out.tolist()):
+                n = ids.index(EOS) + 1 if EOS in ids else len(ids)
+                self.assertEqual(ids[:n], expected[row, :n].tolist(), f"copy={copy}")
+                self.assertTrue(all(t == PAD for t in ids[n:]))
 
     def test_batch_gives_the_same_output_as_one_by_one(self):
         model = tiny_model(seed=2)
@@ -374,7 +386,7 @@ class ScriptedModel:
     def encode(self, src_ids, src_mask):
         return torch.zeros(src_ids.size(0), 1, 1)
 
-    def init_decoder_cache(self, memory, max_len):
+    def init_decoder_cache(self, memory, max_len, src_ids=None):
         return [{key: torch.zeros(memory.size(0), 1, max_len, 1) for key in ("self_k", "self_v")}]
 
     def decode_step(self, ids, position, caches, src_mask):
@@ -570,29 +582,113 @@ class TestBeamSearch(unittest.TestCase):
 
 
 @skip_no_torch
+class TestCopy(unittest.TestCase):
+    banned = (PAD, BOS, UNK)
+
+    def test_mixture_matches_the_formula(self):
+        """P(w) = p_gen softmax(logits)(w) + (1 - p_gen) * copy attention summed over the source positions holding w,
+        recomputed here one position at a time, without padding, from the model's own layers."""
+        model = tiny_model(seed=3, copy=True).double()
+        src = torch.tensor([[9, 12, 9, 30, PAD, PAD], [15, 16, 17, 18, 19, 16]])
+        tgt = torch.tensor([[BOS, 9, 12, 30], [BOS, 20, 16, 21]])
+        ptr = model.pointer
+        with torch.no_grad():
+            got = model(src, tgt).exp()
+            src_mask = padding_mask(src, PAD)
+            memory = model.encode(src, src_mask)
+            dec_input = model.embed(tgt)
+            hidden = model.decoder(dec_input, memory, src_mask, decoder_self_mask(tgt, PAD))
+            vocab = torch.softmax(model.project(hidden), dim=-1)
+            for b in range(2):
+                n = int((src[b] != PAD).sum())
+                for t in range(tgt.size(1)):
+                    attn = torch.softmax(ptr.w_k(memory[b, :n]) @ ptr.w_q(hidden[b, t]) / math.sqrt(32), dim=0)
+                    context = attn @ memory[b, :n]
+                    p_gen = torch.sigmoid(ptr.gate(torch.cat([hidden[b, t], context, dec_input[b, t]])))[0]
+                    expected = p_gen * vocab[b, t]
+                    for i in range(n):
+                        expected[src[b, i]] += (1 - p_gen) * attn[i]
+                    torch.testing.assert_close(got[b, t], expected, msg=f"row {b} position {t}")
+            _, _, weights = ptr.mix(model.project(hidden), hidden, dec_input, ptr.keys(memory), memory, src, src_mask)
+        self.assertTrue(torch.all(weights[0, :, 4:] == 0))  # padding is never copied
+
+    def test_distribution_and_gradients(self):
+        """Log-probabilities that sum to 1 (also under bf16 autocast, computed in float32) and finite gradients,
+        although tokens absent from the source have copy probability 0."""
+        model = tiny_model(seed=1, copy=True, dropout=0.1, attn_dropout=0.1).train()
+        src = random_ids(3, 6)
+        src[1, 4:] = PAD
+        tgt_in = random_ids(3, 5)
+        tgt_in[:, 0] = BOS
+        log_p = model(src, tgt_in)
+        torch.testing.assert_close(log_p.exp().sum(-1), torch.ones(3, 5))
+        loss, _, _ = label_smoothed_nll(log_p, random_ids(3, 5), PAD, smoothing=0.1)
+        loss.backward()
+        for name, p in model.named_parameters():
+            self.assertTrue(torch.isfinite(p.grad).all(), name)
+        self.assertGreater(model.pointer.gate.weight.grad.abs().sum().item(), 0)
+        with torch.no_grad(), torch.autocast("cpu", dtype=torch.bfloat16):
+            log_p = model.eval()(src, tgt_in)
+        self.assertEqual(log_p.dtype, torch.float32)
+        torch.testing.assert_close(log_p.exp().sum(-1), torch.ones(3, 5))
+
+    def test_copies_a_token_the_vocabulary_layer_cannot_produce(self):
+        """With tokens 30-39 suppressed in the vocabulary layer and p_gen near 0, every output token is copied."""
+        model = tiny_model(seed=0, copy=True)
+        with torch.no_grad():
+            model.output_bias[30:] = -1e4
+            model.pointer.gate.bias.fill_(-30.0)
+        src = torch.tensor([[30, 31, 32, PAD], [33, 34, 35, 36]])
+        out = greedy_decode(model, src, BOS, EOS, max_len=5, banned_ids=self.banned)
+        for row in range(2):
+            self.assertLessEqual(set(out[row].tolist()), set(src[row].tolist()) - {PAD})
+
+    def test_beam_search_with_copy(self):
+        """Hypothesis scores are sum(log P) / lp under the full forward pass; beam size 1 without length penalty
+        gives the greedy output."""
+        model = tiny_model(seed=2, copy=True)
+        with torch.no_grad():
+            model.output_bias[EOS] = 2.0
+        src = random_ids(3, 6)
+        src[1, 4:] = PAD
+        for row, hyps in enumerate(beam_hypotheses(model, src, BOS, EOS, max_len=10, beam_size=3, length_penalty=0.6,
+                                                   banned_ids=self.banned)):
+            self.assertEqual(len(hyps), 3)
+            for score, ids in hyps:
+                with torch.no_grad():
+                    log_p = torch.log_softmax(model(src[row:row + 1], torch.tensor([[BOS] + ids[:-1]]))[0], -1)
+                total = sum(log_p[t, i].item() for t, i in enumerate(ids))
+                self.assertAlmostEqual(score, total / gnmt_length_penalty(len(ids), 0.6), places=4)
+        greedy = greedy_decode(model, src, BOS, EOS, max_len=10, banned_ids=self.banned).tolist()
+        beam = beam_search(model, src, BOS, EOS, max_len=10, beam_size=1, length_penalty=0.0,
+                           banned_ids=self.banned).tolist()
+        self.assertEqual([up_to_eos(b) for b in beam], [up_to_eos(g) for g in greedy])
+
+
+@skip_no_torch
 class TestOverfit(unittest.TestCase):
     def test_tiny_model_memorises_a_small_batch(self):
         """Learn to reverse 8 random sequences; greedy decoding must then reproduce them."""
-        torch.manual_seed(0)
         rng = random.Random(0)
         examples = []
         for k in range(8):
             src = [rng.randrange(7, 40) for _ in range(rng.randint(3, 8))]
             examples.append(Example(str(k), src, src[::-1]))
         src, tgt_in, tgt_out = collate(examples, PAD, BOS, EOS)
-        model = tiny_model(seed=0)
-        model.train()
-        opt = torch.optim.Adam(model.parameters(), lr=3e-3, betas=(0.9, 0.98), eps=1e-9)
-        for _ in range(300):
-            loss, _, _ = label_smoothed_nll(model(src, tgt_in), tgt_out, PAD)
-            opt.zero_grad()
-            loss.backward()
-            opt.step()
-        model.eval()
-        self.assertLess(loss.item(), 0.05)
-        out = greedy_decode(model, src, BOS, EOS, max_len=12, banned_ids=(PAD, BOS, UNK))
-        for k, e in enumerate(examples):
-            self.assertEqual(out[k, :len(e.tgt) + 1].tolist(), e.tgt + [EOS])
+        for copy in (False, True):
+            model = tiny_model(seed=0, copy=copy)
+            model.train()
+            opt = torch.optim.Adam(model.parameters(), lr=3e-3, betas=(0.9, 0.98), eps=1e-9)
+            for _ in range(300):
+                loss, _, _ = label_smoothed_nll(model(src, tgt_in), tgt_out, PAD)
+                opt.zero_grad()
+                loss.backward()
+                opt.step()
+            model.eval()
+            self.assertLess(loss.item(), 0.05)
+            out = greedy_decode(model, src, BOS, EOS, max_len=12, banned_ids=(PAD, BOS, UNK))
+            for k, e in enumerate(examples):
+                self.assertEqual(out[k, :len(e.tgt) + 1].tolist(), e.tgt + [EOS], f"copy={copy}")
 
 
 @skip_no_torch

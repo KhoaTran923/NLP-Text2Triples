@@ -1,0 +1,83 @@
+{
+  "run": "transformer_preln_copy",
+  "status": "finished",
+  "stop_reason": "early_stopping",
+  "command": "python -m src.train_transformer --config configs/transformer_base.yaml --run-name transformer_preln_copy --seed 13 --set model.norm_first=true model.copy=true",
+  "started": "2026-12-12T02:53:42+07:00",
+  "finished": "2026-12-12T03:07:58+07:00",
+  "seed": 13,
+  "parameters": 48771393,
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "compute_capability": "12.0"
+  },
+  "git": {
+    "commit": "e2ae5075ce0b1217239257a4882a136c631a6c07",
+    "dirty": true
+  },
+  "data": {
+    "train": {
+      "file": "data/processed/train.jsonl",
+      "sha256": "4d0535dbc0cdb01ab06e30378349d40c5121e316be1fe42a2de1ec3ad9e2e679",
+      "texts": 35426,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    },
+    "val": {
+      "file": "data/processed/val.jsonl",
+      "sha256": "716a9a50950c857265a6399b1b8818d006c7464ccb1e35711a85150dcf29b22f",
+      "texts": 4464,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    },
+    "val_subset": {
+      "file": "data/processed/val_1k.jsonl",
+      "sha256": "f87e86d30ca3bd5333f74144158d571a7265b5955bd18b7857b84f08a147185e",
+      "texts": 1000,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    }
+  },
+  "tokenizer": {
+    "file": "data/tokenizer/bpe_8000.json",
+    "sha256": "5271ea3a0601a103ae9973064ed179c375c503d0a27adf6cce6368e7ebd8f852",
+    "vocab_size": 8000
+  },
+  "evaluator": {
+    "version": "1.0",
+    "fingerprint": "73496addd0b52634"
+  },
+  "batches_per_epoch": 308,
+  "epochs": 41,
+  "steps": 12628,
+  "nonfinite_steps": 0,
+  "best": {
+    "epoch": 31,
+    "step": 9548,
+    "val_nll": 0.2073,
+    "val1k_n_texts": 1000,
+    "val1k_micro_precision": 0.9004,
+    "val1k_micro_recall": 0.902,
+    "val1k_micro_f1": 0.9012,
+    "val1k_macro_f1": 0.8959,
+    "val1k_exact_set_accuracy": 0.664,
+    "val1k_unparseable_rate": 0.002,
+    "val1k_tp": 2622,
+    "val1k_n_pred": 2912,
+    "val1k_n_gold": 2907,
+    "val1k_no_eos": 0
+  },
+  "time": {
+    "total_s": 856.7,
+    "mean_train_epoch_s": 17.7,
+    "mean_eval_s": 3.1
+  },
+  "peak_vram_mb": 4986.6,
+  "peak_vram_reserved_mb": 8290.0
+}

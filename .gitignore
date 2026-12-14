@@ -24,3 +24,6 @@ Thumbs.db
 .DS_Store
 
 local/
+# Per-text score files: large and rebuilt by src.eval.metrics. Only the final configuration's test file is kept.
+results/metrics/*.examples.jsonl
+!results/metrics/vote3_transformer_preln_copy_swap.beam4-lp1-ent.test.examples.jsonl

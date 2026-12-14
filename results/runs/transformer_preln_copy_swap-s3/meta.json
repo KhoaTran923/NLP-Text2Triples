@@ -1,0 +1,141 @@
+{
+  "run": "transformer_preln_copy_swap-s3",
+  "status": "finished",
+  "stop_reason": "early_stopping",
+  "command": "python -m src.train_transformer --config configs/transformer_base.yaml --run-name transformer_preln_copy_swap-s3 --seed 3 --set model.norm_first=true model.copy=true data.entity_swap=0.5",
+  "started": "2026-12-12T19:18:54+07:00",
+  "finished": "2026-12-12T19:44:36+07:00",
+  "seed": 3,
+  "parameters": 48771393,
+  "environment": {
+    "python": "3.14.7",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5080",
+    "gpu_memory_gb": 15.9,
+    "compute_capability": "12.0"
+  },
+  "git": {
+    "commit": "e2ae5075ce0b1217239257a4882a136c631a6c07",
+    "dirty": true
+  },
+  "data": {
+    "train": {
+      "file": "data/processed/train.jsonl",
+      "sha256": "4d0535dbc0cdb01ab06e30378349d40c5121e316be1fe42a2de1ec3ad9e2e679",
+      "texts": 35426,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    },
+    "val": {
+      "file": "data/processed/val.jsonl",
+      "sha256": "716a9a50950c857265a6399b1b8818d006c7464ccb1e35711a85150dcf29b22f",
+      "texts": 4464,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    },
+    "val_subset": {
+      "file": "data/processed/val_1k.jsonl",
+      "sha256": "f87e86d30ca3bd5333f74144158d571a7265b5955bd18b7857b84f08a147185e",
+      "texts": 1000,
+      "truncated_sources": 0,
+      "truncated_targets": 0
+    }
+  },
+  "tokenizer": {
+    "file": "data/tokenizer/bpe_8000.json",
+    "sha256": "5271ea3a0601a103ae9973064ed179c375c503d0a27adf6cce6368e7ebd8f852",
+    "vocab_size": 8000
+  },
+  "evaluator": {
+    "version": "1.0",
+    "fingerprint": "73496addd0b52634"
+  },
+  "entity_swap": {
+    "rate": 0.5,
+    "renamed_per_epoch": [
+      48048,
+      47906,
+      48014,
+      48153,
+      48155,
+      48304,
+      48186,
+      47893,
+      48124,
+      47958,
+      48147,
+      48044,
+      47971,
+      48041,
+      47773,
+      47990,
+      47890,
+      47897,
+      48153,
+      47911,
+      47794,
+      48033,
+      48015,
+      47678,
+      48068,
+      48098,
+      47732,
+      47956,
+      47906,
+      47748,
+      48009,
+      48075,
+      48142,
+      47894,
+      47838,
+      47809,
+      47714,
+      47600,
+      48048,
+      47936,
+      47773,
+      48255,
+      48036,
+      48036,
+      47998,
+      48105,
+      48006,
+      47924,
+      47845,
+      47991,
+      47946,
+      48072,
+      47942
+    ]
+  },
+  "batches_per_epoch": 420,
+  "epochs": 53,
+  "steps": 22242,
+  "nonfinite_steps": 0,
+  "best": {
+    "epoch": 43,
+    "step": 18045,
+    "val_nll": 0.1785,
+    "val1k_n_texts": 1000,
+    "val1k_micro_precision": 0.9136,
+    "val1k_micro_recall": 0.9026,
+    "val1k_micro_f1": 0.9081,
+    "val1k_macro_f1": 0.9095,
+    "val1k_exact_set_accuracy": 0.709,
+    "val1k_unparseable_rate": 0.0,
+    "val1k_tp": 2624,
+    "val1k_n_pred": 2872,
+    "val1k_n_gold": 2907,
+    "val1k_no_eos": 0
+  },
+  "time": {
+    "total_s": 1542.0,
+    "mean_train_epoch_s": 26.3,
+    "mean_eval_s": 2.7
+  },
+  "peak_vram_mb": 4988.8,
+  "peak_vram_reserved_mb": 10542.0
+}

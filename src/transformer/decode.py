@@ -1,10 +1,11 @@
 """Generation for the scratch Transformer: greedy decoding (validation F1 during training) and beam search.
-Both return ids [B, L] without <bos>; a finished row ends with <eos> then <pad>; a row cut at max_len has no <eos>."""
+Both return ids [B, L] without <bos>; a finished row ends with <eos> then <pad>; a row cut at max_len has no <eos>.
+A constraint maps the ids generated so far [rows, t] to a bool [rows, vocab] of tokens not allowed next (or None)."""
 
 from __future__ import annotations
 
 import math
-from typing import Iterable
+from typing import Callable, Iterable
 
 import torch
 from torch import Tensor
@@ -12,17 +13,20 @@ from torch import Tensor
 from src.transformer.masks import padding_mask
 from src.transformer.model import Seq2SeqTransformer
 
+Constraint = Callable[[Tensor], "Tensor | None"]
+
 
 @torch.no_grad()
 def greedy_decode(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos_id: int, max_len: int,
-                  banned_ids: Iterable[int] = ()) -> Tensor:
+                  banned_ids: Iterable[int] = (), constraint: Constraint | None = None) -> Tensor:
     """Batched greedy decoding: src_ids [B, S] -> ids [B, L <= max_len] without <bos>, <pad> after <eos>; banned_ids
-    are never generated. Encodes once and caches the decoder keys/values. Call model.eval() first. Under bf16 a
-    text's output can depend on which texts share its batch; in float32 this is rare."""
+    are never generated, nor tokens the constraint bans. Encodes once and caches the decoder keys/values. Call
+    model.eval() first. Under bf16 a text's output can depend on which texts share its batch; in float32 this is
+    rare."""
     pad = model.cfg.pad_id
     b, device = src_ids.size(0), src_ids.device
     src_mask = padding_mask(src_ids, pad)
-    caches = model.init_decoder_cache(model.encode(src_ids, src_mask), max_len)
+    caches = model.init_decoder_cache(model.encode(src_ids, src_mask), max_len, src_ids)
     banned = torch.tensor(sorted(set(banned_ids)), dtype=torch.long, device=device)
     token = torch.full((b,), bos_id, dtype=torch.long, device=device)
     done = torch.zeros(b, dtype=torch.bool, device=device)
@@ -31,6 +35,10 @@ def greedy_decode(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos_i
         logits = model.decode_step(token, position, caches, src_mask).float()
         if banned.numel():
             logits[:, banned] = float("-inf")
+        if constraint is not None:
+            ban = constraint(torch.stack(out, dim=1) if out else torch.empty((b, 0), dtype=torch.long, device=device))
+            if ban is not None:
+                logits[ban] = float("-inf")
         token = logits.argmax(dim=-1).masked_fill(done, pad)
         out.append(token)
         done |= token == eos_id
@@ -52,10 +60,12 @@ def gnmt_length_penalty(length: int, alpha: float) -> float:
 @torch.no_grad()
 def beam_hypotheses(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos_id: int, max_len: int,
                     beam_size: int = 4, length_penalty: float = 0.6, banned_ids: Iterable[int] = (),
-                    stopping: str = "bound") -> list[list[tuple[float, list[int]]]]:
+                    stopping: str = "bound", constraint: Constraint | None = None
+                    ) -> list[list[tuple[float, list[int]]]]:
     """Batched beam search: every text's beam_size best hypotheses (score, ids without <bos>), best first, scored by
     log P / gnmt_length_penalty(length). "bound" stops once no prefix can beat the k-th finished one (this never
-    changes the result); "first_k" (fairseq) stops after k have finished, which is too early on this task."""
+    changes the result); "first_k" (fairseq) stops after k have finished, which is too early on this task.
+    Tokens the constraint bans get log P = -inf, without renormalising, so a hypothesis keeps its model score."""
     if stopping not in STOPPING:
         raise ValueError(f"stopping must be one of {STOPPING}, not {stopping!r}")
     pad = model.cfg.pad_id
@@ -63,7 +73,8 @@ def beam_hypotheses(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos
     src_mask = padding_mask(src_ids, pad)
     memory = model.encode(src_ids, src_mask)
     src_mask = src_mask.repeat_interleave(k, dim=0)  # row i * k + j holds beam j of text i
-    caches = model.init_decoder_cache(memory.repeat_interleave(k, dim=0), max_len)
+    caches = model.init_decoder_cache(memory.repeat_interleave(k, dim=0), max_len,
+                                      src_ids.repeat_interleave(k, dim=0))
     banned = torch.tensor(sorted(set(banned_ids)), dtype=torch.long, device=device)
     scores = torch.full((b, k), float("-inf"), device=device)
     scores[:, 0] = 0.0  # the beams start identical, so only the first one is expanded
@@ -78,6 +89,10 @@ def beam_hypotheses(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos
         log_probs = torch.log_softmax(model.decode_step(tokens, position, caches, src_mask).float(), dim=-1)
         if banned.numel():
             log_probs[:, banned] = float("-inf")
+        if constraint is not None:
+            ban = constraint(history)
+            if ban is not None:
+                log_probs[ban] = float("-inf")
         vocab = log_probs.size(-1)
         candidates = (scores.unsqueeze(-1) + log_probs.view(b, k, vocab)).view(b, k * vocab)
         top_scores, top_idx = candidates.topk(2 * k, dim=-1)  # sorted, best first
@@ -123,11 +138,11 @@ def beam_hypotheses(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos
 
 def beam_search(model: Seq2SeqTransformer, src_ids: Tensor, bos_id: int, eos_id: int, max_len: int,
                 beam_size: int = 4, length_penalty: float = 0.6, banned_ids: Iterable[int] = (),
-                stopping: str = "bound") -> Tensor:
+                stopping: str = "bound", constraint: Constraint | None = None) -> Tensor:
     """Best hypothesis of every text (see beam_hypotheses) as ids [B, L], laid out like
     greedy_decode's output."""
     best = [h[0][1] if h else [] for h in beam_hypotheses(model, src_ids, bos_id, eos_id, max_len, beam_size,
-                                                         length_penalty, banned_ids, stopping)]
+                                                         length_penalty, banned_ids, stopping, constraint)]
     out = torch.full((src_ids.size(0), max(map(len, best), default=0)), model.cfg.pad_id, dtype=torch.long)
     for i, ids in enumerate(best):
         out[i, :len(ids)] = torch.tensor(ids, dtype=torch.long)

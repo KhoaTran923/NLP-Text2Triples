@@ -20,6 +20,7 @@ from src.transformer.model import Seq2SeqTransformer, TransformerConfig
 
 if TYPE_CHECKING:
     from src.tokenizer.bpe import TripleTokenizer
+    from src.transformer.constrain import EntityConstraint
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -44,10 +45,11 @@ def load_checkpoint(path: str | Path, device: torch.device | str = "cpu") -> tup
 @torch.no_grad()
 def generate(model: Seq2SeqTransformer, examples: Sequence[Example], tk: TripleTokenizer, device: torch.device,
              bf16: bool, max_len: int, batch_size: int, beam_size: int = 1, length_penalty: float = 0.6,
-             stopping: str = "bound") -> tuple[list[str], int]:
+             stopping: str = "bound", constraint: EntityConstraint | None = None) -> tuple[list[str], int]:
     """Outputs as linearised strings, in the order of `examples`, and the number cut at max_len without <eos>.
     beam_size 1 is greedy, otherwise beam search with the given length penalty and stopping rule. batch_size
-    counts decoder rows, so a batch holds batch_size // beam_size texts, sorted by source length."""
+    counts decoder rows, so a batch holds batch_size // beam_size texts, sorted by source length. A constraint
+    built over the same examples' texts limits what subjects and objects may be."""
     model.eval()
     order = sorted(range(len(examples)), key=lambda i: len(examples[i].src))
     outputs = [""] * len(examples)
@@ -57,12 +59,13 @@ def generate(model: Seq2SeqTransformer, examples: Sequence[Example], tk: TripleT
     for start in range(0, len(order), texts_per_batch):
         idx = order[start:start + texts_per_batch]
         src = pad_sources([examples[i] for i in idx], tk.pad_id).to(device)
+        ban = constraint.batch(idx, beam_size) if constraint is not None else None
         with autocast(device, bf16):
             if beam_size == 1:
-                ids = greedy_decode(model, src, tk.bos_id, tk.eos_id, max_len, banned)
+                ids = greedy_decode(model, src, tk.bos_id, tk.eos_id, max_len, banned, ban)
             else:
                 ids = beam_search(model, src, tk.bos_id, tk.eos_id, max_len, beam_size, length_penalty, banned,
-                                  stopping)
+                                  stopping, ban)
         for i, row in zip(idx, ids.tolist()):
             outputs[i] = tk.decode_target(row)
             no_eos += tk.eos_id not in row
